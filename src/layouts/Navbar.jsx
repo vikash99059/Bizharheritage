@@ -237,19 +237,6 @@ const Navbar = () => {
                 </span>
               </Link>
 
-              {/* Download App Button */}
-              <a
-                href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="heritage-action-btn heritage-action-download"
-                title="Download BiZhar Heritage Android App"
-              >
-                <div className="heritage-icon-wrapper">
-                  <FiDownload size={18} />
-                </div>
-                <span className="heritage-action-text">App</span>
-              </a>
             </div>
           </div>
 
@@ -391,7 +378,7 @@ const Navbar = () => {
                   </Link>
                 </li>
 
-                {/* Krishnmayi Organic & Download App */}
+                {/* Krishnmayi Organic */}
                 <li className="heritage-subnav-item ms-auto heritage-subnav-actions-group">
                   <Link
                     to="/Krishmayihomepage"
@@ -401,16 +388,6 @@ const Navbar = () => {
                   >
                     Krishnmayi
                   </Link>
-                  <a
-                    href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="heritage-subnav-download-pill"
-                    title="Download BiZhar Heritage Android App (APK)"
-                  >
-                    <FiDownload size={13} />
-                    Download App
-                  </a>
                 </li>
               </ul>
             </nav>

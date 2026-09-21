@@ -1,9 +1,9 @@
 /* ==========================================================================
-   BiZhar Heritage — Dynamic Category Grid Styling (100% API Driven)
+   BiZhar Heritage — Dynamic Category Grid Styling (Compact & Clean)
    ========================================================================== */
 
 .heritage-category-section {
-  padding: 44px 0 54px;
+  padding: 38px 0 44px;
   background-color: var(--color-surface, #FFFFFF);
   border-bottom: 1px solid var(--color-border-subtle, #F2ECE3);
 }
@@ -12,8 +12,8 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  margin-bottom: 28px;
-  gap: 20px;
+  margin-bottom: 22px;
+  gap: 16px;
 }
 
 .heritage-section-header-content {
@@ -28,34 +28,34 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--color-primary, #8C3B1E);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .heritage-section-title {
   font-family: var(--font-serif, 'Cormorant Garamond', serif);
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
   font-weight: 700;
   color: var(--color-text, #1C1917);
   line-height: 1.15;
-  margin: 0 0 8px 0;
+  margin: 0 0 6px 0;
 }
 
 .heritage-section-subtitle {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--color-text-muted, #57534E);
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .heritage-view-all-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--color-primary, #8C3B1E);
   text-decoration: none;
-  padding: 8px 16px;
+  padding: 7px 15px;
   border-radius: var(--radius-full, 9999px);
   border: 1px solid var(--color-primary-border, rgba(140, 59, 30, 0.25));
   background-color: var(--color-primary-light, #FBF4F0);
@@ -68,48 +68,56 @@
   color: #FFFFFF;
 }
 
-/* Dynamic Grid */
+/* Dynamic Category Grid — Compact Layout */
 .heritage-dynamic-cat-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
 }
 
 .heritage-dynamic-cat-card {
   background-color: var(--color-surface, #FFFFFF);
   border: 1px solid var(--color-border, #E8E0D5);
-  border-radius: var(--radius-md, 8px);
+  border-radius: 12px;
   overflow: hidden;
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  transition: transform var(--transition-normal, 260ms ease), box-shadow var(--transition-normal, 260ms ease), border-color var(--transition-normal);
-  box-shadow: var(--shadow-xs, 0 1px 2px rgba(35, 25, 15, 0.04));
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: 0 2px 6px rgba(35, 25, 15, 0.04);
+  text-decoration: none;
+  outline: none;
 }
 
-.heritage-dynamic-cat-card:hover {
+.heritage-dynamic-cat-card:hover,
+.heritage-dynamic-cat-card:focus-visible {
   transform: translateY(-4px);
-  border-color: var(--color-gold, #C5A059);
-  box-shadow: var(--shadow-md, 0 6px 18px -3px rgba(35, 25, 15, 0.08));
+  border-color: var(--color-primary, #8C3B1E);
+  box-shadow: 0 8px 20px -4px rgba(140, 59, 30, 0.16);
 }
 
+/* Image Wrap with Square Aspect Ratio and Object-Fit Cover */
 .heritage-dynamic-cat-img-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  background-color: #F4EFE6;
+  background-color: #F6F1EA;
 }
 
 .heritage-dynamic-cat-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  padding: 8px;
+  box-sizing: border-box;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .heritage-dynamic-cat-card:hover .heritage-dynamic-cat-img {
-  transform: scale(1.06);
+  transform: scale(1.08);
 }
 
 .heritage-dynamic-cat-placeholder {
@@ -124,105 +132,85 @@
 .heritage-dynamic-cat-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(28, 25, 23, 0) 50%, rgba(28, 25, 23, 0.4) 100%);
+  background: linear-gradient(180deg, rgba(28, 25, 23, 0) 55%, rgba(28, 25, 23, 0.35) 100%);
   pointer-events: none;
 }
 
+/* Item Count Badge */
 .heritage-dynamic-cat-badge {
   position: absolute;
-  bottom: 10px;
-  right: 10px;
+  bottom: 8px;
+  right: 8px;
   background-color: rgba(28, 25, 23, 0.75);
   backdrop-filter: blur(4px);
   color: #FFFFFF;
-  font-size: 0.68rem;
+  font-size: 0.65rem;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 2px 7px;
   border-radius: var(--radius-full, 9999px);
   border: 1px solid rgba(255, 255, 255, 0.2);
+  line-height: 1.2;
 }
 
+/* Compact Info Section */
 .heritage-dynamic-cat-info {
-  padding: 16px;
+  padding: 10px 12px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   flex: 1;
+  background: #FFFFFF;
 }
 
 .heritage-dynamic-cat-name {
   font-family: var(--font-serif, 'Cormorant Garamond', serif);
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--color-text, #1C1917);
-  margin: 0 0 8px 0;
-  line-height: 1.2;
+  margin: 0;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.2s ease;
 }
 
-/* Subcategory Preview Pills */
-.heritage-dynamic-sub-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  margin-bottom: 14px;
-}
-
-.heritage-dynamic-sub-pill {
-  font-size: 0.7rem;
-  font-weight: 500;
-  color: var(--color-text-muted, #57534E);
-  background-color: var(--color-bg, #FAF7F2);
-  padding: 3px 8px;
-  border-radius: var(--radius-xs, 4px);
-  border: 1px solid var(--color-border-subtle, #F2ECE3);
-  transition: all var(--transition-fast);
-}
-
-.heritage-dynamic-sub-pill:hover {
-  background-color: var(--color-primary-light, #FBF4F0);
+.heritage-dynamic-cat-card:hover .heritage-dynamic-cat-name {
   color: var(--color-primary, #8C3B1E);
-  border-color: var(--color-primary-border);
 }
 
-.heritage-dynamic-sub-more {
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--color-text-subtle, #78716C);
-  align-self: center;
-}
-
+/* Action Link */
 .heritage-dynamic-cat-action {
-  margin-top: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.72rem;
+  font-weight: 600;
   color: var(--color-primary, #8C3B1E);
-  padding-top: 10px;
-  border-top: 1px solid var(--color-border-subtle, #F2ECE3);
+  margin-top: 4px;
 }
 
 .heritage-dynamic-cat-arrow {
-  transition: transform var(--transition-fast);
+  transition: transform var(--transition-fast, 160ms ease);
 }
 
 .heritage-dynamic-cat-card:hover .heritage-dynamic-cat-arrow {
-  transform: translateX(4px);
+  transform: translateX(3px);
 }
 
 /* Skeleton & Empty States */
 .heritage-cat-skeleton-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
 }
 
 .heritage-cat-skeleton-card {
-  height: 240px;
+  aspect-ratio: 1 / 1.32;
   background: linear-gradient(90deg, #F2ECE3 25%, #FAF7F2 50%, #F2ECE3 75%);
   background-size: 200% 100%;
   animation: catSkeleton 1.5s infinite;
-  border-radius: var(--radius-md, 8px);
+  border-radius: 12px;
 }
 
 @keyframes catSkeleton {
@@ -232,35 +220,54 @@
 
 .heritage-cat-empty-state {
   text-align: center;
-  padding: 40px 20px;
+  padding: 36px 20px;
   color: var(--color-text-subtle, #78716C);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1200px) {
+  .heritage-dynamic-cat-grid,
+  .heritage-cat-skeleton-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
 }
 
 @media (max-width: 768px) {
   .heritage-category-section {
-    padding: 28px 0 36px;
+    padding: 28px 0 34px;
   }
+
   .heritage-section-header {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 20px;
+    gap: 10px;
+    margin-bottom: 18px;
   }
-  .heritage-dynamic-cat-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+
+  .heritage-dynamic-cat-grid,
+  .heritage-cat-skeleton-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
   }
+
   .heritage-dynamic-cat-info {
-    padding: 12px;
+    padding: 8px 10px;
   }
+
   .heritage-dynamic-cat-name {
-    font-size: 1.05rem;
+    font-size: 0.95rem;
   }
 }
 
 @media (max-width: 480px) {
-  .heritage-dynamic-cat-grid {
+  .heritage-dynamic-cat-grid,
+  .heritage-cat-skeleton-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
+  }
+
+  .heritage-dynamic-cat-card {
+    border-radius: 10px;
   }
 }

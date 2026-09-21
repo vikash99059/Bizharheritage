@@ -725,7 +725,8 @@ export default function ProductDetailPage() {
 
                                 {/* Action Buttons */}
                                 <div className="pdp-actions-container">
-                                    <div className="pdp-actions-main-row">
+                                    {/* Row 1: Quantity + Add to Bag + Wishlist + Share */}
+                                    <div className="pdp-actions-primary-row">
                                         {/* Quantity */}
                                         <div className="pdp-qty-control">
                                             <button
@@ -734,7 +735,7 @@ export default function ProductDetailPage() {
                                                 onClick={() => setQuantity(Math.max(1, quantity - 1))}
                                                 aria-label="Decrease quantity"
                                             >
-                                                <FiMinus size={14} />
+                                                <FiMinus size={13} />
                                             </button>
                                             <span className="pdp-qty-value">{quantity}</span>
                                             <button
@@ -743,7 +744,7 @@ export default function ProductDetailPage() {
                                                 onClick={() => setQuantity(quantity + 1)}
                                                 aria-label="Increase quantity"
                                             >
-                                                <FiPlus size={14} />
+                                                <FiPlus size={13} />
                                             </button>
                                         </div>
 
@@ -753,21 +754,8 @@ export default function ProductDetailPage() {
                                             className="pdp-btn-add-cart"
                                             onClick={handleAddToCart}
                                         >
-                                            <FiShoppingCart size={18} />
+                                            <FiShoppingCart size={16} />
                                             <span>Add to Bag</span>
-                                        </button>
-
-                                        {/* Order on WhatsApp */}
-                                        <button
-                                            type="button"
-                                            className="pdp-btn-whatsapp-buy"
-                                            onClick={() => {
-                                                setFormErrors({});
-                                                setShowDirectWhatsAppModal(true);
-                                            }}
-                                        >
-                                            <BsWhatsapp size={19} />
-                                            <span>Order on WhatsApp</span>
                                         </button>
 
                                         {/* Action Icons: Wishlist & Share */}
@@ -779,7 +767,7 @@ export default function ProductDetailPage() {
                                                 title={isWishlisted ? "Saved in Wishlist" : "Add to Wishlist"}
                                                 aria-label="Wishlist"
                                             >
-                                                <FiHeart size={19} fill={isWishlisted ? "currentColor" : "none"} />
+                                                <FiHeart size={18} fill={isWishlisted ? "currentColor" : "none"} />
                                             </button>
 
                                             <button
@@ -789,10 +777,23 @@ export default function ProductDetailPage() {
                                                 title="Share Artifact"
                                                 aria-label="Share"
                                             >
-                                                <FiShare2 size={18} />
+                                                <FiShare2 size={17} />
                                             </button>
                                         </div>
                                     </div>
+
+                                    {/* Row 2: Order on WhatsApp */}
+                                    <button
+                                        type="button"
+                                        className="pdp-btn-whatsapp-buy"
+                                        onClick={() => {
+                                            setFormErrors({});
+                                            setShowDirectWhatsAppModal(true);
+                                        }}
+                                    >
+                                        <BsWhatsapp size={18} />
+                                        <span>Order on WhatsApp</span>
+                                    </button>
                                 </div>
 
                                 {/* Customization Banner */}

@@ -92,10 +92,12 @@ function Allproduct() {
       .replace(/[^a-z0-9]/g, "");
   };
 
-  // Sync category & subcategory state with URL parameters
+  // Sync category, subcategory, and search term state with URL parameters
   useEffect(() => {
     const catFromUrl = searchParams.get("category");
     const subFromUrl = searchParams.get("subcategory") || searchParams.get("sub_category");
+    const searchFromUrl = searchParams.get("search") || searchParams.get("q");
+
     if (catFromUrl) {
       setSelectedCategory(catFromUrl.replace(/\+/g, " "));
     } else {
@@ -105,6 +107,9 @@ function Allproduct() {
       setSelectedSubCategory(subFromUrl.replace(/\+/g, " "));
     } else {
       setSelectedSubCategory("All");
+    }
+    if (searchFromUrl) {
+      setSearchTerm(searchFromUrl.replace(/\+/g, " "));
     }
   }, [searchParams]);
 
@@ -165,15 +170,31 @@ function Allproduct() {
   const filteredAndSortedProducts = useMemo(() => {
     let result = [...allProducts];
 
-    // Filter by Category (normalized)
+    // Filter by Category (normalized with smart fallback matching)
     if (selectedCategory && selectedCategory !== "All") {
       const normSelected = normalizeStr(selectedCategory);
+      const categoryExists = categoriesList.some(
+        (c) => normalizeStr(c.name) === normSelected
+      );
+
       result = result.filter((p) => {
         const catName = getCategoryName(p);
         const catSlug = p.category?.slug || "";
+        const subName = getSubCategoryName(p);
+        const prodName = p.name || "";
+
+        if (categoryExists) {
+          return (
+            normalizeStr(catName) === normSelected ||
+            normalizeStr(catSlug) === normSelected
+          );
+        }
+
+        // If not a direct category match, search across category, subcategory & product name
         return (
-          normalizeStr(catName) === normSelected ||
-          normalizeStr(catSlug) === normSelected
+          normalizeStr(catName).includes(normSelected) ||
+          normalizeStr(subName).includes(normSelected) ||
+          normalizeStr(prodName).includes(normSelected)
         );
       });
     }

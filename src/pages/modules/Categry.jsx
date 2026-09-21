@@ -131,6 +131,9 @@ const CategorySection = () => {
                 key={cat.name}
                 className="heritage-dynamic-cat-card"
                 onClick={() => handleCategoryClick(cat.name)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => e.key === "Enter" && handleCategoryClick(cat.name)}
               >
                 <div className="heritage-dynamic-cat-img-wrap">
                   {cat.image ? (
@@ -142,7 +145,7 @@ const CategorySection = () => {
                     />
                   ) : (
                     <div className="heritage-dynamic-cat-placeholder">
-                      <FiFolder size={32} />
+                      <FiFolder size={28} />
                     </div>
                   )}
                   <div className="heritage-dynamic-cat-overlay" />
@@ -152,36 +155,11 @@ const CategorySection = () => {
                 </div>
 
                 <div className="heritage-dynamic-cat-info">
-                  <h3 className="heritage-dynamic-cat-name">{cat.name}</h3>
-
-                  {/* Subcategories preview pills if available */}
-                  {cat.subcategories && cat.subcategories.length > 0 && (
-                    <div className="heritage-dynamic-sub-pills">
-                      {cat.subcategories.slice(0, 3).map((sub, sIdx) => {
-                        const subLabel = typeof sub === "string" ? sub : sub?.name || "Craft";
-                        return (
-                          <span
-                            key={sIdx}
-                            className="heritage-dynamic-sub-pill"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              handleCategoryClick(cat.name, subLabel);
-                            }}
-                          >
-                            {subLabel}
-                          </span>
-                        );
-                      })}
-                      {cat.subcategories.length > 3 && (
-                        <span className="heritage-dynamic-sub-more">
-                          +{cat.subcategories.length - 3} more
-                        </span>
-                      )}
-                    </div>
-                  )}
-
+                  <h3 className="heritage-dynamic-cat-name" title={cat.name}>
+                    {cat.name}
+                  </h3>
                   <div className="heritage-dynamic-cat-action">
-                    <span>Explore Collection</span>
+                    <span>Explore</span>
                     <FiArrowRight size={13} className="heritage-dynamic-cat-arrow" />
                   </div>
                 </div>

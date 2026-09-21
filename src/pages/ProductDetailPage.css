@@ -364,12 +364,19 @@
   width: 100%;
 }
 
-.pdp-actions-main-row {
+.pdp-actions-container {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: 10px;
   width: 100%;
-  flex-wrap: nowrap;
+  margin: 20px 0 16px;
+}
+
+.pdp-actions-primary-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
 }
 
 .pdp-qty-control {
@@ -378,18 +385,18 @@
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-sm, 8px);
   background-color: var(--color-surface);
-  height: 50px;
+  height: 48px;
   flex-shrink: 0;
   box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
 
 .pdp-qty-btn {
-  width: 36px;
+  width: 32px;
   height: 100%;
   background: none;
   border: none;
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--color-text);
   cursor: pointer;
   display: flex;
@@ -404,30 +411,30 @@
 }
 
 .pdp-qty-value {
-  min-width: 30px;
+  min-width: 26px;
   text-align: center;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: var(--color-text);
 }
 
 .pdp-btn-add-cart {
-  flex: 1 1 0;
+  flex: 1 1 auto;
   min-width: 0;
-  height: 50px;
+  height: 48px;
   border-radius: var(--radius-sm, 8px);
   background-color: var(--color-surface);
-  border: 2px solid var(--color-primary);
+  border: 1.5px solid var(--color-primary);
   color: var(--color-primary);
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 0 14px;
+  gap: 6px;
+  padding: 0 12px;
   line-height: 1;
   white-space: nowrap;
   box-shadow: var(--shadow-sm);
@@ -456,9 +463,8 @@
 }
 
 .pdp-btn-whatsapp-buy {
-  flex: 1.25 1 0;
-  min-width: 0;
-  height: 50px;
+  width: 100%;
+  height: 48px;
   border-radius: var(--radius-sm, 8px);
   background: linear-gradient(135deg, #25D366 0%, #1EBE5B 100%);
   border: none;
@@ -471,7 +477,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 0 14px;
+  padding: 0 16px;
   line-height: 1;
   white-space: nowrap;
   box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
@@ -487,13 +493,13 @@
 .pdp-action-icons {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-shrink: 0;
 }
 
 .pdp-btn-icon {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   border-radius: var(--radius-sm, 8px);
   border: 1.5px solid var(--color-border);
   background-color: var(--color-surface);
@@ -1002,57 +1008,109 @@
 }
 
 @media (max-width: 768px) {
-  .pdp-actions-main-row {
-    flex-wrap: wrap;
-    gap: 8px;
+  .pdp-actions-primary-row {
+    gap: 6px;
   }
+
   .pdp-qty-control {
-    height: 48px;
-    flex: 0 0 auto;
+    height: 44px;
   }
+
+  .pdp-qty-btn {
+    width: 28px;
+    font-size: 0.85rem;
+  }
+
+  .pdp-qty-value {
+    min-width: 22px;
+    font-size: 0.85rem;
+  }
+
   .pdp-btn-add-cart {
-    height: 48px;
-    font-size: 0.9rem;
-    padding: 0 12px;
-    flex: 1 1 140px;
+    height: 44px;
+    font-size: 0.82rem;
+    padding: 0 8px;
+    gap: 5px;
   }
-  .pdp-btn-whatsapp-buy {
-    height: 48px;
-    font-size: 0.92rem;
-    padding: 0 12px;
-    flex: 1 1 160px;
+
+  .pdp-btn-add-cart svg {
+    width: 15px;
+    height: 15px;
   }
+
   .pdp-action-icons {
-    flex: 0 0 auto;
+    gap: 5px;
   }
+
   .pdp-btn-icon {
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
   }
+
+  .pdp-btn-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .pdp-btn-whatsapp-buy {
+    height: 44px;
+    font-size: 0.88rem;
+    padding: 0 12px;
+  }
+
   .pdp-delivery-grid {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 480px) {
-  .pdp-actions-main-row {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 8px;
+  .pdp-actions-primary-row {
+    gap: 5px;
   }
+
   .pdp-qty-control {
-    grid-column: 1;
+    height: 40px;
   }
+
+  .pdp-qty-btn {
+    width: 24px;
+    font-size: 0.8rem;
+  }
+
+  .pdp-qty-value {
+    min-width: 18px;
+    font-size: 0.8rem;
+  }
+
   .pdp-btn-add-cart {
-    grid-column: 2;
-    width: 100%;
+    height: 40px;
+    font-size: 0.78rem;
+    padding: 0 6px;
+    gap: 4px;
   }
+
+  .pdp-btn-add-cart svg {
+    width: 14px;
+    height: 14px;
+  }
+
   .pdp-action-icons {
-    grid-column: 3;
+    gap: 4px;
   }
+
+  .pdp-btn-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .pdp-btn-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
   .pdp-btn-whatsapp-buy {
-    grid-column: 1 / -1;
-    width: 100%;
+    height: 42px;
+    font-size: 0.84rem;
   }
 }
 
