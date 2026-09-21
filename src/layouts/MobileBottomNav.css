@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Mobile Bottom Navigation Bar
+   App-like shopping interface for mobile screens (<= 768px)
+   ========================================================================== */
+
+.heritage-mobile-bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background-color: var(--color-surface, #FFFFFF);
+  border-top: 1px solid var(--color-border, #E8E0D5);
+  box-shadow: 0 -4px 16px rgba(35, 25, 15, 0.08);
+  z-index: 1050;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 4px;
+}
+
+@media (max-width: 768px) {
+  .heritage-mobile-bottom-nav {
+    display: flex;
+  }
+  body {
+    padding-bottom: 64px;
+  }
+}
+
+.heritage-bottom-nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--color-text-muted, #57534E);
+  text-decoration: none;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 6px 0;
+  transition: all var(--transition-fast);
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.heritage-bottom-nav-item:hover,
+.heritage-bottom-nav-item.active {
+  color: var(--color-primary, #8C3B1E);
+}
+
+.heritage-bottom-nav-item.active {
+  font-weight: 700;
+}
+
+.heritage-bottom-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heritage-bottom-badge {
+  position: absolute;
+  top: -5px;
+  right: -9px;
+  background-color: var(--color-primary, #8C3B1E);
+  color: #FFFFFF;
+  font-size: 0.6rem;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  line-height: 16px;
+  text-align: center;
+  padding: 0 3px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid #FFFFFF;
+}
+
+.heritage-bottom-ai-btn {
+  color: #B45309;
+}
+
+.heritage-bottom-ai-btn .heritage-bottom-ai-icon {
+  color: #D97706;
+  transition: transform var(--transition-fast);
+}
+
+.heritage-bottom-ai-btn:hover,
+.heritage-bottom-ai-btn:active {
+  color: var(--color-primary, #8C3B1E);
+}
+
+.heritage-bottom-ai-btn:hover .heritage-bottom-ai-icon,
+.heritage-bottom-ai-btn:active .heritage-bottom-ai-icon {
+  transform: scale(1.18) rotate(12deg);
+  color: var(--color-primary, #8C3B1E);
+}

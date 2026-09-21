@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import React, { useState } from "react";
 import { FaEdit, FaTrash, FaArchive } from "react-icons/fa";
 
@@ -101,7 +102,16 @@ const News = () => {
   };
 
   return (
-    <div className="container-fluid">
+    <>
+      <Helmet>
+        <title>Media & News Coverage | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Latest updates, media releases, cultural news, and artisan announcements from BiZhar Heritage."
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/news" />
+      </Helmet>
+      <div className="container-fluid">
       <div className="row">
         {/* Sidebar */}
         <div className="col-lg-2 d-none d-lg-block"></div>
@@ -304,7 +314,9 @@ const News = () => {
         </div>
       </div>
     </div>
+    </>
   );
 };
 
 export default News;
+

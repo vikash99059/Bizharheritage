@@ -1,397 +1,196 @@
-// import React from "react";
-// import "./Categry.css";
-
-// const categories = [
-//   {
-//     name: "Clothing",
-//     image: "https://images.unsplash.com/photo-1521334884684-d80222895322",
-//   },
-//   {
-//     name: "Paintings",
-//     image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5",
-//   },
-//   {
-//     name: "Handcrafted Paintings",
-//     image: "https://images.unsplash.com/photo-1547891654-e66ed7ebb968",
-//   },
-//   {
-//     name: "Handcrafted Items",
-//     image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108",
-//   },
-//   {
-//     name: "Accessories",
-//     image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
-//   },
-// ];
-
-// const CategorySection = () => {
-//   return (
-//     <div className="category-section">
-//       <h2 className="category-title">Shop By Category</h2>
-
-//       <div className="category-container">
-//         {categories.map((cat, index) => (
-//           <div className="category-card" key={index}>
-//             <div className="category-image">
-//               <img src={cat.image} alt={cat.name} />
-//             </div>
-
-//             <p className="category-name">{cat.name}</p>
-//           </div>
-//         ))}
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default CategorySection;
-
-
 import React, { useEffect, useState } from "react";
-import {
-  Box,
-  Typography,
-  CircularProgress,
-  Alert,
-  Button,
-  IconButton,
-  Paper,
-  useMediaQuery,
-  useTheme,
-} from "@mui/material";
-import { ChevronLeft, ChevronRight } from "@mui/icons-material";
+import { Link, useNavigate } from "react-router-dom";
+import { FiArrowRight, FiFolder } from "react-icons/fi";
+import { HiSparkles } from "react-icons/hi";
+import "./Categry.css";
 
 const API_URL = "https://yqtycmoqnkgdppjjukad.supabase.co/functions/v1/list-products";
 
-const CategorySection = ({ onCategorySelect }) => {
+const CategorySection = () => {
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [scrollPosition, setScrollPosition] = useState(0);
-  const scrollContainerRef = React.useRef(null);
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down('sm'));
+  const navigate = useNavigate();
 
-  // Fetch products and extract unique categories
   useEffect(() => {
+    let isMounted = true;
     const fetchCategories = async () => {
       try {
         setLoading(true);
+        setError(null);
         const response = await fetch(API_URL);
-        if (!response.ok) {
-          throw new Error(`HTTP error! status: ${response.status}`);
-        }
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
         const products = await response.json();
+        const rawList = Array.isArray(products) ? products : (products.products || []);
 
-        // Extract unique categories from products
         const categoryMap = new Map();
-        products.forEach((product) => {
-          if (product.category && product.category.id && !categoryMap.has(product.category.id)) {
-            let representativeImage = "";
+        rawList.forEach((product) => {
+          if (product.category && product.category.name && product.category.name !== "कृष्णमयी") {
+            const catId = product.category.id || product.category.name;
+            const catName = product.category.name;
+            const catSlug = product.category.slug || catName;
+
+            let img = "";
             if (product.images && product.images.length > 0) {
-              representativeImage = product.images[0].url;
+              img = typeof product.images[0] === "string" ? product.images[0] : (product.images[0].url || "");
             }
-            categoryMap.set(product.category.id, {
-              id: product.category.id,
-              name: product.category.name,
-              slug: product.category.slug,
-              image: representativeImage,
-            });
+
+            const subName = typeof product.sub_category === "string" 
+              ? product.sub_category 
+              : (product.sub_category?.name || (typeof product.subcategory === "string" ? product.subcategory : product.subcategory?.name));
+
+            if (!categoryMap.has(catName)) {
+              categoryMap.set(catName, {
+                id: catId,
+                name: catName,
+                slug: catSlug,
+                image: img,
+                count: 1,
+                subcategories: subName && typeof subName === "string" ? [subName] : []
+              });
+            } else {
+              const existing = categoryMap.get(catName);
+              existing.count += 1;
+              if (!existing.image && img) {
+                existing.image = img;
+              }
+              if (subName && typeof subName === "string" && !existing.subcategories.includes(subName)) {
+                existing.subcategories.push(subName);
+              }
+            }
           }
         });
 
-        const uniqueCategories = Array.from(categoryMap.values());
-        setCategories(uniqueCategories);
-        setLoading(false);
+        // Strict API data only — no dummy fallbacks
+        const dynamicCategories = Array.from(categoryMap.values());
+        if (isMounted) {
+          setCategories(dynamicCategories);
+        }
       } catch (err) {
-        console.error("Failed to fetch categories:", err);
-        setError(err.message);
-        setLoading(false);
+        console.error("Failed to load categories:", err);
+        if (isMounted) setError("Unable to load categories at this time.");
+      } finally {
+        if (isMounted) setLoading(false);
       }
     };
 
     fetchCategories();
+    return () => {
+      isMounted = false;
+    };
   }, []);
 
-  // Handle category click
-  const handleCategoryClick = (category) => {
-  if (onCategorySelect) {
-    onCategorySelect(category);
-  } else {
-    // Navigate to all-products page with category slug as query parameter
-    window.location.href = `/all-products?category=${category.slug}`;
-  }
-};
-
-  // Scroll functions
-  const scrollLeft = () => {
-    if (scrollContainerRef.current) {
-      const scrollAmount = isMobile ? 200 : 300;
-      scrollContainerRef.current.scrollBy({
-        left: -scrollAmount,
-        behavior: 'smooth'
-      });
-      setScrollPosition(scrollContainerRef.current.scrollLeft - scrollAmount);
+  const handleCategoryClick = (catName, subName = null) => {
+    if (subName) {
+      navigate(`/all-products?category=${encodeURIComponent(catName)}&subcategory=${encodeURIComponent(subName)}`);
+    } else {
+      navigate(`/all-products?category=${encodeURIComponent(catName)}`);
     }
   };
-
-  const scrollRight = () => {
-    if (scrollContainerRef.current) {
-      const scrollAmount = isMobile ? 200 : 300;
-      scrollContainerRef.current.scrollBy({
-        left: scrollAmount,
-        behavior: 'smooth'
-      });
-      setScrollPosition(scrollContainerRef.current.scrollLeft + scrollAmount);
-    }
-  };
-
-  const handleScroll = () => {
-    if (scrollContainerRef.current) {
-      setScrollPosition(scrollContainerRef.current.scrollLeft);
-    }
-  };
-
-  // Check if scroll buttons should be shown
-  const canScrollLeft = scrollPosition > 0;
-  const canScrollRight = scrollContainerRef.current ? 
-    scrollContainerRef.current.scrollWidth - scrollContainerRef.current.clientWidth - scrollPosition > 10 : 
-    true;
-
-  if (loading) {
-    return (
-      <Box sx={{ py: 4, textAlign: 'center' }}>
-        <Typography variant="h4" gutterBottom sx={{ mb: 3, fontWeight: 'bold' }}>
-          Shop By Category
-        </Typography>
-        <CircularProgress />
-        <Typography sx={{ mt: 2 }}>Loading categories...</Typography>
-      </Box>
-    );
-  }
-
-  if (error) {
-    return (
-      <Box sx={{ py: 4 }}>
-        <Typography variant="h4" gutterBottom sx={{ mb: 3, fontWeight: 'bold' }}>
-         Curated Collections” or “Explore Premium Categories
-        </Typography>
-        <Alert 
-          severity="error" 
-          action={
-            <Button color="inherit" size="small" onClick={() => window.location.reload()}>
-              Retry
-            </Button>
-          }
-        >
-          Unable to load categories: {error}
-        </Alert>
-      </Box>
-    );
-  }
-
-  if (categories.length === 0) {
-    return (
-      <Box sx={{ py: 4 }}>
-        <Typography variant="h4" gutterBottom sx={{ mb: 3, fontWeight: 'bold' }}>
-          Curated Collections” or “Explore Premium Categories
-        </Typography>
-        <Alert severity="info">No categories found.</Alert>
-      </Box>
-    );
-  }
 
   return (
-    <Box sx={{ py: 4, position: 'relative' }}>
-      <Typography
-  variant="h5"
-  gutterBottom
-  sx={{
-    mb: 3,
-    fontWeight: 700,
-    textAlign: 'center',
-    letterSpacing: '1.2px',
-    fontSize: {
-      xs: '16px',   // mobile small
-      sm: '18px',
-      md: '22px',
-    },
-  }}
->
-  <span style={{ color: '#000' }}>
-    Curated Collections
-  </span>{' '}
+    <section className="heritage-category-section">
+      <div className="heritage-container">
+        {/* Section Header */}
+        <div className="heritage-section-header">
+          <div className="heritage-section-header-content">
+            <span className="heritage-eyebrow">
+              <HiSparkles size={13} style={{ color: "var(--color-gold)", marginRight: "4px" }} />
+              AUTHENTIC ARTISAN CLUSTERS
+            </span>
+            <h2 className="heritage-section-title">Shop by Category</h2>
+            <p className="heritage-section-subtitle">
+              Browse genuine living traditions, crafted by master artisans across Bihar & Jharkhand.
+            </p>
+          </div>
+          <Link to="/all-products" className="heritage-view-all-link">
+            Explore All Handcrafted <FiArrowRight size={14} />
+          </Link>
+        </div>
 
-  <span
-    style={{
-      color: '#eaae5e', fontWeight:"bold" // premium gold
-    }}
-  >
-    | Explore Premium
-  </span>{' '}
-
-  <span style={{ color: '#000' }}>
-    Categories
-  </span>
-</Typography>
-
-      <Box sx={{ position: 'relative' }}>
-        {/* Left Scroll Button */}
-        {canScrollLeft && (
-          <IconButton
-            onClick={scrollLeft}
-            sx={{
-              position: 'absolute',
-              left: -10,
-              top: '50%',
-              transform: 'translateY(-50%)',
-              zIndex: 2,
-              bgcolor: 'white',
-              boxShadow: 3,
-              '&:hover': { bgcolor: 'white', transform: 'translateY(-50%) scale(1.1)' },
-              display: { xs: 'none', sm: 'flex' }
-            }}
-          >
-            <ChevronLeft />
-          </IconButton>
-        )}
-
-        {/* Right Scroll Button */}
-        {canScrollRight && categories.length > 6 && (
-          <IconButton
-            onClick={scrollRight}
-            sx={{
-              position: 'absolute',
-              right: -10,
-              top: '50%',
-              transform: 'translateY(-50%)',
-              zIndex: 2,
-              bgcolor: 'white',
-              boxShadow: 3,
-              '&:hover': { bgcolor: 'white', transform: 'translateY(-50%) scale(1.1)' },
-              display: { xs: 'none', sm: 'flex' }
-            }}
-          >
-            <ChevronRight />
-          </IconButton>
-        )}
-
-        {/* Horizontal Scroll Container */}
-        <Box
-          ref={scrollContainerRef}
-          onScroll={handleScroll}
-          sx={{
-            display: 'flex',
-            justifyContent: 'center',
-            gap: 3,
-            overflowX: 'auto',
-            overflowY: 'hidden',
-            scrollBehavior: 'smooth',
-            scrollbarWidth: 'none',
-            pb: 2,
-            px: 1,
-            '&::-webkit-scrollbar': {
-              height: 8,
-            },
-            '&::-webkit-scrollbar-track': {
-              bgcolor: '#f1f1f1',
-              borderRadius: 4,
-            },
-            '&::-webkit-scrollbar-thumb': {
-              bgcolor: '#c1c1c1',
-              borderRadius: 4,
-              '&:hover': {
-                bgcolor: '#a8a8a8',
-              },
-            },
-          }}
-        >
-          {categories.map((cat) => (
-            <Box
-              key={cat.id}
-              onClick={() => handleCategoryClick(cat)}
-              sx={{
-                flex: '0 0 auto',
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                cursor: 'pointer',
-                transition: 'transform 0.3s ease',
-                '&:hover': {
-                  transform: 'translateY(-5px)',
-                },
-              }}
-            >
-              <Paper
-                elevation={3}
-                sx={{
-                  width: { xs: 80, sm: 100, md: 120 },
-                  height: { xs: 80, sm: 100, md: 120 },
-                  borderRadius: '50%',
-                  overflow: 'hidden',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  bgcolor: '#f5f5f5',
-                  transition: 'box-shadow 0.3s ease',
-                  '&:hover': {
-                    boxShadow: 6,
-                  },
-                }}
+        {/* Dynamic Category State Handling */}
+        {loading ? (
+          <div className="heritage-cat-skeleton-grid">
+            {[1, 2, 3, 4, 5, 6].map((n) => (
+              <div key={n} className="heritage-cat-skeleton-card" />
+            ))}
+          </div>
+        ) : error ? (
+          <div className="heritage-cat-empty-state">
+            <p>{error}</p>
+          </div>
+        ) : categories.length === 0 ? (
+          <div className="heritage-cat-empty-state">
+            <FiFolder size={32} style={{ color: "var(--color-text-subtle)", marginBottom: "8px" }} />
+            <p>No categories currently available.</p>
+          </div>
+        ) : (
+          <div className="heritage-dynamic-cat-grid">
+            {categories.map((cat) => (
+              <div
+                key={cat.name}
+                className="heritage-dynamic-cat-card"
+                onClick={() => handleCategoryClick(cat.name)}
               >
-                {cat.image ? (
-                  <img
-                    src={cat.image}
-                    alt={cat.name}
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                    }}
-                    onError={(e) => {
-                      e.target.style.display = 'none';
-                      e.target.parentElement.innerHTML = '<div style="font-size: 40px;">🎨</div>';
-                    }}
-                  />
-                ) : (
-                  <Box sx={{ fontSize: { xs: 40, sm: 50 } }}>🎨</Box>
-                )}
-              </Paper>
-              <Typography
-                variant="body1"
-                sx={{
-                  mt: 1.5,
-                  textAlign: 'center',
-                  fontWeight: 'medium',
-                  fontSize: { xs: '0.875rem', sm: '1rem' },
-                  maxWidth: { xs: 100, sm: 120 },
-                  overflow: 'hidden',
-                  textOverflow: 'ellipsis',
-                  whiteSpace: 'nowrap',
-                }}
-              >
-                {cat.name}
-              </Typography>
-            </Box>
-          ))}
-        </Box>
-      </Box>
+                <div className="heritage-dynamic-cat-img-wrap">
+                  {cat.image ? (
+                    <img
+                      src={cat.image}
+                      alt={cat.name}
+                      className="heritage-dynamic-cat-img"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="heritage-dynamic-cat-placeholder">
+                      <FiFolder size={32} />
+                    </div>
+                  )}
+                  <div className="heritage-dynamic-cat-overlay" />
+                  <span className="heritage-dynamic-cat-badge">
+                    {cat.count} {cat.count === 1 ? "Item" : "Items"}
+                  </span>
+                </div>
 
-      {/* Mobile scroll hint */}
-      {categories.length > 4 && isMobile && (
-        <Typography 
-          variant="caption" 
-          sx={{ 
-            display: 'block', 
-            textAlign: 'center', 
-            mt: 2,
-            color: 'text.secondary'
-          }}
-        >
-          ← Swipe to see more categories →
-        </Typography>
-      )}
-    </Box>
+                <div className="heritage-dynamic-cat-info">
+                  <h3 className="heritage-dynamic-cat-name">{cat.name}</h3>
+
+                  {/* Subcategories preview pills if available */}
+                  {cat.subcategories && cat.subcategories.length > 0 && (
+                    <div className="heritage-dynamic-sub-pills">
+                      {cat.subcategories.slice(0, 3).map((sub, sIdx) => {
+                        const subLabel = typeof sub === "string" ? sub : sub?.name || "Craft";
+                        return (
+                          <span
+                            key={sIdx}
+                            className="heritage-dynamic-sub-pill"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleCategoryClick(cat.name, subLabel);
+                            }}
+                          >
+                            {subLabel}
+                          </span>
+                        );
+                      })}
+                      {cat.subcategories.length > 3 && (
+                        <span className="heritage-dynamic-sub-more">
+                          +{cat.subcategories.length - 3} more
+                        </span>
+                      )}
+                    </div>
+                  )}
+
+                  <div className="heritage-dynamic-cat-action">
+                    <span>Explore Collection</span>
+                    <FiArrowRight size={13} className="heritage-dynamic-cat-arrow" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
   );
 };
 

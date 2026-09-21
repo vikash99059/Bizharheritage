@@ -1,35 +1,2817 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+  <!-- Core Website Pages -->
   <url>
-    <loc>https://bizharheritage.com/</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.bizharheritage.com/</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-
   <url>
-    <loc>https://bizharheritage.com/about</loc>
-    <lastmod>2026-05-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bizharheritage.com/product</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.bizharheritage.com/all-products</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://bizharheritage.com/craft-makers</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.bizharheritage.com/what-we-offer-bihar</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-
   <url>
-    <loc>https://bizharheritage.com/contact</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.bizharheritage.com/what-we-offer-jharkhand</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/about-bihar</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.bizharheritage.com/about-jharkhand</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/NewAbout</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/Art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/blog</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/events</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/news</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/donations</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/telecast</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/biharmarket</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/Krishmayihomepage</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/contact</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 
+  <!-- Category Landing Pages -->
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Madhubani%20Art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Terracotta%20Crafts</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Sikki%20Grass%20Crafts</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Handloom%20Textiles</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Brass%20%26%20Metal%20Craft</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Wood%20Carving</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Stone%20Crafts</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Jute%20Handicrafts</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Tribal%20Jewelry</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/all-products?category=Home%20Decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Handcrafted Product Pages with Image Metadata -->
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-shirt-traditional-folk-art-shirt-for-men</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-1qkt/81d5b31d051547c68e1fb3e816522c07__XaE-fgvv.png</image:loc>
+      <image:title>Hand Painted Cotton Shirt | Traditional Folk Art Shirt for Men - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-peacock-winter-sweatshirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-SK-HA-uijh/85c159810167440d86217d89b241154e_JARHn2rSd.jpg</image:loc>
+      <image:title>Hand-Painted Peacock Winter Sweatshirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-kurta-fish-art-by-shilpy-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-gngw/f3d172a8e4034c53ab867d688997d9c3_bdtZbmot9.png</image:loc>
+      <image:title>Hand-Painted Madhubani Cotton Kurta – Fish Art by Shilpy Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-silk-hand-purse-traditional-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-ix4k/7da61cc5ae224f3e92732e34f2d5761d_gTLnmWUal.png</image:loc>
+      <image:title>Hand-Painted Silk Hand Purse | Traditional Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-ganesh-ji-kurta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-onl8/89c0bdf7edbc42048dc52a19f01703dd_js8uvaIpf.jpg</image:loc>
+      <image:title>Hand-Painted Ganesh Ji Kurta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-dupatta-art-by-nikita-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-gu6c/0604182c445f48ecb616c46d591df366_Figwoukg1.png</image:loc>
+      <image:title>Hand Painted Madhubani Cotton Dupatta | Art by Nikita Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-t-shirt-handmade-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-jkc1/a10928d9f7e74a09b01585865dc8b898_DPUkc1UEnm.png</image:loc>
+      <image:title>Hand Painted Madhubani Cotton T-Shirt | Handmade Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-kurta-orange</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-OR-HA-bcv7/169c27c7b8ea4b5686621f4f4123fb67_uckiJ-Mn-.png</image:loc>
+      <image:title>Hand Painted Madhubani Cotton Kurta – Orange - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-chhath-puja-theme-kurta-custom-mens-kurta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-3ujx/c3f4ee95973f4d71989ff5844cb80a19_LsSsGX0gA.png</image:loc>
+      <image:title>Hand-Painted Chhath Puja Theme Kurta | Custom Men’s Kurta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-t-shirt-with-fish-folk-art-handmade-wearable-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-SK-HA-m6ae/fb7b40aad76a448088ae4c861decd69f_euRQULiV8.png</image:loc>
+      <image:title>Hand Painted Cotton T-Shirt with Fish Folk Art | Handmade Wearable Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-men-dupatta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-8hai/e4ba4c32513546459a9c7fcf540955e5_N_xVp630P.png</image:loc>
+      <image:title>Hand Painted Madhubani Men Dupatta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-men-dupatta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-1yoc/237f5390f10e4e26855f8f5a17e641ba_k57qUP_P7.png</image:loc>
+      <image:title>Hand Painted Madhubani Men Dupatta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-shirt-traditional-indian-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-8wzg/df4940ed3ab14f4f9b0d00a8fad50bbd_C8urJU1PB.png</image:loc>
+      <image:title>Hand-Painted Cotton Shirt – Traditional Indian Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-tote-bag-traditional-indian-folk-art-handmade-cotton-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-pk0x/237453667ec64a7fa335fd03f0d21e21_55cK1jr5b.png</image:loc>
+      <image:title>Hand Painted Madhubani Tote Bag | Traditional Indian Folk Art | Handmade Cotton Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-saree-traditional-indian-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-spsc/10ecaf178ace46418f7cfdff5db92e5e_0d_PyZ_OA.png</image:loc>
+      <image:title>Hand Painted Madhubani Cotton Saree | Traditional Indian Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-9m00/7cebdc6d12364182bbf30afc2c23c449_fUO8-Vvqg.png</image:loc>
+      <image:title>Hand Painted Madhubani Cotton Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-peacock-kids-frock-traditional-folk-art-dress-art-dress</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KI-PA-MU-HA-y5l3/08b16340122a4ecba35770f75b2b3e50_sSUHTCeR10.png</image:loc>
+      <image:title>Hand-Painted Peacock Kids Frock – Traditional Folk Art Dress Art Dress - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-baby-birth-announcement-embroidery-hoop-custom-newborn-keepsake</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-PE-8a1l/18b4a8ebf6e84f84ac17f5f83520d0da_2h6IGOs58.jpg</image:loc>
+      <image:title>Personalized Baby Birth Announcement Embroidery Hoop Custom Newborn Keepsake - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-dupatta-traditional-mithila-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-6sy8/526c20acbf87425b9aa250bf39e6bdcc_TqSvvF_-Z.jpg</image:loc>
+      <image:title>Hand-Painted Madhubani Dupatta | Traditional Mithila Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-mithila-kohbar-wedding-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-3qid/9539f0598622406dbdf1bc7f27259fef_QP7-bhHhy.png</image:loc>
+      <image:title>Hand-Painted Mithila Kohbar Wedding Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-t-shirt-traditional-artwork-krishnmyi</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-WH-HA-z74a/5782b700ba574aa2bef8768a2a1bcd14_rJ0VIyd4yR.png</image:loc>
+      <image:title>Hand-Painted Cotton T-Shirt – Traditional Artwork | Krishnmyi - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-shirt-traditional-folk-art-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-3gax/882659d2a79247dd8ba848eed517f35b_5AdhOLzM4.jpg</image:loc>
+      <image:title>Hand-Painted Cotton Shirt – Traditional Folk Art Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-shirt-traditional-folk-art-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-ez08/f165748f9f15493c9e0fc82bed7c5cfa_4wHytCjUB.png</image:loc>
+      <image:title>Hand-Painted Cotton Shirt – Traditional Folk Art Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-kurta-for-men-traditional-handcrafted-ethnic-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-xbgp/9c2f5af4a9e343b8b4ac91964545282c_db9mQRWQT.png</image:loc>
+      <image:title>Hand Painted Cotton Kurta for Men – Traditional Handcrafted Ethnic Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-luxe-jute-leather-tote-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-ai3e/86439166529a42828155bb2c2892082e_zKAO1keKVV.jpg</image:loc>
+      <image:title>Hand-Painted Luxe Jute &amp; Leather Tote Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-tote-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-ltue/59efb1d42e1a4a9cb315888b0e78d344_jeLRuVC4d.png</image:loc>
+      <image:title>Hand-Painted Madhubani Tote Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-georgette-saree-green-peacock-floral-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-fyar/fc01a93674a4497b856b41b62695c9db_Lk-0TrTX7.png</image:loc>
+      <image:title>Hand Painted Georgette Saree | Green Peacock &amp; Floral Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-kurta-traditional-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-LI-HA-vr86/8cdce493cd7b4fbb9e1170b5b1819bcf_E3dV4e-y9.png</image:loc>
+      <image:title>Hand-Painted Cotton Kurta – Traditional Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-sn05/fd3f207e8b814f638fb65d365ad23043_9q5ZCt1O4.png</image:loc>
+      <image:title>Hand-Painted Madhubani Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-iuxz/7c18b6f72c4347a6a0d0f0f48aed3a5f_9hQ_6WleS.png</image:loc>
+      <image:title>Hand-Painted Madhubani Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-maithila-art-clutch</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-gdu2/9eac7d0ae1134ee1b491abd59087876d_XfrXpXTpP.png</image:loc>
+      <image:title>Hand-Painted Maithila Art Clutch - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/custom-name-hand-painted-t-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BL-CU-u8ni/e3abc3e3b98e4ac8a97d632e321be890_mh66Rr2rN.png</image:loc>
+      <image:title>Custom Name Hand-Painted T-Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-saree-traditional-madhubani-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-qxeh/7ddea85c032446748a51ddd4e9f74868_zdHS1usoJ.png</image:loc>
+      <image:title>Hand-Painted Cotton Saree – Traditional Madhubani Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-dupatta-traditional-art-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-o1wc/6e52a824840b4970bd72cde5a548c181_mKLLHOMOx.png</image:loc>
+      <image:title>Hand-Painted Madhubani Dupatta – Traditional Art Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-lac-bangles</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-haoq/c6a051994c694df8a57122a92d2cb53e_oux2FmZ8I.jpeg</image:loc>
+      <image:title>Hand-Painted Lac Bangles - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-bengali-khadi-dupatta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-c1c9/6dc284e54d994c37b27c75a934a8e722_TqmZptqGd.png</image:loc>
+      <image:title>Hand-Painted Bengali Khadi Dupatta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-kurta-for-men-traditional-folk-art-kurta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-qf2e/96debffc10894f23a686dbcb438adace_kntHXea7DW.png</image:loc>
+      <image:title>Hand Painted Cotton Kurta for Men | Traditional Folk Art Kurta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-khadi-cotton-kurti-traditional-folk-art-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-prt9/3f340ca50e34466d81f3390fa1e1f011_ZaSUTjXr3.png</image:loc>
+      <image:title>Hand Painted Khadi Cotton Kurti – Traditional Folk Art Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-chiffon-saree-silk-blouse</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-MU-HA-od4n/86ea40dc13b74f59a36e7a04b3485c97_fvZybdBZa.png</image:loc>
+      <image:title>Hand-Painted Chiffon Saree &amp; Silk Blouse - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-kurta-lime-green</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-LI-HA-zmnw/2b5d704104684be38a79d1da9b4741b0_RUMIcG9i4H.png</image:loc>
+      <image:title>Hand-Painted Madhubani Kurta – Lime Green - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-linen-cotton-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-c44l/7e5c5598fb9e4e4988ee068342420446_TBDgRbf82.png</image:loc>
+      <image:title>Hand-Painted Madhubani Linen Cotton Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/cotton-linen-hand-painted-madhubani-saree-traditional-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-CO-ku04/605d158906e441858ca4f96df23bedee_Na8rm7bBd.png</image:loc>
+      <image:title>Cotton Linen Hand-Painted Madhubani Saree – Traditional Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-t090/3b83f51a32f64654a54e2a9feb162d12_qJamarW-m.jpg</image:loc>
+      <image:title>Hand-Painted Madhubani Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-art-t-shirt-yellow-art-by-vidya-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-tj6f/5af64160d3a04db5b7b8e6ae2ab368a3_7Hg8Gu5AO.png</image:loc>
+      <image:title>Hand-Painted Madhubani Art T-Shirt – Yellow | Art by Vidya Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-lion-art-shirt-unique-artistic-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-u3tg/95c06f39fc1a45cbb9007a00a630ad56_Y6eBbU1Wd.png</image:loc>
+      <image:title>Hand-Painted Lion Art Shirt | Unique Artistic Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/thakur-ji-handcrafted-royal-chouki</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-TH-udb8/5ddfee1476c3453ebdff13740c322012_jkc4b-Vvc.png</image:loc>
+      <image:title>Thakur Ji Handcrafted Royal Chouki - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/thakur-ji-royal-singhasan-handcrafted-red-gold-aasan</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-TH-cbkv/5b7b6b999e7a464eb51420f0dde7b868_iBqtgHc4g.png</image:loc>
+      <image:title>Thakur Ji Royal Singhasan – Handcrafted Red &amp; Gold Aasan - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-radha-krishna-jhula-decorative-pooja-mandir-cradle</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-4ckj/9f332645248c4157944cdd6600f68731_BpY30vGj1.png</image:loc>
+      <image:title>Handcrafted Radha Krishna Jhula – Decorative Pooja Mandir Cradle - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-krishna-singhasan-janmashtami-special</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-0eh8/2f2f08448c4b42e4968e66fc4103934d_mW78qDPYOp.png</image:loc>
+      <image:title>Handcrafted Krishna Singhasan | Janmashtami Special | - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/tasar-ghicha-madhubani-hand-painted-silk-suit</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BL-TA-3rrw/8cffb300abbb47e18ef7d5ab7a483922_RHsLnWD26.png</image:loc>
+      <image:title>Tasar Ghicha Madhubani Hand-Painted Silk Suit - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/mens-madhubani-chhath-puja-theme-dupatta-traditional-handcrafted-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-ME-2dt6/c9b78192449f41ab95d2fb82decafe51_sa4_Xu9es.jpg</image:loc>
+      <image:title>Men’s Madhubani Chhath Puja Theme Dupatta | Traditional Handcrafted Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-art-tote-bag-traditional-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-GR-HA-6nlx/d202f00b87b1498581b3e45300b4e8bc_Y9TxMHHiE.png</image:loc>
+      <image:title>Hand-Painted Madhubani Art Tote Bag – Traditional Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/custom-family-memories-embroidery-hoop-personalized-handmade-photo-hoop</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-CU-0qwy/46e0f05ebbb145288aec6e2a21755972_v85uxZjJm.png</image:loc>
+      <image:title>Custom Family Memories Embroidery Hoop | Personalized Handmade Photo Hoop - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-kosa-silk-saree-with-madhubani-art-pure-kosa-silk</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-xfsc/85e2fbbcc498407fb62426e7e8246d33_X_tKqSdYp.png</image:loc>
+      <image:title>Hand Painted Kosa Silk Saree with Madhubani Art | Pure Kosa Silk - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-ketan-silk-saree-with-blouse-piece-premium-madhubani-art-yellow-traditional-ethnic-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-zbtv/b5e9c3461f0f47b4a31b357ff3f9c29f_3juxP72QRf.png</image:loc>
+      <image:title>Hand Painted Ketan Silk Saree with Blouse Piece | Premium Madhubani Art | Yellow Traditional Ethnic Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-hand-embroidered-hair-bow-for-girls-custom-name-hair-bow</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-PI-PE-b2zj/31423fff9f234809acb413bc223c294e_gFFiwZFap.png</image:loc>
+      <image:title>Personalized Hand Embroidered Hair Bow for Girls | Custom Name Hair Bow - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-embroidered-floral-hair-clips-for-women-girls-handmade-hair-accessories</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-PI-HA-v6hz/b439d826bf0a44e5b2bc6769e9aa25fa_FQDGk1Vyjj.png</image:loc>
+      <image:title>Hand Embroidered Floral Hair Clips for Women &amp; Girls | Handmade Hair Accessories - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-tote-bag-eco-friendly-cotton-canvas-shoulder-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-GR-HA-96h7/5395cb640e0345c7af2a2c85519aa41f_WSMgzWXLj.png</image:loc>
+      <image:title>Hand-Painted Madhubani Tote Bag | Eco-Friendly Cotton Canvas Shoulder Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-linen-cotton-saree-with-blouse-piece-madhubani-art-light-green</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-LI-HA-4um4/e6b9d9ce79bf49c595afaf9f8d3cff53_9ApQbz7Kj.png</image:loc>
+      <image:title>Hand-Painted Linen Cotton Saree with Blouse Piece | Madhubani Art | Light Green - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-table-runner-set-handmade-cotton-table-runner</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-HA-vvc6/2eaf7928d492458f8d80edec1d589db6_mRCu1-UVS.png</image:loc>
+      <image:title>Hand-Painted Table Runner Set | Handmade Cotton Table Runner - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-embroidery-wedding-hoop-wall-hanging-handmade-wedding-keepsake-custom-couple-name-date-dcor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-PE-jxcs/d4f266f287c0493699b98d02daa6652d_3rSFMSPu_.png</image:loc>
+      <image:title>Personalized Embroidery Wedding Hoop Wall Hanging | Handmade Wedding Keepsake | Custom Couple Name &amp; Date Décor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-handmade-embroidery-rakhi-custom-name-rakhi</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-PE-wijh/afd66709fc164384b11c50cb12f8094d_M3QedGCml.png</image:loc>
+      <image:title>Personalized Handmade Embroidery Rakhi – Custom Name Rakhi - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-dupatta-premium-cotton-blend-artisan-crafted-white-ethnic-dupatta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-h1xy/36ba37abbc3448509c9de366e658eec0_RONr2nix_.png</image:loc>
+      <image:title>Hand-Painted Madhubani Dupatta | Premium Cotton Blend | Artisan Crafted | White Ethnic Dupatta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-dupatta-premium-cotton-blend-artisan-crafted-white-with-traditional-border</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-bz0b/61496bc78e5848da9e9210f507f109a8_29omjD0m6.png</image:loc>
+      <image:title>Hand-Painted Madhubani Dupatta | Premium Cotton Blend | Artisan Crafted | White with Traditional Border - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-wedding-hoop-frame-handmade-custom-couple-wall-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-PE-nd0y/06ac2f4d62d544f0891a2421488347e7_DD2OTdPg0.png</image:loc>
+      <image:title>Personalized Wedding Hoop Frame – Handmade Custom Couple Wall Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-krishna-shlok-wooden-door-hanging</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-HA-3smq/8871c2db020741889661864791f1fdc5_7dukLXeMW.jpg</image:loc>
+      <image:title>Hand-Painted Krishna Shlok Wooden Door Hanging - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/customised-hand-embroidered-handkerchief-with-rakhi-personalized-embroidery-gift</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-CU-wsm8/1de817e9667e4ce9849f1325f463d07f__6TYywGBh.png</image:loc>
+      <image:title>Customised Hand Embroidered Handkerchief with Rakhi | Personalized Embroidery Gift - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-handmade-birthday-hoop-frame-custom-name-embroidery-decorative-wall-hanging-gift</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-PE-mn64/49d4884d3c5f412f94cc2c67af6856f6_wbH0ix9us.png</image:loc>
+      <image:title>Personalized Handmade Birthday Hoop Frame | Custom Name Embroidery | Decorative Wall Hanging Gift - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-handmade-birthday-hoop-frame-custom-embroidery-keepsake-gift</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-PE-mw3x/4fc50212bdb84b91bbf7e3c35ed64191_ypv8_7DVE.png</image:loc>
+      <image:title>Personalized Handmade Birthday Hoop Frame | Custom Embroidery Keepsake Gift - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-embroidered-birthday-hoop-frame-with-photo</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-PE-6gqx/91c4a1354bec418081bcf52b2c31d7c7_QuLFHX7JM.png</image:loc>
+      <image:title>Personalized Embroidered Birthday Hoop Frame with Photo - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/sohrai-painting-sleeveless-long-jacket-handcrafted-wearable-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-MU-SO-6p6v/20ce716e54854a76b52192232da15d2c_CzvLWuq4X.png</image:loc>
+      <image:title>Sohrai Painting Sleeveless Long Jacket – Handcrafted Wearable Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-gond-art-cotton-crop-top-for-women-sleeveless-handmade-designer-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-MU-HA-y1jb/2959d0b2d0ea4693ba2f5325d5674b3d_x0Z8DUmiI.png</image:loc>
+      <image:title>Hand-Painted Gond Art Cotton Crop Top for Women | Sleeveless | Handmade Designer Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-saree-with-floral-border-premium-handmade-cotton-linen-saree-for-women-cream</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-CR-HA-1x05/f438b6d7f1d243c48a4ded6c125919ff_xFPUbC95g.png</image:loc>
+      <image:title>Hand Painted Saree with Floral Border | Premium Handmade Cotton Linen Saree for Women | Cream - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-crochet-nursery-hanging-baby-crib-mobile-nursery-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-4zwb/1d53b260db7d4de699b948d4b92b8f9e_SWmRkvz23.png</image:loc>
+      <image:title>Handmade Crochet Nursery Hanging | Baby Crib Mobile | Nursery Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-floral-art-black-dupatta-premium-cotton-blend-handmade-by-priyanka-mallick-elegant-ethnic-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BA-HA-rnaf/e46f882b0e3a46c3acc1576213fa0e3b_5cE7zOvIU.png</image:loc>
+      <image:title>Hand-Painted Floral Art Black Dupatta | Premium Cotton Blend | Handmade by Priyanka Mallick | Elegant Ethnic Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-rakhi-gift-set-pack-of-5-premium-designer-rakhi-for-brother-festive-raksha-bandhan-collection</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/RA-PA-RE-HA-miqe/9e0737e0be9b475d83b6638737f321d3_MoTTNC_u4.jfif</image:loc>
+      <image:title>Handcrafted Rakhi Gift Set (Pack of 5) | Premium Designer Rakhi for Brother | Festive Raksha Bandhan Collection - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-rakhi-gift-set-pack-of-5-premium-designer-rakhi-for-brother-festive-raksha-bandhan-collection</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/RA-PA-MU-HA-yds5/b355b1296dce4748b87ae8dd98f069a3_hS6c4DIXD.png</image:loc>
+      <image:title>Handcrafted Rakhi Gift Set (Pack of 5) | Premium Designer Rakhi for Brother | Festive Raksha Bandhan Collection - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-saree-designer-top-set-authentic-indian-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-MU-HA-fm69/b66146dca9c74c77a97cce0084c1dbcb_QWDBgbfzd.png</image:loc>
+      <image:title>Hand-Painted Saree &amp; Designer Top Set – Authentic Indian Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-gond-art-crop-top-authentic-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-MU-HA-lqiv/c19756c4274a4632a02912d01a4d781c__NWzgC_g-.png</image:loc>
+      <image:title>Hand-Painted Gond Art Crop Top – Authentic Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/cotton-dhupian-dupatta-with-handcrafted-madhubani-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-RE-CO-v4dt/36b80bfe4ac94a139bcef2d98b8a16f7_PcJj_90iA.png</image:loc>
+      <image:title>Cotton Dhupian Dupatta with Handcrafted Madhubani Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/cotton-dhupian-dupatta-with-handcrafted-madhubani-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-RE-CO-gexp/3256cb08c3ff416e9d48a4cd61d3ba08_F-XmPJ_xZ.png</image:loc>
+      <image:title>Cotton Dhupian Dupatta with Handcrafted Madhubani Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/minimal-spiritual-collection-choose-your-mahadev-unisex-oversized-printed-t-shirt-premium-cotton-front-back-shiva-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-WH-MI-7xa2/ed787af56b2e4b36bc8e8fa25ebba028_Ddj9tgRTe.png</image:loc>
+      <image:title>Minimal Spiritual Collection – Choose Your Mahadev Unisex Oversized Printed T-Shirt | Premium Cotton | Front &amp; Back Shiva Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/lord-krishna-premium-patch-work-photo-frame</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/SR-PA-RE-LO-w5o4/cacab396fbdc41b88a61cab7590c6038_-ZAb1NO8t.png</image:loc>
+      <image:title>Lord Krishna Premium Patch Work Photo Frame - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/divine-ganesha-oil-painting-on-canvas-board-handmade-by-malla-sunitha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/SR-PA--DI-lel8/9eb7bad449ea4664aaf50008660a203a_pIrwszYn-.png</image:loc>
+      <image:title>Divine Ganesha Oil Painting on Canvas Board – Handmade by Malla Sunitha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/sri-krishna-acrylic-painting-on-canvas-board</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/SR-PA-BL-SR-b23g/46e03117d76e4fb292bd8e2af74b71cc_fCWQ1Us-P.png</image:loc>
+      <image:title>Sri Krishna Acrylic Painting on Canvas Board - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/bizhar-heritage-hand-painted-madhubani-art-cotton-shirt-for-men-premium-cotton-handmade-by-bhavana-jha-pink</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-PI-BI-l7hx/6c1e352a022c439dbf77ef16579272cf_AG9xlk8HO.png</image:loc>
+      <image:title>BiZhar Heritage Hand-Painted Madhubani Art Cotton Shirt for Men | Premium Cotton | Handmade by Bhavana Jha | Pink - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-madhubani-art-wooden-bangles-set-for-women-custom-handmade-traditional-bengali-bangles</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-RE-HA-h9zg/51fe3deecedb4612b3d45593a57b4020_bSmXlnds9.jpeg</image:loc>
+      <image:title>Handpainted Madhubani Art Wooden Bangles Set for Women | Custom Handmade Traditional Bengali Bangles - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/krishnmayi-collection-hanuman-spiritual-printed-polo-t-shirt-for-men-premium-cotton-blend-maroon-half-sleeve-regular-fit</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-RE-KR-5xde/9d33f2ae2b084e489ac6ddb0e55413c2_gUlVAo57R.png</image:loc>
+      <image:title>KRISHNMAYI Collection Hanuman Spiritual Printed Polo T-Shirt for Men | Premium Cotton Blend | Maroon | Half Sleeve | Regular Fit - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-short-kurti-for-women-premium-ethnic-wear-white</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-29io/06b5fe3e1c7a4ec28eb997d2ccb88743_jP-l-DMV4.png</image:loc>
+      <image:title>Hand-Painted Madhubani Cotton Short Kurti for Women | Premium Ethnic Wear | White - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-lord-jagannath-wall-plate-traditional-pattachitra-art-wooden-wall-dec</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-rcop/94d80f4c423d4f30beeb5222a7604e58_AxewWNNimI.png</image:loc>
+      <image:title>Handcrafted Lord Jagannath Wall Plate | Traditional Pattachitra Art | Wooden Wall Dec - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-lippan-art-puja-thali-decorative-festival-wedding-pooja-plate</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-HA-9hiq/703d048959054e6283d7c8a2c726790a_rY0uCT6Jz.png</image:loc>
+      <image:title>Handcrafted Lippan Art Puja Thali | Decorative Festival &amp; Wedding Pooja Plate - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-madhubani-art-oxidised-chandbali-earrings-for-women-antique-silver-finish-statement-ethnic-earrings-handmade</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--HA-byg3/23d69c0e603f47ab9468ed5fdfc1152f_2dyLVgw-J_.png</image:loc>
+      <image:title>Handpainted Madhubani Art Oxidised Chandbali Earrings for Women | Antique Silver Finish | Statement Ethnic Earrings | Handmade - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/krishnmayi-collection-premium-krishna-front-back-printed-oversized-cotton-t-shirt-for-men-olive-green-custom-graphic-tee</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-GR-KR-b0ms/870ae6c2c3234912aeb3206ab68ee161_pfLJppFeH.png</image:loc>
+      <image:title>KRISHNMAYI Collection – Premium Krishna Front &amp; Back Printed Oversized Cotton T-Shirt for Men | Olive Green | Custom Graphic Tee - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/couple-krishna-hand-painted-cotton-kurta-set-matching-ethnic-wear-for-men-women-custom-design-teal-blue</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-BL-CO-h4ji/f2391eb243d840c591f9e41d52f2884a_tLbjHi8cu.png</image:loc>
+      <image:title>Couple Krishna Hand-Painted Cotton Kurta Set | Matching Ethnic Wear for Men &amp; Women | Custom Design | Teal Blue - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/premium-kerala-cotton-hand-painted-madhubani-saree-original-handmade-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-PR-is3g/25e6d16a2158460cadd0070b8f32b2f8_COIQ-fMjq.png</image:loc>
+      <image:title>Premium Kerala Cotton Hand-Painted Madhubani Saree | Original Handmade Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/premium-handmade-maa-kali-wall-painting-with-wooden-frame-15-x-20-inch-ready-to-hang-home-office-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-MU-PR-ea02/71a81ba8db4a465db4b82d0c52432e6d_DoxMhBwp_.jpg</image:loc>
+      <image:title>Premium Handmade Maa Kali Wall Painting with Wooden Frame | 15 x 20 Inch | Ready to Hang  | Home &amp; Office Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-sling-bag-handmade-by-shivani-mishra</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-GR-HA-zmrz/87a2d4c628bb4c0997921c9df2188bc4_OuMpbJqyu.jpg</image:loc>
+      <image:title>Handcrafted Madhubani Art Sling Bag | Handmade by Shivani Mishra - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/dh-weaves-cotton-white-gamcha-model-gt-99-300-gsm-63-28-inches</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-DH-y5no/63bfd933ba734e848b97f35a4d8afb22_U4XrmptVQ.jpg</image:loc>
+      <image:title>DH Weaves Cotton White Gamcha | Model GT-99 | 300 GSM | 63 × 28 Inches - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/custom-hand-painted-cotton-shirt-for-men-personalized-design-premium-cotton-handmade-art-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-GR-CU-fvza/d9c07aebb3a9442db2b682f5b2e07089_pcxZKwP5NR.png</image:loc>
+      <image:title>Custom Hand-Painted Cotton Shirt for Men | Personalized Design | Premium Cotton | Handmade Art Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/krishnamayi-oversized-cotton-t-shirt-krishna-inspired-back-print-premium-unisex-tee-maroon</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-GR-KR-wt4c/cd949bd33d3442a0b00bac662a9beef0_rlWQ48qUE.png</image:loc>
+      <image:title>Krishnamayi Oversized Cotton T-Shirt | Krishna Inspired Back Print | Premium Unisex Tee | Maroon - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-hand-fan</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-MU-HA-a7cs/c3d2d0970dd04329b5e336230000e556_2HJme9hWX.png</image:loc>
+      <image:title>Hand-Painted Hand Fan - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-pure-cotton-handkerchief-handmade-art-soft-reusable</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-PI-HA-ekej/fa22288a8f7f47ca9d8aede24e39fd00_jhc5eo27Q.jpg</image:loc>
+      <image:title>Handpainted Pure Cotton Handkerchief | Handmade Art | Soft &amp; Reusable - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-chura-set-traditional-bridal-bangles</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-RE-HA-k0z1/cc87a8e41de846a3a3ec325def45cc59_1ksXtPthI.png</image:loc>
+      <image:title>Hand-Painted Madhubani Chura Set | Traditional  Bridal Bangles - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-pure-cotton-kurta-for-men-madhubani-art-mustard-yellow-ethnic-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-YE-HA-cj0d/8e86adf644e14f408c2f435363a9539f_d6DbgTG7r.png</image:loc>
+      <image:title>Handpainted Pure Cotton Kurta for Men | Madhubani Art | Mustard Yellow | Ethnic Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-floral-art-bangles-turquoise-blue-premium-handmade-pair</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA--HA-ltfr/05bef293c22b458dab4477dcb76cdda8_pHX6yldgm.jpg</image:loc>
+      <image:title>Handcrafted Floral Art Bangles – Turquoise Blue | Premium Handmade Pair - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-3-zip-sling-bag-premium-canvas-crossbody-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-YE-HA-ermq/5b684438bb5145f2bdbc0594bf9fddd6_DAJ_ls8cX.png</image:loc>
+      <image:title>Handcrafted 3-Zip Sling Bag | Premium Canvas Crossbody Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-sun-motif-jute-tote-bag-eco-friendly-handmade-shopping-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-RE-HA-xmvr/55a86e4cfd1a4042a603bb8f7ffda152_U9MosEARF.png</image:loc>
+      <image:title>Handpainted Sun Motif Jute Tote Bag | Eco-Friendly Handmade Shopping Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-jute-pouch-blue-flower-butterfly-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-BR-HA-wqm4/af44f5d6c94a416897bb817570330b28_pr3Rp-ofS.png</image:loc>
+      <image:title>Handpainted Jute Pouch – Blue Flower &amp; Butterfly Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-krishna-sling-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-YE-HA-66n6/f8e4c78f94fd45e48ec186d63b00dda1_AI72fsMnB.png</image:loc>
+      <image:title>Handpainted Krishna Sling Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-pure-silk-saree-premium-artisan-collection-product-description-drape-yourself-in-timeless-elegance-with-this-exquisite-handpainted-pure-silk-saree-beautifully-handcrafted-by-skilled-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA--HA-jqsx/b1fee87c29fa4f9ab708337c06e839b0_A4BH0ZbcK.png</image:loc>
+      <image:title>Handpainted Pure Silk Saree | Premium Artisan Collection Product Description Drape yourself in timeless elegance with this exquisite Handpainted Pure Silk Saree, beautifully handcrafted by skilled art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-cotton-kurta-with-pajama-for-men-premium-madhubani-art-pink-ethnic-set</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA--HA-8vhf/584e68642d8245359cb320bc36ab3989_oJ5mj6eB3.png</image:loc>
+      <image:title>Handpainted Cotton Kurta with Pajama for Men | Premium Madhubani Art | Pink Ethnic Set - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-mini-heart-clutch-premium-designer-handmade-clutch</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-WH-HA-ifjk/fdebf4d120bc4d1485b4a842b53f6475_TCetPQ1GE.png</image:loc>
+      <image:title>Hand-Painted Mini Heart Clutch  | Premium Designer Handmade Clutch - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/set-of-2-hand-painted-butterfly-floral-cushion-covers-premium-cotton-decorative-pillow-covers-handmade-home-dcor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-WH-SE-36ag/0686c80821ea4b1187c99d093b13cfb3_YDwrlQNb0.png</image:loc>
+      <image:title>Set of 2 Hand-Painted Butterfly &amp; Floral Cushion Covers | Premium Cotton Decorative Pillow Covers | Handmade Home Décor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-pure-cotton-monitor-cover-madhubani-art-dust-scratch-protection</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA--HA-uqdx/6fce67bf199c4c318500ddacc6ec0dfa_CoUr55IAM.png</image:loc>
+      <image:title>Hand Painted Pure Cotton Monitor Cover | Madhubani Art | Dust &amp; Scratch Protection - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-laptop-bag-canvas-office-travel-tote</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-GR-AR-9v09/d360d5e76d224c30ba9444d16fdd4255_rXaIKXzjx.jpg</image:loc>
+      <image:title>Handcrafted Madhubani Art Laptop Bag | Canvas Office &amp; Travel Tote - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-krishna-art-printed-canvas-laptop-sleeve-bag-padded-laptop-carry-case-premium-cotton-canvas-fits-up-to-156-inch-laptop</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-GR-AR-lesi/052d767be0f64ba197d42c0ad0292ad7_G9wixHSqf.png</image:loc>
+      <image:title>Handmade Krishna Art Printed Canvas Laptop Sleeve Bag | Padded Laptop Carry Case | Premium Cotton Canvas | Fits Up to 15.6 Inch Laptop - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-madhubani-art-laptop-bag-premium-canvas-laptop-sleeve-padded-office-travel-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/KA-PA-WH-HA-u2kf/9312b0cf1e2043a0a3ed7c55f83b6935_SjtlFVHyJ.jpg</image:loc>
+      <image:title>Handmade Madhubani Art Laptop Bag | Premium Canvas Laptop Sleeve | Padded Office &amp; Travel Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-abstract-face-art-cotton-shirt-for-women-premium-white-designer-shirt</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-sbh2/723ceb51d05743cc90722a707e23ffa3_kB2dLaS6Nf.png</image:loc>
+      <image:title>Hand-Painted Abstract Face Art Cotton Shirt for Women | Premium White Designer Shirt - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/krishna-art-print-white-cotton-t-shirt-for-men-janmashtami-special-hand-painted-style-graphic-tee</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-WH-KR-jp8s/23938fb63f844d5d9e4779b3c7936406_9UQCOyTCrx.png</image:loc>
+      <image:title>Krishna Art Print White Cotton T-Shirt for Men | Janmashtami Special | Hand-Painted Style Graphic Tee - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/krishnamayi-janmashtami-special-hand-painted-cotton-shirt-for-men</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/-PA-WH-KR-bwho/7aea8c98f4494976a23b541a1e7b79fc_UZUJcAEqR.png</image:loc>
+      <image:title>Krishnamayi Janmashtami Special Hand-Painted Cotton Shirt for Men - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mens-winter-shawl-madhubani-art-print-soft-warm</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--HA-grn5/59fc572bf5874f62abb956f6fec0f0bd_YID5l6Yut.png</image:loc>
+      <image:title>Handcrafted Men&apos;s Winter Shawl – Madhubani Art Print | Soft &amp; Warm - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-red-rose-bouquet-premium-floral-gift</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/GI-PA-RE-HA-cop6/9a125e5e5542444c987a9c4fbfefb5e6_Z9y-9kMTg.png</image:loc>
+      <image:title>Handcrafted Red Rose Bouquet | Premium Floral Gift - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-art-paag-traditional-madhubani-painted-paag-handmade-cultural-headgear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/TR-PA-OF-MI-1e4y/e46c2b357ace45fc84e37d9d438b1618_G1g30M-MI.jpg</image:loc>
+      <image:title>Handcrafted Mithila Art Paag | Traditional Madhubani Painted Paag | Handmade Cultural Headgear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-art-paag-traditional-madhubani-painted-paag-handmade-cultural-headgear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/TR-PA-OF-MI-z92e/3a034e0accab46a7b0ede8568c6f45d9_rrWgEgZaY.jpg</image:loc>
+      <image:title>Handcrafted Mithila Art Paag | Traditional Madhubani Painted Paag | Handmade Cultural Headgear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-linen-duppata-off-white-with-yellow-border</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-u3ty/c6f5fc30d77b42c39b44d2ea7c95c6d6_7WQd1kcLw.png</image:loc>
+      <image:title>Handcrafted Madhubani Art Linen duppata Off White with Yellow Border - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-lippan-art-wall-decor-shri-shivay-namastubhyam-traditional-mud-mirror-art-sacred-home-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-ur5v/13969c77ae7d45e890c443601da083ad_9zstV0V_f.png</image:loc>
+      <image:title>Handcrafted Lippan Art Wall Decor – Shri Shivay Namastubhyam | Traditional Mud &amp; Mirror Art | Sacred Home Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/personalized-hand-painted-couple-tote-bag-with-zip-pocket-custom-name-canvas-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-YE-PE-g10b/60051115af36487da70527c3a4234283_kSGwq5YoE.png</image:loc>
+      <image:title>Personalized Hand-Painted Couple Tote Bag with Zip Pocket | Custom Name Canvas Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-custom-canvas-sling-bag-you-are-worthy-lotus-artwork-personalized-gift-handmade-by-astha-vishwas-bizhar-heritage</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-YE-HA-omac/6560a877365f4b2cb94a934f2babc6b2_Gh1QifqvB.png</image:loc>
+      <image:title>Hand-Painted Custom Canvas Sling Bag – &quot;You Are Worthy&quot; Lotus Artwork | Personalized Gift | Handmade by Astha Vishwas | BiZhar Heritage - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-red-rose-white-lily-bouquet-premium-pipe-cleaner-flower-bouquet-handmade-gift-for-birthday-anniversary-home-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-HA-i0rv/eb0806a14a0047c88909e2fe18bb3edd_I4tLPzSLv.png</image:loc>
+      <image:title>Handcrafted Red Rose &amp; White Lily Bouquet | Premium Pipe Cleaner Flower Bouquet | Handmade Gift for Birthday, Anniversary &amp; Home Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/janmashtami-special-handmade-radha-krishna-decorative-wall-plate-hand-painted-mdf-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-JA-qdoq/7bf3f4c96abc4c69be04c62638af13c7_r867EEBn6.jpg</image:loc>
+      <image:title>Janmashtami Special Handmade Radha Krishna Decorative Wall Plate | Hand-Painted MDF Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/pure-tussar-silk-hand-painted-madhubani-art-saree-by-artist-juhi-singh-premium-handmade-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--PU-h0fc/0c178ffe46af4285b9e791260a1b3885_7rZpIIMSQ.png</image:loc>
+      <image:title>Pure Tussar Silk Hand-Painted Madhubani Art Saree by Artist Juhi Singh | Premium Handmade Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-cotton-sling-bag-premium-canvas-crossbody-bag-eco-friendly-handmade-shoulder-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-o7hz/dce53b33cf2e4f30bd90e93d41e81f6f_9CLenUHZB.png</image:loc>
+      <image:title>Handcrafted Madhubani Art Cotton Sling Bag | Premium Canvas Crossbody Bag | Eco-Friendly Handmade Shoulder Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-cotton-tote-bag-with-hand-painted-lotus-camera-art-eco-friendly-reusable-shoulder-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-YE-HA-8snt/09db2454e62a4add92980be376c5c79c_Ximxr-MBs.png</image:loc>
+      <image:title>Handcrafted Cotton Tote Bag with Hand-Painted Lotus &amp; Camera Art | Eco-Friendly Reusable Shoulder Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-peacock-folk-art-jute-diary-handmade-eco-friendly-journal-traditional-art-notebook-artist-astha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-1zst/def867ffd7374b9582fa965df2cdcadf_c71UHfZAc.jpg</image:loc>
+      <image:title>Hand-Painted Peacock Folk Art Jute Diary | Handmade Eco-Friendly Journal | Traditional Art Notebook | Artist: Astha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-sun-face-jute-diary-handmade-eco-friendly-journal-traditional-folk-art-notebook-artist-astha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-e9d7/bcbca6c365224198829e4770150d02d4_xVmHlp5zxj.jpg</image:loc>
+      <image:title>Hand-Painted Sun Face Jute Diary | Handmade Eco-Friendly Journal | Traditional Folk Art Notebook | Artist: Astha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-peacock-jute-diary-handmade-eco-friendly-journal-folk-art-notebook-artist-astha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-ewyu/6c9fadfdce904cdbb4e328e3bab3308a_6GqKR6Qyx.jpg</image:loc>
+      <image:title>Hand-Painted Peacock Jute Diary | Handmade Eco-Friendly Journal | Folk Art Notebook | Artist: Astha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-jute-diary-handmade-eco-friendly-journal-traditional-folk-art-cover-artist-astha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-4x2o/fe5f9ea2f861498ebcedfb8806e0aac6_4Px1IgxfP.jpg</image:loc>
+      <image:title>Hand-Painted Jute Diary | Handmade Eco-Friendly Journal | Traditional Folk Art Cover | Artist: Astha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-jute-diary-sun-face-madhubani-art-handmade-journal-eco-friendly-notebook-artist-astha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-bspv/70edd21c41ba44839d6331a4d1399695_dX-l8V7iz.jpg</image:loc>
+      <image:title>Handpainted Jute Diary – Sun Face Madhubani Art | Handmade Journal | Eco-Friendly Notebook | Artist: Astha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/bizhar-heritage-handmade-canvas-tote-bag-for-women-hand-painted-ethnic-art-premium-cotton-canvas-reusable-eco-friendly-shoulder-bag-with-front-zipper-pocket-art-by-aastha-vishwas</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-YE-BI-mhmn/e890dd56f8c647b2b697e8a0e347e431_wtVVfQEeP.jpg</image:loc>
+      <image:title>BiZhar Heritage Handmade Canvas Tote Bag for Women | Hand-Painted Ethnic Art | Premium Cotton Canvas | Reusable Eco-Friendly Shoulder Bag with Front Zipper Pocket | Art by Aastha Vishwas - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/cotton-linen-mix-saree-madhubani-art-hand-painted-yellow-ethnic-saree-without-blouse-piece</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-CO-7zy5/9944be8eaa844564b2023623639aec52_EGqKaxePI.jpg</image:loc>
+      <image:title>Cotton Linen Mix Saree | Madhubani Art Hand Painted| Yellow Ethnic Saree | Without Blouse Piece - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-mosaic-photo-holder-base-13-9-cm-decorative-tabletop-photo-display-home-dcor-gift-without-frame</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-2g87/dd361b667971484a911a535cc23f959e_R-UyHvbIw.jpg</image:loc>
+      <image:title>Handmade Mosaic Photo Holder Base (13 × 9 cm) | Decorative Tabletop Photo Display | Home Décor &amp; Gift | Without Frame - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-lippan-art-mirror-frame-traditional-mud-mirror-wall-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-CR-HA-oh9s/1322bb4ec9bc46139ec1697ab6987474_SEzi5oOg2y.png</image:loc>
+      <image:title>Handcrafted Lippan Art Mirror Frame | Traditional Mud &amp; Mirror Wall Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-cotton-suit-set-with-dupatta-artist-bhawan-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-c3uv/0940d78ae9404bb9ab3548a1b7807fc2_7-oRZEFp4.png</image:loc>
+      <image:title>Handcrafted Madhubani Cotton Suit Set with Dupatta | Artist Bhawan Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-mirror-mosaic-resin-wall-clock-12-x-12-inch-premium-home-dcor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-c5yy/52000a2549a44282998e3cdc1b74973e_8gIn9MudO.png</image:loc>
+      <image:title>Handmade Mirror Mosaic Resin Wall Clock | 12 x 12 Inch | Premium Home Décor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/shri-radha-divine-wall-art-handmade-spiritual-home-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-SH-ggvt/274233460bcf4ff0be50b36acc62e7dc_yJhSaUcMS.png</image:loc>
+      <image:title>Shri Radha Divine Wall Art – Handmade Spiritual Home Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-silk-gamcha-15-meter-royal-fish-border-design-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-xutj/6d8619a469ed4f1983ec138a26d81bd1_E069WHz8C.png</image:loc>
+      <image:title>Hand-Painted Madhubani Silk Gamcha (1.5 Meter) – Royal Fish Border Design | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-silk-gamcha-15-meter-floral-vine-design-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-pxnh/90e49bf78e4e48ab89664a24b4a0ec54_Ox1RjdXhd.png</image:loc>
+      <image:title>Hand-Painted Madhubani Silk Gamcha (1.5 Meter) – Floral Vine Design | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-silk-gamcha-15-meter-fish-motif-heritage-stole-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-CR-HA-hj3o/2ca002dfec2f4780a3ea35e480ebc45b_yEoKpDyNd.png</image:loc>
+      <image:title>Hand-Painted Madhubani Silk Gamcha (1.5 Meter) – Fish Motif Heritage Stole | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/traditional-mithila-silk-gamcha-15-meter-yellow-madhubani-border-design-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-TR-210u/b8f367f6655c409882ee629576a0de84_tjZHC85v6.png</image:loc>
+      <image:title>Traditional Mithila Silk Gamcha (1.5 Meter) – Yellow Madhubani Border Design | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-silk-gamcha-15-meter-fish-motif-design-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-ief5/53bc26eb446341e2bcb4803d6707cf59_XHp3WNiN6.png</image:loc>
+      <image:title>Hand-Painted Madhubani Silk Gamcha (1.5 Meter) – Fish Motif Design | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-silk-gamcha-15-meter-mithila-wedding-art-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-yetz/cc02d9b3f1534d7ab21eab74246bba12_EhrqxnfGH.png</image:loc>
+      <image:title>Handcrafted Madhubani Silk Gamcha (1.5 Meter) – Mithila Wedding Art | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-silk-gamcha-15-meter-bird-floral-design-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--HA-2ake/ed442a7b2cdc496cb166eddcdabd496a__q2U7QDrO.png</image:loc>
+      <image:title>Hand-Painted Madhubani Silk Gamcha (1.5 Meter) | Bird &amp; Floral Design | Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/madhubani-heritage-art-t-shirt-handcrafted-cultural-design-by-bhawna-mishra</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--MA-xwx9/ebb3e13a2c9c4070a03121a1debd21f2_PfE1wevycn.png</image:loc>
+      <image:title>Madhubani Heritage Art T-Shirt – Handcrafted Cultural Design by Bhawna Mishra - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/pink-madhubani-print-cotton-kurti</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-PI-PI-ui0v/7b0370a6849e456789b8e70ea21c3a16_OLv7O0BbM.jpg</image:loc>
+      <image:title>Pink Madhubani Print Cotton Kurti - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-tribal-art-cotton-t-shirt-artist-sapna-sharma</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-x9ay/dcb8b575a0cc448a816b7b9ae1819da2_NaK29Vs02.png</image:loc>
+      <image:title>Handmade Tribal Art Cotton T-Shirt | Artist Sapna Sharma - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-cotton-shirt-white-premium-artistic-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-uf1d/123ddec6637942c7819441b180a92dde_fHozNrOzS.png</image:loc>
+      <image:title>Hand-Painted Madhubani Cotton Shirt – White Premium Artistic Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-jute-sling-bag-with-madhubani-motifs</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-BR-HA-x3ta/641b9cd8973046a288d27dfccd9f57dc_MoOIVwpL1.png</image:loc>
+      <image:title>Handcrafted Jute Sling Bag with Madhubani Motifs - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/pink-handpainted-mithila-art-cotton-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-PI-PI-eegv/4c4c9b3295b24dfa99baac6cd80e0620_dRVUefx9I.png</image:loc>
+      <image:title>Pink Handpainted Mithila Art Cotton Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-linen-cotton-saree-doli-kahar-theme-mithila-painting-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-nsqn/dc3423d28b91458bb1b85e24a83b87ed_j65VZTBSi.png</image:loc>
+      <image:title>Handcrafted Linen Cotton Saree – Doli Kahar Theme Mithila Painting by Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-saree-by-artist-ruchi-singh-premium-iilan-cotton-saree</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-apkl/52d4d64a158349eab8178eb1c379cae7_bLaV-rCMC.png</image:loc>
+      <image:title>Handcrafted Madhubani Art Saree by Artist Ruchi Singh – Premium Iilan Cotton Saree - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-painting-paper-silk-saree-hand-work-designer-saree-by-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-au8h/0ca3cdd012aa4e0fac713d9e835a3db7_V91SvcKIX.png</image:loc>
+      <image:title>Handcrafted Madhubani Painting Paper Silk Saree | Hand Work Designer Saree by Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/emerald-green-paper-silk-mithila-art-lehenga</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-EM-06tw/c819f1e5579c4a478ce55d709dd31683_Gmv_XQaPg.png</image:loc>
+      <image:title>Emerald Green Paper Silk Mithila Art Lehenga - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/olive-green-handpainted-linen-saree-art-by-nisha-bharti</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-OL-jwin/4332889f1e1e42be8e0dd78093bbe3af_3udOI1VIUw.png</image:loc>
+      <image:title>Olive Green Handpainted Linen Saree | Art by Nisha Bharti - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-wooden-pen-stand-with-traditional-tribal-art-artist-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-WO-HA-l4ra/819665ede7e24a6ba654d639bfc6de51_pBmlY5zHj.jpg</image:loc>
+      <image:title>Handcrafted Wooden Pen Stand with Traditional Tribal Art | Artist Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-wooden-pen-stand-with-traditional-tribal-art-artist-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-WO-HA-dtwu/99edb28c08c94abfb72416547b00b872_fAAWpqzTt.jpg</image:loc>
+      <image:title>Handcrafted Wooden Pen Stand with Traditional Tribal Art | Artist Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-wooden-pen-stand-with-traditional-tribal-art-artist-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-WO-HA-1rzr/97893717806e4405b254a258cd8672d7_ViSvJP3ZD.jpg</image:loc>
+      <image:title>Handcrafted Wooden Pen Stand with Traditional Tribal Art | Artist Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-wooden-pen-stand-with-traditional-tribal-art-artist-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-NA-HA-y366/7894edc535b44ac59443afa5831f57f5_A-hdO4S9M.jpg</image:loc>
+      <image:title>Handcrafted Wooden Pen Stand with Traditional Tribal Art | Artist Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/100-cotton-umbrella-frock-for-girls-hand-painted-peacock-dress-art-by-pallavi-singh</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-RE-10-2vis/1757dd1421aa47e78ab2e09afc6bc02f_0oFiw-2WI.jpg</image:loc>
+      <image:title>100% Cotton Umbrella Frock for Girls – Hand-Painted Peacock Dress | Art by Pallavi Singh - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-silk-madhubani-dupatta</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AB-PA-GR-HA-7akl/a9df7e2933f04513940dd67092f41957_B4dpivhpC.jpg</image:loc>
+      <image:title>Handcrafted Silk Madhubani Dupatta - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-kurta-for-men-traditional-folk-art-design-by-artist-bhavna-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-CR-HA-y0uz/fb33d0fe08ac4cf89233a37c3463b82a_IOtaN87OR.jpg</image:loc>
+      <image:title>Hand-Painted Cotton Kurta for Men | Traditional Folk Art Design | By Artist Bhavna Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-cotton-kurta-for-men-traditional-folk-art-design-by-artist-bhavna-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-9ulh/62e8c652f16d47f2b102db42ce807ba4_PqvrSZ5ocH.jpg</image:loc>
+      <image:title>Hand-Painted Cotton Kurta for Men | Traditional Folk Art Design | By Artist Bhavna Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/mithila-hand-painted-lac-lahthi-bangles-for-women-traditional-madhubani-art-handmade-bridal-festive-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-MI-tynb/d41fa2496a5943faad0d15435fd46fc7_cwLjYMO7B.png</image:loc>
+      <image:title>Mithila Hand-Painted Lac Lahthi Bangles for Women | Traditional Madhubani Art | Handmade Bridal &amp; Festive Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-art-polo-t-shirt-for-men-designed-by-anshu-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-vf0m/9f56b1cc820745ae97b98c36c9691cbf_bnVK9WsoR8.png</image:loc>
+      <image:title>Handcrafted Madhubani Art Polo T-Shirt for Men – Designed by Anshu Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/pure-tassar-silk-saree-with-handcrafted-mithila-painting</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-PU-bpfn/0f204e249c184f1f87c5e2d22269f519_fe9zQeOTe5.png</image:loc>
+      <image:title>Pure Tassar Silk Saree with Handcrafted Mithila Painting - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-painting-cotton-t-shirt-authentic-folk-art-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-hu4i/1e79af92770640aba1b372e12d741eb4_1UBS1BnO4G.png</image:loc>
+      <image:title>Handcrafted Mithila Painting Cotton T-Shirt – Authentic Folk Art by Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-painting-cotton-t-shirt-authentic-folk-art-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-HA-jikm/0c07f660ba2a493db7512ce0536bea9a_SUhs_ixL4W.png</image:loc>
+      <image:title>Handcrafted Mithila Painting Cotton T-Shirt – Authentic Folk Art by Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-wall-hanging-decor-by-hemlata-vashisth-dried-leaves-black-metal-tubes-modern-minimalist-boho-wall-art-for-home-office</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BL-HA-aosy/cdd3764d16054f4fba82b81d3f4da4b8_bdp-pKx2G.png</image:loc>
+      <image:title>Handcrafted Wall Hanging Decor by Hemlata Vashisth | Dried Leaves &amp; Black Metal Tubes | Modern Minimalist Boho Wall Art for Home &amp; Office - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-natural-jute-round-placemat-with-fringe-border-eco-friendly-table-mat-dining-home-decor-by-hemlata-vashisth</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-OF-HA-0ken/4ce44894f8a54f4d9c605a1129e9b144_DH61lJ606.png</image:loc>
+      <image:title>Handcrafted Natural Jute Round Placemat with Fringe Border | Eco-Friendly Table Mat | Dining &amp; Home Decor by Hemlata Vashisth - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mandala-wall-hanging-by-neha-thakur-colorful-boho-home-dcor-ethnic-art-piece-with-leaf-tassels</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--HA-olcn/635eb24b6f18419f9708b23e131675da_cyA2YSjfM.png</image:loc>
+      <image:title>Handcrafted Mandala Wall Hanging by Neha Thakur | Colorful Boho Home Décor | Ethnic Art Piece with Leaf Tassels - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-madhubani-fish-tote-bag-traditional-art-by-anjali-thakur</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-OF-HA-4186/44685b8ba4424f94924eade8614355a8_rLMoxV88a.png</image:loc>
+      <image:title>Handcrafted Madhubani Fish Tote Bag | Traditional Art by Anjali Thakur - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-multi-tier-brass-diya-stand-by-hemlata-vashisth-decorative-oil-lamp-festive-home-dcor-for-diwali-pooja</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-HA-wtwe/f1bcc5a5c66440caa78bdcf1d3cd18ec_o-zQ7hE5L.png</image:loc>
+      <image:title>Handcrafted Multi-Tier Brass Diya Stand by Hemlata Vashisth | Decorative Oil Lamp | Festive Home Décor for Diwali &amp; Pooja - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-butterfly-wall-art-by-hemlata-vashisth-decorative-sequin-wall-hanging-premium-home-dcor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-MU-HA-pupm/1fce5927de25414c9b1c8bc900667961_2SsGUX1uu.png</image:loc>
+      <image:title>Handcrafted Butterfly Wall Art by Hemlata Vashisth | Decorative Sequin Wall Hanging | Premium Home Décor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/madhubani-peacock-blue-handmade-traditional-mithila-painting-28-x-22-inch-artwork-by-nidhi-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA-BL-MA-qldq/f54c5ee7f5d2404cbfc310b450cbd2a6_89D6rhCpC.png</image:loc>
+      <image:title>Madhubani Peacock (Blue) – Handmade Traditional Mithila Painting | 28 x 22 Inch | Artwork by Nidhi Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/gond-tree-of-life-grand-handmade-tribal-art-painting-355-x-13-inch-paper-artwork-by-nidhi-jha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-YE-GO-b60m/1815118e22094bfa9313fab79196b124_9xZhUKfIM.png</image:loc>
+      <image:title>Gond Tree of Life (Grand) – Handmade Tribal Art Painting | 35.5 x 13 Inch | Paper Artwork by Nidhi Jha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-designer-stil-pooja-thali-sacred-om-swastik-shri-design-plate-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-iyhf/bca165f02ebe4428b17d48b42f0e5ff1__Od-JOHe6.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Designer Stil Pooja Thali | Sacred Om, Swastik &amp; Shri Design Plate | By Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-ganesha-wall-frame-traditional-kumaoni-wall-hanging-dcor-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-3v1z/3cd66152c7c84194923324f72fafa165_sWUXCb1EX.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Ganesha Wall Frame | Traditional Kumaoni Wall Hanging Décor | By Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-copper-kalash-with-traditional-tribal-art-decorative-puja-pot</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-7sdc/add668f97004404ea09de9e454d42f2f_A0ufHh8V2.png</image:loc>
+      <image:title>Handcrafted Copper Kalash with Traditional Tribal Art | Decorative &amp; Puja Pot - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-pooja-thali-set-traditional-ritual-plate-with-diyas-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-tz3z/b02234617b4340f29d5bd046089de95f_C2H9Wqhyw.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Pooja Thali Set | Traditional Ritual Plate with Diyas | By Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-copper-jug-traditional-kumaoni-design-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-1y5j/0a7d987d80c341dab39996a84a244b64_Rk7T50TKW.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Copper Jug | Traditional Kumaoni Design | By Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-puja-thali-with-om-design-traditional-hand-painted-aipan-art-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-1qsf/4c14a10d82864e4482cfca88215f24d2_U0eGomgC4.png</image:loc>
+      <image:title>Handmade Puja Thali with Om Design | Traditional Hand-Painted Aipan Art by Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-art-sling-bag-for-women-cotton-crossbody-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-OF-HA-7mfq/53e9d0d57e5d4566aeb3712899dec7cd_P4NfSS7jZ.png</image:loc>
+      <image:title>Hand painted Madhubani Art Sling Bag for Women | Cotton Crossbody Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-madhubani-art-sling-bag-for-women-cotton-crossbody-bag</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-OF-HA-193p/d3752e053fc24bb0a9b8180693c2a946_y-Oj_TDvu.png</image:loc>
+      <image:title>Handpainted Madhubani Art Sling Bag for Women | Cotton Crossbody Bag - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-fish-design-canvas-zipper-pouch-multipurpose-utility-pouch-for-women</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-OF-HA-ec4q/ee162d648d584a50803c352fe7cac6a5_Ii2ZGbuaa.png</image:loc>
+      <image:title>Hand-Painted Madhubani Fish Design Canvas Zipper Pouch | Multipurpose Utility Pouch for Women - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-madhubani-fish-design-canvas-zipper-pouch-multipurpose-utility-pouch-for-women</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-OF-HA-r6ar/b52c6dcf69d9439fbc9907047ff6587e_180r9RF3q.png</image:loc>
+      <image:title>Hand-Painted Madhubani Fish Design Canvas Zipper Pouch | Multipurpose Utility Pouch for Women - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/indian-traditional-miniature-painting-wall-art-premium-wall-hanging</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA--IN-4oq7/06eb9f9644864f43a8381d0fab91da32_n1t4Br1r9.png</image:loc>
+      <image:title>Indian Traditional Miniature Painting Wall Art | (Premium Wall Hanging) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-indian-folk-art-face-mask-reusable-mask-unisex</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BR-HA-ek3n/97be61b926214f43ba3b81c3ef2acc86_PpPR2b8er.jpg</image:loc>
+      <image:title>Hand-painted Indian Folk Art Face Mask  | Reusable Mask (Unisex) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-indian-folk-art-face-mask-reusable-mask-unisex</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BR-HA-72wy/c396a46379714ab28dbc842f541872ad_uNCYELWP2.jpg</image:loc>
+      <image:title>Hand-painted Indian Folk Art Face Mask  | Reusable Mask (Unisex) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-indian-folk-art-face-mask-reusable-mask-unisex</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BR-HA-ytxz/f38432deccbc4bd2b67a7345a29782fe_zA_tInrMS.png</image:loc>
+      <image:title>Hand-painted Indian Folk Art Face Mask  | Reusable Mask (Unisex) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/sohraimadhubani-fusion-mask-reusable-washable-designer-mask-for-men-women</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BR-SO-9s19/4dc118a83073498185c198b3cfbcd8b4_kmKITOZuu.png</image:loc>
+      <image:title>SohraiMadhubani Fusion Mask | Reusable &amp; Washable Designer Mask for Men &amp; Women - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/sohraimadhubani-fusion-mask-reusable-washable-designer-mask-for-men-women</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-BR-HA-e44e/0c4d418735a24b2b9f41b3a906665d0d_fSwf_OYeR.png</image:loc>
+      <image:title>SohraiMadhubani Fusion Mask | Reusable &amp; Washable Designer Mask for Men &amp; Women - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-elephant-mandala-printed-t-shirt-premium-cotton-unisex-casual-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-OF-HA-jzgu/814f40adc8f749ed96f9be729e5e78b5_xAaCyfKoT.png</image:loc>
+      <image:title>Handcrafted Elephant Mandala Printed T-Shirt | Premium Cotton | Unisex Casual Wear | - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-artistic-fish-design-t-shirt-premium-cotton-graphic-tee-unisex-casual-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-LI-HA-8nfl/4eb8ad54788d4bb59a6edb5a723ba51b_7x6rEIzdi.png</image:loc>
+      <image:title>Handcrafted Artistic Fish Design T-Shirt | Premium Cotton Graphic Tee |Unisex Casual Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-wall-clock-handmade-decorative-wall-hanging-clock</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-HA-jsl3/50f1e5749dd14e6daffed92a867a4733_Fq6tVzRxy.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Wall Clock | Handmade Decorative Wall Hanging Clock - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-wall-clock-handmade-decorative-wall-hanging-clock</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-HA-dlam/ba7cdb44a4704081bb43dd4b445b141f_vUF3kv1VA.jpg</image:loc>
+      <image:title>Hand-Painted Aipan Art Wall Clock | Handmade Decorative Wall Hanging Clock - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-aipan-art-wall-clock-handmade-decorative-wall-hanging-clock</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-RE-HA-scj0/d2604f99c7b34e2a8cd392cc65cecebb_y5DC3t1lB.png</image:loc>
+      <image:title>Hand-Painted Aipan Art Wall Clock | Handmade Decorative Wall Hanging Clock - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/7x7-inch-sohrai-painting-on-handmade-paper-traditional-tribal-art-handcrafted-wall-table-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-BR-7X-xico/a021929e0d2d4b26b4c3f1abf44c1bbd_TbNiGOVIz.png</image:loc>
+      <image:title>7x7 Inch Sohrai Painting on Handmade Paper | Traditional Tribal Art | Handcrafted Wall &amp; Table Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/7x7-inch-sohrai-painting-on-handmade-paper-traditional-tribal-art-handcrafted-wall-table-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-BR-7X-iocw/9da962834b254050939855341a439fe6_aO4_nW4-B.png</image:loc>
+      <image:title>7x7 Inch Sohrai Painting on Handmade Paper | Traditional Tribal Art | Handcrafted Wall &amp; Table Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/7x7-inch-sohrai-painting-on-handmade-paper-traditional-tribal-art-handcrafted-wall-table-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-BR-7X-fsqy/c299e450dced4ca78f42406dac6359bd_DZ5_rHBkn.png</image:loc>
+      <image:title>7x7 Inch Sohrai Painting on Handmade Paper | Traditional Tribal Art | Handcrafted Wall &amp; Table Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-puja-thali-with-ganesh-ji-design-traditional-hand-painted-aipan-art-by-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-ab0q/20b143b4b3e04a19ba875205a3402ab2_yKWaVvhCf.png</image:loc>
+      <image:title>Handmade Puja Thali with Ganesh ji Design | Traditional Hand-Painted Aipan Art by Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/radha-krishna-handmade-folk-art-painting-traditional-wall-decor-by-anjali-thakur</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA-RE-RA-zmin/00380554b0664d83a6480bdc02b6c9aa_c9XVqBeMh.png</image:loc>
+      <image:title>Radha Krishna Handmade Folk Art Painting | Traditional Wall Decor | By Anjali Thakur - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handpainted-madhubani-dulha-paag-with-pearl-sehra-premium-wedding-headgear-artist-bhawana-jha-mithilani-dhiya-rani-pink-base</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/TR-PA-RA-HA-rv8b/c5342d5c38144c26812b02d6014b2b9f_8o0lKcp5O.png</image:loc>
+      <image:title>Handpainted Madhubani Dulha Paag with Pearl Sehra – Premium Wedding Headgear | Artist Bhawana Jha | Mithilani Dhiya| Rani Pink (Base) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/maithili-hand-painted-cotton-gamchha-by-artist-vidya-jha-pure-cotton-madhubani-art-traditional-mithila-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-WH-MA-7fa0/4857f4717ba44ee0ae72d6bdf5dc69a4_3a4NLaYj8.jpg</image:loc>
+      <image:title>Maithili Hand-Painted Cotton Gamchha by Artist Vidya Jha | Pure Cotton Madhubani Art | Traditional Mithila Design - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/product-title-handmade-madhubani-peacock-painting-96-inch-on-brustro-paper-original-artwork-by-pallavi-singh</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA-YE-PR-bz1u/6e2933caad71401f96c076c148daa789_eWi9vMHBX.jpg</image:loc>
+      <image:title>Product Title: Handmade Madhubani Peacock Painting (9×6 Inch) on Brustro Paper | Original Artwork by Pallavi Singh - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-madhubani-peacock-painting-129-inch-wall-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA--HA-syhm/5672d1414d7340cf836698028fdb74d4_snZqf5rIP.jpg</image:loc>
+      <image:title>Handmade Madhubani Peacock Painting | 12×9 Inch Wall Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-silk-cotton-dupatta-with-madhubani-art-design-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-TU-HA-kvd7/c8aac96e2a1d4afda71bcf0fc9162432_gEgWFwGqV.jpg</image:loc>
+      <image:title>Handcrafted Silk Cotton Dupatta with Madhubani Art Design – By Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-silk-cotton-dupatta-with-madhubani-art-design-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA--HA-8e1p/51003ae206d448b7975de8c799f1206a_IIJ7XzF2-.jpg</image:loc>
+      <image:title>Handcrafted Silk Cotton Dupatta with Madhubani Art Design – By Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/elegant-handcrafted-silk-dupatta-with-floral-grid-design-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-YE-EL-o1up/37505d86928246df8f857f098bb74a40_rSw4UFBUl.jpg</image:loc>
+      <image:title>Elegant Handcrafted Silk Dupatta with Floral Grid Design – By Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/elegant-hand-painted-cotton-dupatta-with-madhubani-border-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/HA-PA-GR-EL-j9gz/96ac3e1cc66944cb9a21d016c79f4044_cUYLGjqji.jpg</image:loc>
+      <image:title>Elegant Hand-Painted Cotton Dupatta with Madhubani Border | By Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/kids-ethnic-kurta-with-dupatta-set-boys-hand-painted-madhubani-premium-cotton-festive-wear</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-YE-KI-r8ih/bab1781826574766a88707375b42e3da_5sgCgGFan.jpg</image:loc>
+      <image:title>Kids Ethnic Kurta with Dupatta Set (Boys) | Hand-Painted Madhubani | Premium Cotton | Festive Wear - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-madhubani-painting-of-lord-ganesha-vibrant-folk-art-on-handmade-paper-arist-pallavi-singh</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA-OR-HA-pa2k/21ac7e4f6f5d4fc28a6641566701b1e3_Jm2Qjwt3l.jpg</image:loc>
+      <image:title>Handmade Madhubani Painting of Lord Ganesha | Vibrant Folk Art on Handmade Paper Arist - Pallavi Singh - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-madhubani-bird-painting-artist-rishu-thakur</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/MA-PA-RE-HA-ujfy/48912fd4a7bf4670a0872b21fb26bc07_hkyKO8RrW.jpg</image:loc>
+      <image:title>Handmade Madhubani Bird Painting  Artist Rishu Thakur - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-silk-madhubani-paag-traditional-mithila-headgear-made-by-bhavna-jha-team</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA-RE-HA-w5gg/a7e2ae355362467f81d39f0a87091c96_vH5FvuJhl.jpg</image:loc>
+      <image:title>Handcrafted Silk Madhubani Paag – Traditional Mithila Headgear (Made by Bhavna Jha &amp; Team) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-aipan-art-cotton-cloth-neem-karoli-baba-design-artist-harshita-dangwal</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/IN-PA-RE-HA-ebqy/ddff791d21d448abb77bbaeabcd3f8e0_GixqE88wE.png</image:loc>
+      <image:title>Handcrafted Aipan Art Cotton Cloth – Neem Karoli Baba Design | Artist Harshita Dangwal - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-sohrai-painting-traditional-tribal-art-wall-hanging-decor-by-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/PA-PA-GR-HA-qqux/aa48d5e0c37f48518f91e4a1b3849d87_X3Te42KQn.jpg</image:loc>
+      <image:title>Handmade Sohrai Painting – Traditional Tribal Art | Wall Hanging Decor | By Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-sohrai-painting-traditional-tribal-art-wall-hanging-decor-by-shana-khatun</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/PA-PA-GR-HA-uksm/60484fca47ac4c23b837ad0e48c0b5fa_4TalWyo5P.jpg</image:loc>
+      <image:title>Handmade Sohrai Painting – Traditional Tribal Art | Wall Hanging Decor | By Shana Khatun - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-painting-lehenga-set-pure-cotton-fabric-hand-work-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-RE-HA-5875/b03fd669a3794934ae02becdcee3530a_yw6YlMi0a.jpg</image:loc>
+      <image:title>Handcrafted Mithila Painting Lehenga Set – Pure Cotton Fabric | Hand Work by Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-mithila-art-cotton-suit-set-kurti-pajama-dupatta-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-YE-HA-5yqu/2ea2d0a8afef46eaaf108ef2fcb6c247__lijln7vM.jpg</image:loc>
+      <image:title>Hand-Painted Mithila Art Cotton Suit Set – Kurti, Pajama &amp; Dupatta | By Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-mithila-painting-cotton-t-shirt-artist-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-WH-HA-jgd2/1ce0c6812cd54f45a9dbb7addf097d15_BqJEUN3NW.jpg</image:loc>
+      <image:title>Handcrafted Mithila Painting Cotton T-Shirt – Artist Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-lippan-art-wall-plate-festive-special-edition</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AC-PA--HA-tzsc/61333ff73412421b83b50d48db275101_yFhhfLxXM.jpg</image:loc>
+      <image:title>Handcrafted Lippan Art Wall Plate – Festive Special Edition - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/mithila-painting-cotton-bedsheet-handcrafted-art-by-ved-prabha</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/BE-PA-WH-MI-ci7l/33343650d5bc45ff86db91fdcbc51fdd_DwgjpN2iR.jpg</image:loc>
+      <image:title>Mithila Painting Cotton Bedsheet – Handcrafted Art by Ved Prabha - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/madhubani-mithila-hand-painted-wall-art-peacock-fish-motif</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/PA-PA-YE-MA-3lo1/500c67c7256145139b858229d26188ee_6aWYfuYHJ.jpg</image:loc>
+      <image:title>Madhubani (Mithila) Hand-Painted Wall Art – Peacock Fish Motif - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/ved-prabha-men-mithila-painting-hand-work-cotton-kurta-traditional-maithili-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-GR-VE-f35j/533b8068ee04402798c80af1ba6febf7_gJ1FiDCUe.jpg</image:loc>
+      <image:title>Ved Prabha Men Mithila Painting Hand Work Cotton Kurta (Traditional Maithili Design) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/ved-prabha-men-mithila-painting-hand-work-cotton-kurta-maithili-art-design-white</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-WH-VE-kwcw/26bb396c3d114f0aa72686eaa33cc6b2_poP9NhGrg.jpg</image:loc>
+      <image:title>Ved Prabha Men Mithila Painting Hand Work Cotton Kurta (Maithili Art Design, White) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/ved-prabha-mithila-painting-hand-work-cotton-kurti-suit-set-with-pajama-dupatta-maithili-design</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-GR-VE-8uhk/22817558bf2642eda778b42a47c6bc5c_Ph6H57BP2.jpg</image:loc>
+      <image:title>Ved Prabha Mithila Painting Hand Work Cotton Kurti Suit Set with Pajama &amp; Dupatta (Maithili Design) - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-painted-mithila-cotton-kurta-with-silk</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/CL-PA-WH-HA-2ir8/b5eb92fa917446c6a0d866bc6d5de50f_RAlHOt1l-.jpg</image:loc>
+      <image:title>Hand-Painted Mithila Cotton Kurta with Silk - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/ganesh-ji-wall-frame-traditional-handcrafted-artwork-by-rishu-thakur</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/PA-PA-WH-GA-3q69/81abf8a72ddb4e2ab36c19efe2afbf72_QxRuCY525.jfif</image:loc>
+      <image:title>Ganesh Ji Wall Frame – Traditional Handcrafted Artwork by Rishu Thakur - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/traditional-madhubani-wall-art-frame-handcrafted-folk-painting-artist-neha-thakur</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/PA-PA-RE-TR-1ym7/dcabdc8bdb5f46d1818f684ed8eac5b2_7gCtCnB07.jpeg</image:loc>
+      <image:title>Traditional Madhubani Wall Art Frame – Handcrafted Folk Painting | Artist Neha Thakur - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handcrafted-jharokha-art-frame-traditional-indian-decor</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145//paintings/AR-PA--HA-l886/a59e1f75cfec4cdda9540ba106956c13_XkK2mmxbi.jfif</image:loc>
+      <image:title>Handcrafted Jharokha Art Frame – Traditional Indian Decor - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/hand-made-mithila-madhubani-painting</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145/paintings/HA-PA-RE-03/WhatsApp%20Image%202026-02-08%20at%205.52.44%20PM%20(3).jpeg?updatedAt=1770800914748</image:loc>
+      <image:title>Hand-Made Mithila (Madhubani) Painting - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/maithili-painting-handcrafted-folk-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145/paintings/MA-PA-BL-04/WhatsApp%20Image%202026-02-08%20at%206.09.10%20PM.jpeg?updatedAt=1770801265183</image:loc>
+      <image:title>Maithili Painting – Handcrafted Folk Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bizharheritage.com/product/handmade-madhubani-radha-krishna-wall-hanging-painting-a3-size-traditional-maithili-art</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/bawe6145/paintings/HA-PA-CR-16/WhatsApp%20Image%202026-02-11%20at%206.09.28%20PM.jpeg?updatedAt=1770814178983</image:loc>
+      <image:title>Handmade Madhubani Radha Krishna Wall Hanging Painting – A3 Size Traditional Maithili Art - BiZhar Heritage</image:title>
+      <image:caption>Authentic handcrafted Indian artwork by BiZhar Heritage</image:caption>
+    </image:image>
+  </url>
 </urlset>

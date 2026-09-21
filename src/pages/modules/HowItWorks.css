@@ -1,0 +1,535 @@
+/* ==========================================================================
+   How It Works - Luxury Process Section (HowItWorks.css)
+   ========================================================================== */
+
+.heritage-how-section {
+  position: relative;
+  padding: 85px 0 95px;
+  background: linear-gradient(180deg, #FAF7F2 0%, #FFFDF9 50%, #FAF6EE 100%);
+  overflow: hidden;
+  border-top: 1px solid rgba(217, 119, 6, 0.12);
+  border-bottom: 1px solid rgba(217, 119, 6, 0.12);
+}
+
+/* Ambient glow blobs */
+.heritage-how-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(80px);
+  z-index: 0;
+}
+
+.heritage-how-glow-1 {
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, rgba(217, 119, 6, 0.03) 60%, transparent 70%);
+  top: -100px;
+  left: -120px;
+}
+
+.heritage-how-glow-2 {
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(184, 85, 14, 0.1) 0%, rgba(139, 37, 0, 0.02) 60%, transparent 70%);
+  bottom: -120px;
+  right: -140px;
+}
+
+.heritage-how-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Section Header */
+.heritage-how-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 55px;
+}
+
+.heritage-how-eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(184, 85, 14, 0.08);
+  border: 1px solid rgba(184, 85, 14, 0.2);
+  padding: 6px 16px;
+  border-radius: 30px;
+  color: #B8550E;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.heritage-how-sparkle-icon {
+  color: #D97706;
+  font-size: 0.9rem;
+}
+
+.heritage-how-title {
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 600;
+  color: #261E14;
+  letter-spacing: -0.5px;
+  line-height: 1.18;
+  margin: 0 0 14px;
+}
+
+.heritage-how-subtitle {
+  font-size: clamp(0.95rem, 1.8vw, 1.08rem);
+  color: #6B5E51;
+  line-height: 1.7;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Timeline Wrapper */
+.heritage-how-timeline-wrapper {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+/* Desktop Connecting Progress Line */
+.heritage-how-desktop-line {
+  position: absolute;
+  top: 32px;
+  left: 60px;
+  right: 60px;
+  height: 3px;
+  background: rgba(217, 119, 6, 0.18);
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.heritage-how-desktop-line-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  transform-origin: left;
+  background: linear-gradient(90deg, #B8550E 0%, #D97706 40%, #EA580C 80%, #059669 100%);
+  border-radius: 4px;
+  box-shadow: 0 0 12px rgba(217, 119, 6, 0.5);
+}
+
+.heritage-how-line-traveler {
+  position: absolute;
+  top: -4px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 2px solid #D97706;
+  box-shadow: 0 0 10px #F59E0B, 0 0 18px rgba(245, 158, 11, 0.8);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* Mobile Line (Hidden on desktop) */
+.heritage-how-mobile-line {
+  display: none;
+}
+
+/* Grid for 4 Step Columns */
+.heritage-how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.heritage-how-card-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.heritage-how-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Step Node (Number Circle) */
+.heritage-how-node-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 3;
+}
+
+.heritage-how-node {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 2px solid #D97706;
+  box-shadow: 0 8px 24px rgba(184, 85, 14, 0.16), 0 2px 6px rgba(0, 0, 0, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.heritage-how-card:hover .heritage-how-node {
+  transform: scale(1.12);
+  background: linear-gradient(135deg, #B8550E 0%, #D97706 100%);
+  border-color: #F59E0B;
+  box-shadow: 0 12px 30px rgba(217, 119, 6, 0.35);
+}
+
+.heritage-how-node-number {
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #8B2500;
+  transition: color 0.3s ease;
+}
+
+.heritage-how-card:hover .heritage-how-node-number {
+  color: #FFFFFF;
+}
+
+.heritage-how-node-pulse {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px dashed rgba(217, 119, 6, 0.35);
+  animation: heritage-pulse-rotate 12s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes heritage-pulse-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Card Inner */
+.heritage-how-card-inner {
+  background: #FFFFFF;
+  border: 1px solid rgba(217, 119, 6, 0.16);
+  border-radius: 20px;
+  padding: 28px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  box-shadow: 0 8px 25px rgba(38, 30, 20, 0.04), 0 2px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.heritage-how-card-inner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #B8550E 0%, #D97706 50%, #EA580C 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.heritage-how-card:hover .heritage-how-card-inner {
+  transform: translateY(-6px);
+  border-color: rgba(217, 119, 6, 0.38);
+  box-shadow: 0 20px 45px rgba(184, 85, 14, 0.12), 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.heritage-how-card:hover .heritage-how-card-inner::before {
+  opacity: 1;
+}
+
+/* Card Top: Icon & Badge */
+.heritage-how-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.heritage-how-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.heritage-how-card:hover .heritage-how-icon-box {
+  transform: scale(1.08) rotate(3deg);
+}
+
+.heritage-how-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.04);
+  color: #786C5E;
+}
+
+/* Card Content */
+.heritage-how-card-content {
+  margin-bottom: 22px;
+}
+
+.heritage-how-step-indicator {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #B8550E;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.heritage-how-step-title {
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #261E14;
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+
+.heritage-how-step-desc {
+  font-size: 0.9rem;
+  color: #6B5E51;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Card Footer Action */
+.heritage-how-card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px dashed rgba(217, 119, 6, 0.15);
+}
+
+.heritage-how-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid;
+  background: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.heritage-how-action-btn:hover {
+  background: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.heritage-how-btn-arrow {
+  transition: transform 0.3s ease;
+}
+
+.heritage-how-action-btn:hover .heritage-how-btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Trust Banner at Bottom */
+.heritage-how-trust-banner {
+  margin-top: 40px;
+  padding: 18px 28px;
+  background: #FFFFFF;
+  border: 1px solid rgba(217, 119, 6, 0.18);
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+}
+
+.heritage-how-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #5A4E42;
+}
+
+.heritage-how-trust-icon {
+  color: #059669;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.heritage-how-trust-divider {
+  width: 1px;
+  height: 18px;
+  background: rgba(217, 119, 6, 0.2);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+/* Tablet (2x2 Grid) */
+@media (max-width: 1024px) {
+  .heritage-how-section {
+    padding: 70px 0 80px;
+  }
+
+  .heritage-how-desktop-line {
+    display: none;
+  }
+
+  .heritage-how-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+
+  .heritage-how-node-wrapper {
+    margin-bottom: 18px;
+  }
+
+  .heritage-how-trust-banner {
+    border-radius: 20px;
+    padding: 18px 20px;
+  }
+}
+
+/* Mobile (Vertical Single-Column Timeline) */
+@media (max-width: 640px) {
+  .heritage-how-section {
+    padding: 55px 0 65px;
+  }
+
+  .heritage-how-container {
+    padding: 0 16px;
+  }
+
+  .heritage-how-header {
+    margin-bottom: 40px;
+    text-align: left;
+  }
+
+  .heritage-how-timeline-wrapper {
+    position: relative;
+    padding-left: 28px;
+  }
+
+  /* Vertical illuminated progress line on mobile */
+  .heritage-how-mobile-line {
+    display: block;
+    position: absolute;
+    top: 20px;
+    bottom: 20px;
+    left: 8px;
+    width: 3px;
+    background: rgba(217, 119, 6, 0.18);
+    border-radius: 3px;
+    z-index: 1;
+  }
+
+  .heritage-how-mobile-line-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: top;
+    background: linear-gradient(180deg, #B8550E 0%, #D97706 40%, #EA580C 80%, #059669 100%);
+    box-shadow: 0 0 10px rgba(217, 119, 6, 0.4);
+    border-radius: 3px;
+  }
+
+  .heritage-how-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .heritage-how-card {
+    position: relative;
+  }
+
+  .heritage-how-node-wrapper {
+    position: absolute;
+    left: -48px;
+    top: 16px;
+    margin-bottom: 0;
+    z-index: 4;
+  }
+
+  .heritage-how-node {
+    width: 42px;
+    height: 42px;
+    border-width: 1.5px;
+  }
+
+  .heritage-how-node-number {
+    font-size: 1.1rem;
+  }
+
+  .heritage-how-node-pulse {
+    inset: -4px;
+  }
+
+  .heritage-how-card-inner {
+    padding: 22px 18px;
+    border-radius: 16px;
+  }
+
+  .heritage-how-trust-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    border-radius: 16px;
+    padding: 16px;
+  }
+
+  .heritage-how-trust-divider {
+    display: none;
+  }
+}
+
+/* Accessibility: prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .heritage-how-node-pulse {
+    animation: none;
+  }
+
+  .heritage-how-desktop-line-progress,
+  .heritage-how-mobile-line-progress,
+  .heritage-how-line-traveler {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+}

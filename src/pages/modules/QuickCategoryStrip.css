@@ -1,0 +1,131 @@
+/* Quick Category Strip Styling */
+
+.heritage-quick-categories {
+  padding: 16px 0 24px;
+  background-color: var(--color-bg);
+  width: 100%;
+  overflow: hidden;
+}
+
+.heritage-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+@media (max-width: 1280px) {
+  .heritage-quick-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heritage-quick-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-bottom: 6px;
+    gap: 10px;
+    margin-left: calc(-1 * clamp(16px, 3.5vw, 32px));
+    margin-right: calc(-1 * clamp(16px, 3.5vw, 32px));
+    padding-left: clamp(16px, 3.5vw, 32px);
+    padding-right: clamp(16px, 3.5vw, 32px);
+  }
+  
+  .heritage-quick-grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .heritage-quick-tile {
+    flex: 0 0 220px;
+    min-width: 220px;
+    scroll-snap-align: start;
+  }
+}
+
+.heritage-quick-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.heritage-quick-tile:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.heritage-quick-thumb-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: #F2ECE3;
+}
+
+.heritage-quick-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-fast);
+}
+
+.heritage-quick-tile:hover .heritage-quick-thumb {
+  transform: scale(1.08);
+}
+
+.heritage-quick-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.heritage-quick-tag {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.heritage-quick-name {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 1px 0 0;
+}
+
+.heritage-quick-arrow {
+  color: var(--color-text-subtle);
+  transition: transform var(--transition-fast), color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.heritage-quick-tile:hover .heritage-quick-arrow {
+  color: var(--color-primary);
+  transform: translateX(3px);
+}

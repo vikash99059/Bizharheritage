@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 
 
 
@@ -124,12 +125,40 @@ const BlogComponent = () => {
 
 
   return (
-    <div className="blog-page">
-      <div className="top-bar">
-        <h2>
-          Bihar & Jharkhand <span style={{ color: "black" }}>Heritage Blogs</span>
-        </h2>
-      </div>
+    <>
+      <Helmet>
+        <title>Heritage Chronicles & Cultural Stories | Bihar & Jharkhand | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Explore insightful chronicles, travel stories, ancient history, and cultural discoveries from Bihar and Jharkhand — from Nalanda and Bodh Gaya to tribal traditions."
+        />
+        <meta
+          name="keywords"
+          content="Bihar heritage blogs, Jharkhand history articles, Nalanda university facts, Bodh Gaya travel guide, Indian folk art chronicles"
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/blog" />
+
+        {/* OpenGraph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="BiZhar Heritage" />
+        <meta property="og:title" content="Heritage Chronicles & Cultural Stories | BiZhar Heritage" />
+        <meta property="og:description" content="Explore insightful chronicles, travel stories, ancient history, and cultural discoveries from Bihar and Jharkhand." />
+        <meta property="og:url" content="https://www.bizharheritage.com/blog" />
+        <meta property="og:image" content="https://www.bizharheritage.com/og-image.jpg" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Heritage Chronicles & Cultural Stories" />
+        <meta name="twitter:description" content="Explore insightful chronicles, travel stories, and cultural discoveries from Bihar and Jharkhand." />
+        <meta name="twitter:image" content="https://www.bizharheritage.com/og-image.jpg" />
+      </Helmet>
+
+      <div className="blog-page">
+        <div className="top-bar">
+          <h1>
+            Bihar & Jharkhand <span style={{ color: "black" }}>Heritage Blogs</span>
+          </h1>
+        </div>
 
       <div className="blog-list">
         {blogs.map(blog => (
@@ -509,8 +538,10 @@ const BlogComponent = () => {
         }
       `}</style>
     </div>
+    </>
   );
 };
 
 export default BlogComponent;
+
 

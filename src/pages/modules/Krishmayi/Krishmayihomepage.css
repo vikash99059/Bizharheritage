@@ -1,0 +1,390 @@
+/* ==========================================================================
+   Krishnmayi Organic Luxury Homepage Styling
+   Earthy Forest Green (#14241B) + Warm Gold (#C5A059) + Pure White (#FFFFFF)
+   ========================================================================== */
+
+.krish-homepage-root {
+  background-color: #FAF7F2;
+  color: #1C1917;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* ================= 1. HERO CAROUSEL ================= */
+.krish-hero-section {
+  position: relative;
+  width: 100%;
+  height: clamp(480px, 68vh, 640px);
+  background-color: #0E1A14;
+  overflow: hidden;
+}
+
+.krish-hero-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.krish-hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s ease, transform 6s cubic-bezier(0.25, 1, 0.5, 1);
+  transform: scale(1.04);
+  display: flex;
+  align-items: center;
+}
+
+.krish-hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+.krish-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(14, 26, 20, 0.88) 0%,
+    rgba(14, 26, 20, 0.65) 55%,
+    rgba(14, 26, 20, 0.3) 100%
+  );
+  pointer-events: none;
+}
+
+.krish-hero-container {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+}
+
+.krish-hero-content {
+  max-width: 680px;
+  animation: heroContentFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes heroContentFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.krish-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(197, 160, 89, 0.18);
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  backdrop-filter: blur(6px);
+  color: #C5A059;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 5px 14px;
+  border-radius: var(--radius-full, 9999px);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.krish-gold-icon {
+  color: #C5A059;
+}
+
+.krish-hero-title {
+  font-family: var(--font-serif, 'Cormorant Garamond', serif);
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.12;
+  margin: 0 0 16px 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.krish-hero-desc {
+  font-size: clamp(0.95rem, 1.4vw, 1.1rem);
+  color: #E6DCCD;
+  line-height: 1.6;
+  margin: 0 0 28px 0;
+  max-width: 580px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.krish-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.krish-btn-hero-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #C5A059;
+  color: #14241B;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 13px 28px;
+  border-radius: var(--radius-sm, 6px);
+  text-decoration: none;
+  box-shadow: 0 4px 18px rgba(197, 160, 89, 0.35);
+  transition: all var(--transition-fast, 160ms ease);
+}
+
+.krish-btn-hero-primary:hover {
+  background-color: #D4AF37;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(197, 160, 89, 0.5);
+}
+
+.krish-btn-hero-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(37, 211, 102, 0.18);
+  border: 1px solid rgba(37, 211, 102, 0.45);
+  backdrop-filter: blur(6px);
+  color: #25D366;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 13px 22px;
+  border-radius: var(--radius-sm, 6px);
+  text-decoration: none;
+  transition: all var(--transition-fast, 160ms ease);
+}
+
+.krish-btn-hero-whatsapp:hover {
+  background-color: #25D366;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Arrows */
+.krish-hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: rgba(14, 26, 20, 0.6);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  color: #FAF7F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all var(--transition-fast);
+}
+
+.krish-hero-arrow:hover {
+  background-color: #C5A059;
+  color: #14241B;
+  border-color: #C5A059;
+}
+
+.krish-arrow-prev {
+  left: 20px;
+}
+
+.krish-arrow-next {
+  right: 20px;
+}
+
+/* Dots */
+.krish-hero-dots {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+}
+
+.krish-hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.35);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.krish-hero-dot.active {
+  width: 28px;
+  border-radius: var(--radius-full, 9999px);
+  background-color: #C5A059;
+}
+
+/* ================= 2. TRUST PILLARS ================= */
+.krish-trust-section {
+  padding: 36px 0;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E8E0D5;
+}
+
+.krish-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.krish-trust-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 12px;
+}
+
+.krish-trust-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md, 8px);
+  background-color: rgba(20, 36, 27, 0.06);
+  border: 1px solid rgba(20, 36, 27, 0.1);
+  color: #14241B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.krish-trust-info h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #14241B;
+  margin: 0 0 4px 0;
+}
+
+.krish-trust-info p {
+  font-size: 0.82rem;
+  color: #57534E;
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* ================= 3. STORY & ARTISAN PHILOSOPHY ================= */
+.krish-story-section {
+  padding: 70px 0;
+  background: linear-gradient(135deg, #14241B 0%, #0E1A14 100%);
+  color: #FAF7F2;
+}
+
+.krish-story-box {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.krish-story-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #C5A059;
+  margin-bottom: 12px;
+}
+
+.krish-story-title {
+  font-family: var(--font-serif, 'Cormorant Garamond', serif);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.25;
+  margin: 0 0 18px 0;
+}
+
+.krish-story-text {
+  font-size: 0.98rem;
+  color: #D6CABA;
+  line-height: 1.8;
+  margin: 0 0 32px 0;
+}
+
+.krish-story-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.krish-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.krish-stat-item strong {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #C5A059;
+  font-family: var(--font-sans);
+}
+
+.krish-stat-item span {
+  font-size: 0.8rem;
+  color: #A39684;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.krish-stat-divider {
+  width: 1px;
+  height: 36px;
+  background-color: rgba(197, 160, 89, 0.3);
+}
+
+.krish-story-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(197, 160, 89, 0.2);
+  border: 1px solid #C5A059;
+  color: #FFFFFF;
+  padding: 12px 28px;
+  border-radius: var(--radius-full, 9999px);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.krish-story-btn:hover {
+  background-color: #C5A059;
+  color: #14241B;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .krish-hero-section {
+    height: 480px;
+  }
+  .krish-hero-arrow {
+    display: none;
+  }
+  .krish-story-stats {
+    gap: 16px;
+  }
+  .krish-stat-divider {
+    display: none;
+  }
+}

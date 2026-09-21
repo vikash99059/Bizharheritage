@@ -1,0 +1,58 @@
+/* Toast.css */
+.heritage-toast-container {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.heritage-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-gold);
+  border-left: 4px solid var(--color-primary);
+  color: var(--color-text);
+  padding: 14px 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  font-size: 0.9rem;
+  font-weight: 500;
+  min-width: 280px;
+  max-width: 420px;
+  animation: toastSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes toastSlideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.heritage-toast-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .heritage-toast-container {
+    bottom: 20px;
+    right: 16px;
+    left: 16px;
+  }
+  .heritage-toast {
+    min-width: unset;
+    width: 100%;
+  }
+}

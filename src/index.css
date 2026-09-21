@@ -1,13 +1,415 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* ==========================================================================
+   BiZhar Heritage — Centralized Design Tokens & Typography System
+   Earthy Heritage Luxury Aesthetic: Museum Elegance + Modern D2C Shopping
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* Color Palette — Earthy Heritage Luxury */
+  --color-bg: #FAF7F2;               /* Warm Ivory / Raw Silk */
+  --color-bg-alt: #F4EFE6;           /* Sand / Light Linen */
+  --color-surface: #FFFFFF;          /* Pure White Surface */
+  --color-surface-soft: #FDFCFA;     /* Warm White Surface */
+  
+  /* Text & Inks */
+  --color-text: #1C1917;             /* Deep Charcoal */
+  --color-text-muted: #57534E;       /* Warm Stone Grey */
+  --color-text-subtle: #78716C;      /* Light Warm Stone */
+  --color-text-light: #A8A29E;       /* Pale Stone */
+  
+  /* Brand Heritage Accents */
+  --color-primary: #8C3B1E;          /* Terracotta / Muted Rust */
+  --color-primary-hover: #722F16;    /* Deep Rust */
+  --color-primary-light: #FBF4F0;    /* Terracotta Tint */
+  --color-primary-border: rgba(140, 59, 30, 0.25);
+  
+  --color-gold: #C5A059;             /* Antique Gold */
+  --color-gold-hover: #B08D45;       /* Deep Antique Gold */
+  --color-gold-light: #F7F2E7;       /* Antique Gold Tint */
+  --color-gold-border: rgba(197, 160, 89, 0.35);
+
+  --color-earth: #3E2D20;            /* Deep Earth Brown */
+  --color-forest: #223B2F;           /* Forest Heritage Green */
+  --color-forest-light: #EBF1EE;     /* Forest Green Tint */
+  --color-success: #15803D;
+
+  /* Borders & Dividers */
+  --color-border: #E8E0D5;           /* Light Warm Border */
+  --color-border-subtle: #F2ECE3;    /* Very Subtle Border */
+  --color-border-strong: #D5C8B8;    /* Strong Warm Border */
+
+  /* Shadows (Subtle, Refined, Premium) */
+  --shadow-xs: 0 1px 2px rgba(35, 25, 15, 0.04);
+  --shadow-sm: 0 2px 6px -1px rgba(35, 25, 15, 0.05), 0 1px 4px -1px rgba(35, 25, 15, 0.03);
+  --shadow-md: 0 6px 18px -3px rgba(35, 25, 15, 0.08), 0 2px 6px -2px rgba(35, 25, 15, 0.04);
+  --shadow-lg: 0 14px 32px -6px rgba(35, 25, 15, 0.11), 0 4px 10px -2px rgba(35, 25, 15, 0.05);
+  --shadow-xl: 0 22px 44px -8px rgba(35, 25, 15, 0.15);
+
+  /* Border Radii */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Playfair Display', 'Cormorant Garamond', serif;
+
+  /* Transitions */
+  --transition-fast: 160ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 260ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout Containers */
+  --container-max: 1380px;
+  --container-narrow: 1100px;
+  --header-height: 124px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Global Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(140, 59, 30, 0.2);
+  color: var(--color-primary);
+}
+
+/* Typography Base Styles */
+h1, h2, h3, h4, h5, h6,
+.serif-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--color-text);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+p, span, a, button, input, textarea, select {
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+/* Core Layout Container */
+.heritage-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(16px, 3.5vw, 32px);
+  padding-right: clamp(16px, 3.5vw, 32px);
+}
+
+.heritage-container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(16px, 3.5vw, 32px);
+  padding-right: clamp(16px, 3.5vw, 32px);
+}
+
+/* Eyebrow & Badges */
+.heritage-eyebrow {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.heritage-badge-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background-color: var(--color-gold-light);
+  color: #7D5C1E;
+  border: 1px solid var(--color-gold-border);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+}
+
+.heritage-badge-terracotta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary-border);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+}
+
+/* Section Headers */
+.heritage-section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.heritage-section-header-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.heritage-section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.heritage-section-subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+.heritage-view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.heritage-view-all-link:hover {
+  color: var(--color-primary-hover);
+  transform: translateX(3px);
+}
+
+/* Editorial Dividers */
+.editorial-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 2.5rem 0;
+}
+
+.editorial-divider::before,
+.editorial-divider::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(to right, transparent, var(--color-border), transparent);
+}
+
+.editorial-divider-gem {
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-gold);
+  transform: rotate(45deg);
+  border-radius: 1px;
+}
+
+/* Primary Button System */
+.btn-heritage-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--color-primary);
+  color: #FFFFFF !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 10px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-primary);
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-normal);
+  text-decoration: none;
+}
+
+.btn-heritage-primary:hover {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+  color: #FFFFFF !important;
+}
+
+.btn-heritage-primary:active {
+  transform: translateY(0);
+}
+
+.btn-heritage-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+  color: var(--color-text) !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 10px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  transition: all var(--transition-normal);
+  text-decoration: none;
+}
+
+.btn-heritage-secondary:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  color: var(--color-primary) !important;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-xs);
+}
+
+.btn-heritage-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--color-gold);
+  color: #FFFFFF !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 10px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold);
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-normal);
+}
+
+.btn-heritage-gold:hover {
+  background-color: var(--color-gold-hover);
+  border-color: var(--color-gold-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Compact Grid Layouts */
+.heritage-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1200px) {
+  .heritage-compact-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  .heritage-compact-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .heritage-compact-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+/* Shimmer Animation for Skeleton Loaders */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-element {
+  background: linear-gradient(
+    90deg,
+    #F2EBE1 0%,
+    #FBF7F2 50%,
+    #F2EBE1 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite ease-in-out;
+  border-radius: var(--radius-sm);
+}
+
+/* Subtle Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5C8B8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BFAEA0;
 }

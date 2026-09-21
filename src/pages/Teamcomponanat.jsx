@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import React, { useEffect, useRef, useState } from "react";
 import { FaLinkedinIn } from "react-icons/fa";
 import "./NewAbout.css";
@@ -32,7 +33,7 @@ const teamData = [
   },
 {
     id: 3,
-    name: "Rashmi Gahlot",
+    name: "Rashmi Singh",
     role: "Co-founder, BiZhar Heritage",
     desc: "Rashmi Gahlot supports the vision of BiZhar Heritage by helping in coordination and strengthening the mission of connecting and promoting traditional artists and handicrafts across India.",
     image: team3,
@@ -45,7 +46,7 @@ const teamData = [
   
   {
   id: 4,
-  name: "Anjali Thakur",
+  name: "Anjali Kumari",
   role: "Creative Head – BiZhar Heritage",
   desc: "Blending traditional art with modern Gen Z aesthetics, creating wearable art for the new generation and collaborating with artists and creative minds to shape the future of BiZhar Heritage.",
   image: team4,

@@ -1,0 +1,432 @@
+/* ==========================================================================
+   BiZhar AI — Premium Shopping Assistant Styling
+   Earthy Heritage Luxury Aesthetic
+   ========================================================================== */
+
+/* Floating FAB Container */
+.bizhar-ai-fab-container {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .bizhar-ai-fab-container {
+    display: none; /* AI trigger is integrated directly into MobileBottomNav */
+  }
+}
+
+/* Floating Tooltip Pill */
+.bizhar-ai-fab-tooltip {
+  background: var(--color-surface, #FFFFFF);
+  color: var(--color-text, #1C1917);
+  padding: 8px 14px;
+  border-radius: var(--radius-full, 9999px);
+  font-size: 0.78rem;
+  box-shadow: 0 6px 20px rgba(140, 59, 30, 0.15);
+  border: 1px solid var(--color-gold-border, rgba(197, 160, 89, 0.35));
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  animation: bizharAiFadeIn 0.4s ease-out, bizharAiBounce 3s ease-in-out infinite 1s;
+  white-space: nowrap;
+}
+
+.bizhar-ai-fab-tooltip strong {
+  color: var(--color-primary, #8C3B1E);
+}
+
+.bizhar-ai-tooltip-sparkle {
+  color: var(--color-gold, #C5A059);
+}
+
+@media (max-width: 480px) {
+  .bizhar-ai-fab-tooltip {
+    display: none;
+  }
+}
+
+/* Floating Action Button */
+.bizhar-ai-fab-btn {
+  position: relative;
+  height: 52px;
+  padding: 0 20px;
+  border-radius: var(--radius-full, 9999px);
+  background: linear-gradient(135deg, var(--color-primary, #8C3B1E) 0%, #6E260E 100%);
+  border: 2px solid var(--color-gold, #C5A059);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(140, 59, 30, 0.35);
+  transition: all var(--transition-normal, 260ms ease);
+}
+
+.bizhar-ai-fab-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(140, 59, 30, 0.45);
+  background: linear-gradient(135deg, var(--color-primary-hover, #722F16) 0%, #541D09 100%);
+}
+
+.bizhar-ai-fab-btn:active {
+  transform: translateY(0);
+}
+
+.bizhar-ai-fab-icon {
+  color: var(--color-gold-light, #F7F2E7);
+  animation: bizharAiPulse 2.4s infinite ease-in-out;
+}
+
+.bizhar-ai-fab-label {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 480px) {
+  .bizhar-ai-fab-btn {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    justify-content: center;
+  }
+  .bizhar-ai-fab-label {
+    display: none;
+  }
+}
+
+/* Backdrop Overlay on Mobile / Desktop */
+.bizhar-ai-overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 24px;
+  background: transparent;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .bizhar-ai-overlay-backdrop {
+    background: rgba(28, 25, 23, 0.4);
+    backdrop-filter: blur(2px);
+    padding: 0;
+    pointer-events: auto;
+  }
+}
+
+/* Modal / Chat Drawer Container */
+.bizhar-ai-modal-container {
+  pointer-events: auto;
+  width: 410px;
+  max-width: 95vw;
+  height: 620px;
+  max-height: 85vh;
+  border-radius: var(--radius-lg, 14px);
+  background: var(--color-surface, #FFFFFF);
+  box-shadow: 0 20px 50px rgba(35, 25, 15, 0.25), 0 0 0 1px var(--color-border, #E8E0D5);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: bizharAiSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 768px) {
+  .bizhar-ai-modal-container {
+    width: 100vw;
+    max-width: 100vw;
+    height: 90vh;
+    max-height: 90vh;
+    border-radius: 18px 18px 0 0;
+    border: none;
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Chat Panel Architecture */
+.bizhar-ai-chat-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-bg, #FAF7F2);
+}
+
+/* Header */
+.bizhar-ai-chat-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, var(--color-primary, #8C3B1E) 0%, #5E200B 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--color-gold, #C5A059);
+}
+
+.bizhar-ai-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bizhar-ai-header-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full, 9999px);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid var(--color-gold, #C5A059);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold-light, #F7F2E7);
+}
+
+.bizhar-ai-header-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bizhar-ai-header-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.02em;
+  color: #FFFFFF;
+}
+
+.bizhar-ai-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  background: rgba(21, 128, 61, 0.4);
+  padding: 2px 6px;
+  border-radius: var(--radius-full, 9999px);
+  color: #86EFAC;
+}
+
+.bizhar-ai-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #4ADE80;
+  box-shadow: 0 0 6px #4ADE80;
+}
+
+.bizhar-ai-header-subtitle {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+.bizhar-ai-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bizhar-ai-header-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #FFFFFF;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full, 9999px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background var(--transition-fast, 160ms ease);
+}
+
+.bizhar-ai-header-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Messages Body */
+.bizhar-ai-messages-body {
+  flex-grow: 1;
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Quick Starters Grid on Clean Chat */
+.bizhar-ai-quick-starters-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+  margin-bottom: 14px;
+}
+
+.bizhar-ai-starter-card {
+  padding: 10px;
+  background: var(--color-surface, #FFFFFF);
+  border: 1px solid var(--color-border, #E8E0D5);
+  border-radius: var(--radius-sm, 6px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-fast, 160ms ease);
+}
+
+.bizhar-ai-starter-card:hover {
+  border-color: var(--color-primary, #8C3B1E);
+  background-color: var(--color-primary-light, #FBF4F0);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(140, 59, 30, 0.1);
+}
+
+.bizhar-ai-starter-icon {
+  color: var(--color-primary, #8C3B1E);
+  flex-shrink: 0;
+}
+
+.bizhar-ai-starter-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text, #1C1917);
+  line-height: 1.2;
+}
+
+/* Typing Indicator Bubble */
+.bizhar-ai-typing-bubble {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bizhar-ai-typing-text {
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--color-text-muted, #57534E);
+}
+
+.bizhar-ai-dot-flashing {
+  position: relative;
+  width: 6px;
+  height: 6px;
+  border-radius: 5px;
+  background-color: var(--color-primary, #8C3B1E);
+  color: var(--color-primary, #8C3B1E);
+  animation: bizharAiDotFlashing 1s infinite linear alternate;
+}
+
+/* Sticky Input Footer */
+.bizhar-ai-input-footer {
+  padding: 10px 12px 8px 12px;
+  background-color: var(--color-surface, #FFFFFF);
+  border-top: 1px solid var(--color-border, #E8E0D5);
+}
+
+.bizhar-ai-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--color-bg, #FAF7F2);
+  border: 1px solid var(--color-border-strong, #D5C8B8);
+  border-radius: var(--radius-full, 9999px);
+  padding: 4px 6px 4px 14px;
+  transition: border-color var(--transition-fast, 160ms ease), box-shadow var(--transition-fast, 160ms ease);
+}
+
+.bizhar-ai-input-wrap:focus-within {
+  border-color: var(--color-primary, #8C3B1E);
+  box-shadow: 0 0 0 3px var(--color-primary-border, rgba(140, 59, 30, 0.2));
+  background-color: #FFFFFF;
+}
+
+.bizhar-ai-input-field {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.86rem;
+  color: var(--color-text, #1C1917);
+}
+
+.bizhar-ai-input-field::placeholder {
+  color: var(--color-text-light, #A8A29E);
+  font-size: 0.82rem;
+}
+
+.bizhar-ai-send-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full, 9999px);
+  background-color: var(--color-primary, #8C3B1E);
+  border: none;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast, 160ms ease);
+  flex-shrink: 0;
+}
+
+.bizhar-ai-send-btn:hover:not(:disabled) {
+  background-color: var(--color-primary-hover, #722F16);
+  transform: scale(1.05);
+}
+
+.bizhar-ai-send-btn:disabled {
+  background-color: var(--color-border-strong, #D5C8B8);
+  cursor: not-allowed;
+}
+
+.bizhar-ai-footer-note {
+  font-size: 0.62rem;
+  color: var(--color-text-light, #A8A29E);
+  text-align: center;
+  margin-top: 6px;
+}
+
+/* Animations */
+@keyframes bizharAiSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes bizharAiFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bizharAiPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); filter: drop-shadow(0 0 6px var(--color-gold)); }
+  100% { transform: scale(1); }
+}
+
+@keyframes bizharAiBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes bizharAiDotFlashing {
+  0% { opacity: 0.2; }
+  100% { opacity: 1; }
+}

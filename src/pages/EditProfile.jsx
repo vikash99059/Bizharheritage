@@ -1,138 +1,157 @@
-// ProfilePage.jsx
-import React from "react";
-import profilePic from "./Biharimage/pngq.png"; // Apni image yahan import karein
+import React, { useState, useEffect } from "react";
+import { FiUser, FiMail, FiPhone, FiCheck } from "react-icons/fi";
+import profilePic from "./Biharimage/pngq.png";
 
-const ProfilePage = () => {
+const EditProfile = () => {
+  const [profile, setProfile] = useState({
+    name: "Artisan Patron",
+    email: "patron@bizharheritage.com",
+    phone: "+91 92884 04060",
+    address: "Patna / Ranchi, Bihar & Jharkhand, India",
+  });
+  const [isSaved, setIsSaved] = useState(false);
+
+  useEffect(() => {
+    try {
+      const savedForm = localStorage.getItem("handicraft_checkout_form");
+      if (savedForm) {
+        const parsed = JSON.parse(savedForm);
+        setProfile((prev) => ({
+          ...prev,
+          name: parsed.fullName || prev.name,
+          phone: parsed.phoneNumber || prev.phone,
+          address: parsed.addressLine1
+            ? `${parsed.addressLine1}, ${parsed.city || ""}, ${parsed.state || ""}`
+            : prev.address,
+        }));
+      }
+    } catch (err) {
+      console.warn("Could not parse saved checkout form:", err);
+    }
+  }, []);
+
+  const handleSave = (e) => {
+    e.preventDefault();
+    setIsSaved(true);
+    setTimeout(() => setIsSaved(false), 3000);
+  };
+
   return (
-    <div style={styles.container}>
-      {/* Top Buttons */}
-      <div style={styles.topButtons}>
-        <button style={{ ...styles.button, ...styles.edit }}>Edit Profile</button>
-        <button style={{ ...styles.button, ...styles.save }}>Save</button>
-        <button style={{ ...styles.button, ...styles.delete }}>Delete Profile</button>
+    <div>
+      <div style={{ marginBottom: "28px", paddingBottom: "16px", borderBottom: "1px solid var(--color-border)" }}>
+        <h2 className="serif-heading" style={{ fontSize: "1.8rem", marginBottom: "4px" }}>
+          Profile Information
+        </h2>
+        <p style={{ color: "var(--color-text-muted)", fontSize: "0.9rem" }}>
+          Your personal contact information and delivery preferences
+        </p>
       </div>
 
-      {/* Profile Info */}
-      <div style={styles.profileSection}>
-        {/* Profile Image */}
-        <div style={styles.imageContainer}>
-          <img src={profilePic} alt="Profile" style={styles.profileImage} />
+      <div style={{ display: "flex", alignItems: "center", gap: "24px", marginBottom: "32px" }}>
+        <img
+          src={profilePic}
+          alt="Profile Avatar"
+          style={{
+            width: "84px",
+            height: "84px",
+            borderRadius: "50%",
+            objectFit: "cover",
+            border: "2px solid var(--color-gold)",
+            padding: "2px",
+            backgroundColor: "var(--color-bg)",
+          }}
+          onError={(e) => {
+            e.target.style.display = "none";
+          }}
+        />
+        <div>
+          <h3 style={{ fontSize: "1.2rem", fontWeight: 600, color: "var(--color-text)" }}>{profile.name}</h3>
+          <span style={{ fontSize: "0.82rem", color: "var(--color-gold)", fontWeight: 600 }}>
+            BiZhar Heritage Verified Member
+          </span>
+        </div>
+      </div>
+
+      {isSaved && (
+        <div
+          style={{
+            padding: "12px 16px",
+            backgroundColor: "rgba(46, 125, 50, 0.1)",
+            color: "#2E7D32",
+            borderRadius: "var(--radius-sm)",
+            marginBottom: "20px",
+            display: "flex",
+            alignItems: "center",
+            gap: "8px",
+            fontSize: "0.9rem",
+            fontWeight: 600,
+          }}
+        >
+          <FiCheck size={18} /> Profile changes updated successfully.
+        </div>
+      )}
+
+      <form onSubmit={handleSave} style={{ display: "flex", flexDirection: "column", gap: "18px", maxWidth: "600px" }}>
+        <div>
+          <label style={{ display: "block", fontSize: "0.85rem", fontWeight: 600, marginBottom: "6px", color: "var(--color-text)" }}>
+            Full Name
+          </label>
+          <input
+            type="text"
+            className="input-heritage"
+            value={profile.name}
+            onChange={(e) => setProfile({ ...profile, name: e.target.value })}
+            style={{ width: "100%" }}
+          />
         </div>
 
-        {/* Info */}
-        <div style={styles.infoContainer}>
-          <h2 style={styles.name}>Vikash Kumar Singh</h2>
-          <p style={styles.info}><strong>Email:</strong> vikash@example.com</p>
-          <p style={styles.info}><strong>Mobile:</strong> +91 9876543210</p>
+        <div>
+          <label style={{ display: "block", fontSize: "0.85rem", fontWeight: 600, marginBottom: "6px", color: "var(--color-text)" }}>
+            Email Address
+          </label>
+          <input
+            type="email"
+            className="input-heritage"
+            value={profile.email}
+            onChange={(e) => setProfile({ ...profile, email: e.target.value })}
+            style={{ width: "100%" }}
+          />
         </div>
-      </div>
 
-      {/* Address Section */}
-      <div style={styles.addressSection}>
-        <h3 style={styles.addressHeading}>Delivery Address</h3>
-        <p style={styles.addressText}>House No. 123, Street Name, City Name, Bihar, India - 800001</p>
-      </div>
+        <div>
+          <label style={{ display: "block", fontSize: "0.85rem", fontWeight: 600, marginBottom: "6px", color: "var(--color-text)" }}>
+            Mobile Number
+          </label>
+          <input
+            type="tel"
+            className="input-heritage"
+            value={profile.phone}
+            onChange={(e) => setProfile({ ...profile, phone: e.target.value })}
+            style={{ width: "100%" }}
+          />
+        </div>
+
+        <div>
+          <label style={{ display: "block", fontSize: "0.85rem", fontWeight: 600, marginBottom: "6px", color: "var(--color-text)" }}>
+            Primary Delivery Destination
+          </label>
+          <textarea
+            className="input-heritage"
+            rows={3}
+            value={profile.address}
+            onChange={(e) => setProfile({ ...profile, address: e.target.value })}
+            style={{ width: "100%" }}
+          />
+        </div>
+
+        <div>
+          <button type="submit" className="btn-heritage-primary" style={{ padding: "12px 28px" }}>
+            Save Changes
+          </button>
+        </div>
+      </form>
     </div>
   );
 };
 
-// Internal CSS styles
-const styles = {
-  container: {
-    fontFamily: "'Arial', sans-serif",
-    padding: "20px",
-    maxWidth: "1000px",
-    margin: "0 auto",
-  },
-  topButtons: {
-    display: "flex",
-    justifyContent: "center",
-    gap: "15px",
-    marginBottom: "30px",
-    flexWrap: "wrap",
-  },
-  button: {
-    padding: "10px 20px",
-    border: "none",
-    borderRadius: "5px",
-    cursor: "pointer",
-    fontWeight: "bold",
-    transition: "0.3s",
-  },
-  edit: {
-    backgroundColor: "#3498db",
-    color: "#fff",
-  },
-  save: {
-    backgroundColor: "#2ecc71",
-    color: "#fff",
-  },
-  delete: {
-    backgroundColor: "#e74c3c",
-    color: "#fff",
-  },
-  profileSection: {
-    display: "flex",
-    flexDirection: "row",
-    alignItems: "center",
-    gap: "30px",
-    flexWrap: "wrap",
-    justifyContent: "center",
-  },
-  imageContainer: {
-    flex: "0 0 200px",
-    textAlign: "center",
-  },
-  profileImage: {
-    width: "200px",
-    height: "200px",
-    borderRadius: "50%",
-    objectFit: "cover",
-    border: "3px solid #3498db",
-  },
-  infoContainer: {
-    flex: "1",
-    minWidth: "250px",
-  },
-  name: {
-    fontSize: "28px",
-    margin: "0 0 10px 0",
-    color: "#2c3e50",
-  },
-  info: {
-    fontSize: "18px",
-    margin: "5px 0",
-    color: "#34495e",
-  },
-  addressSection: {
-    marginTop: "40px",
-    padding: "20px",
-    backgroundColor: "#f1f1f1",
-    borderRadius: "10px",
-  },
-  addressHeading: {
-    margin: "0 0 10px 0",
-    fontSize: "22px",
-    color: "#2c3e50",
-  },
-  addressText: {
-    fontSize: "18px",
-    color: "#34495e",
-  },
-
-  // Responsive
-  "@media (max-width: 768px)": {
-    profileSection: {
-      flexDirection: "column",
-      alignItems: "center",
-    },
-    imageContainer: {
-      flex: "0 0 auto",
-    },
-    infoContainer: {
-      textAlign: "center",
-    },
-  },
-};
-
-export default ProfilePage;
+export default EditProfile;

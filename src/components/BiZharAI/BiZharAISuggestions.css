@@ -1,0 +1,42 @@
+/* Suggestions Styling */
+.bizhar-ai-suggestions-container {
+  padding: 6px 12px;
+  background-color: var(--color-surface, #FFFFFF);
+  border-top: 1px solid var(--color-border-subtle, #F2ECE3);
+}
+
+.bizhar-ai-suggestions-scroll {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 2px;
+}
+
+.bizhar-ai-suggestions-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.bizhar-ai-suggestion-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: var(--radius-full, 9999px);
+  background-color: var(--color-primary-light, #FBF4F0);
+  border: 1px solid var(--color-primary-border, rgba(140, 59, 30, 0.2));
+  color: var(--color-primary, #8C3B1E);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast, 160ms ease);
+}
+
+.bizhar-ai-suggestion-chip:hover {
+  background-color: var(--color-primary, #8C3B1E);
+  color: #FFFFFF;
+  border-color: var(--color-primary, #8C3B1E);
+  transform: translateY(-1px);
+}

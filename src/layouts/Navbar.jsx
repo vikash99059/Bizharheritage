@@ -1,950 +1,560 @@
-// import React, { useState } from "react";
-// import "./Navbar.css";
-// import biharlogo from "../assets/biharlogo.png";
-// import { Link } from "react-router-dom";
-
-// const Navbar = () => {
-//   const [menuOpen, setMenuOpen] = useState(false);
-//   const [authOpen, setAuthOpen] = useState(false);
-//   const [authTab, setAuthTab] = useState("login");
-//   const [errors, setErrors] = useState({});
-
-//   const [loginData, setLoginData] = useState({
-//     email: "",
-//     password: "",
-//   });
-
-//   const [signupData, setSignupData] = useState({
-//     name: "",
-//     email: "",
-//     mobile: "",
-//     password: "",
-//     confirmPassword: "",
-//   });
-
-//   const [forgotEmail, setForgotEmail] = useState("");
-
-//   /* ================= VALIDATIONS ================= */
-//   const validateLogin = () => {
-//     let err = {};
-//     if (!loginData.email) err.email = "Email required";
-//     if (!loginData.password) err.password = "Password required";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   const validateSignup = () => {
-//     let err = {};
-//     if (!signupData.name) err.name = "Name required";
-//     if (!signupData.email) err.email = "Email required";
-//     if (!signupData.mobile || signupData.mobile.length !== 10)
-//       err.mobile = "Valid mobile required";
-//     if (!signupData.password) err.password = "Password required";
-//     if (signupData.password !== signupData.confirmPassword)
-//       err.confirmPassword = "Passwords not matched";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   const validateForgot = () => {
-//     let err = {};
-//     if (!forgotEmail) err.email = "Email required";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   /* ================= SUBMIT FUNCTIONS ================= */
-//   const handleLogin = (e) => {
-//     e.preventDefault();
-//     if (!validateLogin()) return;
-//     console.log("LOGIN DATA:", loginData);
-//     alert("Login Successful (API Ready)");
-//   };
-
-//   const handleSignup = (e) => {
-//     e.preventDefault();
-//     if (!validateSignup()) return;
-//     console.log("SIGNUP DATA:", signupData);
-//     alert("Signup Successful (API Ready)");
-//   };
-
-//   const handleForgot = (e) => {
-//     e.preventDefault();
-//     if (!validateForgot()) return;
-//     console.log("FORGOT EMAIL:", forgotEmail);
-//     alert("Reset link sent to email");
-//   };
-
-//   const closeAllPanels = () => {
-//     setMenuOpen(false);
-//     setAuthOpen(false);
-//   };
-
-//   return (
-//     <>
-//       {/* OVERLAY */}
-//       {(menuOpen || authOpen) && (
-//         <div className="overlay active" onClick={closeAllPanels} />
-//       )}
-
-//       {/* MAIN NAVBAR */}
-//       <header className="navbar-main">
-//         {/* Left side navigation links */}
-//         <div className="nav-left-section">
-//           <ul className="nav-links-left">
-//   <li><Link to="/">HOME</Link></li>
-//   <li><Link to="/about">ABOUT</Link></li>
-//   <li><Link to="/heritage-culture">HERITAGE & CULTURE</Link></li>
-// </ul>
-
-//         </div>
-
-//         {/* Hamburger button - only shows on mobile */}
-//         <button 
-//           className="mobile-menu-btn" 
-//           onClick={() => setMenuOpen(true)}
-//           aria-label="Open menu"
-//         >
-//           ☰
-//         </button>
-
-//         {/* Center Logo - Hangs below navbar */}
-//         <div className="nav-center-logo">
-//           <div className="logo-wrapper">
-//             <div className="logo-hanger"></div>
-//             <div className="logo-circle">
-//               <img 
-//                 src={biharlogo} 
-//                 alt="BiZgarHeritage Logo" 
-//                 className="logo-image"
-//               />
-//             </div>
-//           </div>
-//         </div>
-
-//         {/* Right side with navigation links and login button */}
-//         <div className="nav-right-section">
-//           <ul className="nav-links-right">
-//   <li><Link to="/festivals">FESTIVALS OF BIHAR</Link></li>
-//   <li><Link to="/contact">CONTACT US</Link></li>
-// </ul>
-
-
-//           {/* Login button */}
-//           <button 
-//             className="login-button" 
-//             onClick={() => setAuthOpen(true)}
-//             aria-label="Login or Signup"
-//           >
-//             LOGIN
-//           </button>
-//         </div>
-//       </header>
-
-//       {/* MOBILE SIDEBAR MENU */}
-//       <div className={`mobile-sidebar ${menuOpen ? "open" : ""}`}>
-//         <button 
-//           className="close-btn" 
-//           onClick={() => setMenuOpen(false)}
-//           aria-label="Close menu"
-//         >
-//           ✕
-//         </button>
-
-//         <Link to="/">HOME</Link>
-// <Link to="/about">ABOUT</Link>
-// <Link to="/heritage-culture">HERITAGE & CULTURE</Link>
-// <Link to="/festivals">FESTIVALS OF BIHAR</Link>
-// <Link to="/contact">CONTACT US</Link>
-
-//         <button 
-//           className="mobile-login-btn" 
-//           onClick={() => {
-//             setMenuOpen(false);
-//             setAuthOpen(true);
-//           }}
-//         >
-//           LOGIN
-//         </button>
-//       </div>
-
-//       {/* AUTHENTICATION PANEL */}
-//       <div className={`auth-panel ${authOpen ? "open" : ""}`}>
-//         <button 
-//           className="close-btn" 
-//           onClick={() => setAuthOpen(false)}
-//           aria-label="Close authentication panel"
-//         >
-//           ✕
-//         </button>
-
-//         <h2>
-//           Welcome to <span>BiZgarHeritage</span>
-//         </h2>
-
-//         <div className="auth-tabs">
-//           <button
-//             onClick={() => setAuthTab("login")}
-//             className={authTab === "login" ? "active" : ""}
-//           >
-//             Login
-//           </button>
-//           <button
-//             onClick={() => setAuthTab("signup")}
-//             className={authTab === "signup" ? "active" : ""}
-//           >
-//             Signup
-//           </button>
-//           <button
-//             onClick={() => setAuthTab("forgot")}
-//             className={authTab === "forgot" ? "active" : ""}
-//           >
-//             Forgot
-//           </button>
-//         </div>
-
-//         {/* LOGIN FORM */}
-//         {authTab === "login" && (
-//           <form onSubmit={handleLogin}>
-//             <input
-//               type="email"
-//               placeholder="Email Address"
-//               value={loginData.email}
-//               onChange={(e) =>
-//                 setLoginData({ ...loginData, email: e.target.value })
-//               }
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-
-//             <input
-//               type="password"
-//               placeholder="Password"
-//               value={loginData.password}
-//               onChange={(e) =>
-//                 setLoginData({ ...loginData, password: e.target.value })
-//               }
-//             />
-//             {errors.password && <small>{errors.password}</small>}
-
-//             <button type="submit">LOGIN</button>
-//           </form>
-//         )}
-
-//         {/* SIGNUP FORM */}
-//         {authTab === "signup" && (
-//           <form onSubmit={handleSignup}>
-//             <input
-//               placeholder="Full Name"
-//               value={signupData.name}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, name: e.target.value })
-//               }
-//             />
-//             {errors.name && <small>{errors.name}</small>}
-
-//             <input
-//               type="email"
-//               placeholder="Email Address"
-//               value={signupData.email}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, email: e.target.value })
-//               }
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-
-//             <input
-//               placeholder="Mobile Number"
-//               value={signupData.mobile}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, mobile: e.target.value })
-//               }
-//             />
-//             {errors.mobile && <small>{errors.mobile}</small>}
-
-//             <input
-//               type="password"
-//               placeholder="Password"
-//               value={signupData.password}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, password: e.target.value })
-//               }
-//             />
-//             <input
-//               type="password"
-//               placeholder="Confirm Password"
-//               value={signupData.confirmPassword}
-//               onChange={(e) =>
-//                 setSignupData({
-//                   ...signupData,
-//                   confirmPassword: e.target.value,
-//                 })
-//               }
-//             />
-//             {errors.confirmPassword && <small>{errors.confirmPassword}</small>}
-
-//             <button type="submit">CREATE ACCOUNT</button>
-//           </form>
-//         )}
-
-//         {/* FORGOT PASSWORD FORM */}
-//         {authTab === "forgot" && (
-//           <form onSubmit={handleForgot}>
-//             <input
-//               type="email"
-//               placeholder="Registered Email Address"
-//               value={forgotEmail}
-//               onChange={(e) => setForgotEmail(e.target.value)}
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-//             <button type="submit">SEND RESET LINK</button>
-//           </form>
-//         )}
-//       </div>
-
-//       {/* CONTENT AREA EXAMPLE */}
-
-//     </>
-//   );
-// };
-
-// export default Navbar;
-
-
-// import React, { useState, useEffect } from "react";
-// import "./Navbar.css";
-// import biharlogo from "../assets/biharlogo.png";
-// import { Link, useNavigate } from "react-router-dom";
-// import { FaUserCircle } from "react-icons/fa";
-
-
-// const Navbar = () => {
-//   const [menuOpen, setMenuOpen] = useState(false);
-//   const [authOpen, setAuthOpen] = useState(false);
-//   const [authTab, setAuthTab] = useState("login");
-//   const [errors, setErrors] = useState({});
-//   const [isLoggedIn, setIsLoggedIn] = useState(false);
-//   const [isScrolled, setIsScrolled] = useState(false);
-//   const [profileDropdown, setProfileDropdown] = useState(false);
-
-//   const navigate = useNavigate();
-
-//   // Check login status on component mount
-//   useEffect(() => {
-//     const loggedIn = localStorage.getItem("isLoggedIn") === "true";
-//     setIsLoggedIn(loggedIn);
-//   }, []);
-
-//   // Handle scroll effect for logo
-//   useEffect(() => {
-//     const handleScroll = () => {
-//       setIsScrolled(window.scrollY > 50);
-//     };
-//     window.addEventListener("scroll", handleScroll);
-//     return () => window.removeEventListener("scroll", handleScroll);
-//   }, []);
-
-//   const [loginData, setLoginData] = useState({
-//     email: "",
-//     password: "",
-//   });
-
-//   const [signupData, setSignupData] = useState({
-//     name: "",
-//     email: "",
-//     mobile: "",
-//     password: "",
-//     confirmPassword: "",
-//   });
-
-//   const [forgotEmail, setForgotEmail] = useState("");
-
-//   /* ================= VALIDATIONS ================= */
-//   const validateLogin = () => {
-//     let err = {};
-//     if (!loginData.email) err.email = "Email required";
-//     if (!loginData.password) err.password = "Password required";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   const validateSignup = () => {
-//     let err = {};
-//     if (!signupData.name) err.name = "Name required";
-//     if (!signupData.email) err.email = "Email required";
-//     if (!signupData.mobile || signupData.mobile.length !== 10)
-//       err.mobile = "Valid mobile required";
-//     if (!signupData.password) err.password = "Password required";
-//     if (signupData.password !== signupData.confirmPassword)
-//       err.confirmPassword = "Passwords not matched";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   const validateForgot = () => {
-//     let err = {};
-//     if (!forgotEmail) err.email = "Email required";
-//     setErrors(err);
-//     return Object.keys(err).length === 0;
-//   };
-
-//   /* ================= SUBMIT FUNCTIONS ================= */
-//   const handleLogin = (e) => {
-//   e.preventDefault();
-//   if (!validateLogin()) return;
-
-//   const storedUser = JSON.parse(localStorage.getItem("registeredUser"));
-
-//   if (
-//     storedUser &&
-//     storedUser.email === loginData.email &&
-//     storedUser.password === loginData.password
-//   ) {
-//     localStorage.setItem("isLoggedIn", "true");
-//     localStorage.setItem("userName", storedUser.name);
-//     localStorage.setItem("userEmail", storedUser.email);
-
-//     setIsLoggedIn(true);
-//     setAuthOpen(false);
-//     setLoginData({ email: "", password: "" });
-
-//     alert("Login successful!");
-//     navigate("/");
-//   } else {
-//     alert("Invalid email or password");
-//   }
-// };
-
-
-//   const handleSignup = (e) => {
-//   e.preventDefault();
-//   if (!validateSignup()) return;
-
-//   console.log("SIGNUP DATA:", signupData);
-
-//   // Store user data only (NOT login)
-//   localStorage.setItem("registeredUser", JSON.stringify({
-//     name: signupData.name,
-//     email: signupData.email,
-//     password: signupData.password,
-//   }));
-
-//   setSignupData({
-//     name: "",
-//     email: "",
-//     mobile: "",
-//     password: "",
-//     confirmPassword: "",
-//   });
-
-//   alert("Account created successfully! Please login.");
-
-//   // Switch to LOGIN tab
-//   setAuthTab("login");
-// };
-
-
-//   const handleForgot = (e) => {
-//     e.preventDefault();
-//     if (!validateForgot()) return;
-//     console.log("FORGOT EMAIL:", forgotEmail);
-//     alert("Reset link sent to email");
-//     setForgotEmail("");
-//   };
-
-//   const handleLogout = () => {
-//     localStorage.removeItem("isLoggedIn");
-//     localStorage.removeItem("userName");
-//     localStorage.removeItem("userEmail");
-//     setIsLoggedIn(false);
-//     setProfileDropdown(false);
-//     navigate("/");
-//     alert("Logged out successfully!");
-//   };
-
-//   const closeAllPanels = () => {
-//     setMenuOpen(false);
-//     setAuthOpen(false);
-//     setProfileDropdown(false);
-//   };
-
-//   const handleProfileClick = () => {
-//     setProfileDropdown(!profileDropdown);
-//   };
-
-//   const userName = localStorage.getItem("userName") || "Profile";
-
-//   return (
-//     <>
-//       {/* OVERLAY */}
-//       {(menuOpen || authOpen) && (
-//         <div className="overlay active" onClick={closeAllPanels} />
-//       )}
-
-//       {/* MAIN NAVBAR */}
-//       <header className={`navbar-main ${isScrolled ? 'scrolled' : ''}`}>
-//         {/* Left side navigation links */}
-//         <div className="nav-left-section">
-//           <ul className="nav-links-left">
-//             <li><Link to="/">HOME</Link></li>
-//             <li className="dropdown">
-//   <span className="dropdown-link">
-//     EXPLORE <span className="arrow">▾</span>
-//   </span>
-
-//   <ul className="dropdown-menu">
-//     <li>
-//       <Link to="/about-bihar">Bihar</Link>
-//     </li>
-//     <li>
-//       <Link to="/about-jharkhand">Jharkhand</Link>
-// </li>
-
-//   </ul>
-// </li>
-
-// <li className="dropdown">
-//   <span className="dropdown-link">
-//     <Link to="/what-we-offer-bihar">PRODUCT</Link>
-//   </span>
-
-//   {/* <ul className="dropdown-menu">
-//     <li>
-//       <Link to="/what-we-offer-bihar">Bihar-Product</Link>
-//     </li>
-//     <li>
-//       <Link to="/what-we-offer-jharkhand">Jharkhand-product</Link>
-//     </li>
-//   </ul> */}
-// </li>
-
-
-
-           
-//           </ul>
-//         </div>
-
-//         {/* Hamburger button - only shows on mobile */}
-//         <button
-//           className="mobile-menu-btn"
-//           onClick={() => setMenuOpen(true)}
-//           aria-label="Open menu"
-//         >
-//           ☰
-//         </button>
-
-//         {/* Center Logo - Position changes on scroll */}
-//         <div className={`nav-center-logo ${isScrolled ? 'scrolled' : ''}`}>
-//           <div className="logo-wrapper">
-//             <div className="logo-hanger"></div>
-//             <Link to="/">
-//   <div className="logo-circle">
-//     <img
-//       src={biharlogo}
-//       alt="BiZgarHeritage Logo"
-//       className="logo-image"
-//     />
-//   </div>
-// </Link>
-//           </div>
-//         </div>
-
-//         {/* Right side with navigation links and login button */}
-//         <div className="nav-right-section">
-//           <ul className="nav-links-right">
-//             <li><Link to="/NewAbout">About</Link></li>
-//             <li><Link to ="/Art">Our Craft Makers
-// </Link></li>
-//             <li><Link to="/blog">Blog</Link></li>
-//             <li><Link to="/contact">CONTACT US</Link></li>
-//           </ul>
-
-//           {/* Profile/Login Section */}
-//           {/* {isLoggedIn ? (
-//             <div className="profile-section">
-//               <button
-//                 className="profile-button"
-//                 onClick={handleProfileClick}
-//                 aria-label="Profile menu"
-//               >
-//                 <div className="profile-icon">
-//                   <FaUserCircle />
-//                 </div>
-
-//               </button>
-
-              
-//               {profileDropdown && (
-//                 <div className="profile-dropdown">
-//                   <div className="dropdown-item">
-//                     <span className="profile-name">{userName}</span>
-//                   </div>
-//                   <div className="dropdown-item">
-//                     <Link to="/profile" onClick={() => setProfileDropdown(false)}>
-//                       Profile
-//                     </Link>
-//                   </div>
-//                   <div className="dropdown-item">
-//                     <button
-//                       className="logout-btn"
-//                       onClick={handleLogout}
-//                     >
-//                       Logout
-//                     </button>
-//                   </div>
-//                 </div>
-//               )}
-//             </div>
-//           ) : (
-//             <button
-//               className="login-button"
-//               onClick={() => setAuthOpen(true)}
-//               aria-label="Login or Signup"
-//             >
-//               LOGIN
-//             </button>
-//           )} */}
-//         </div>
-//       </header>
-
-//       {/* MOBILE SIDEBAR MENU */}
-//       <div className={`mobile-sidebar ${menuOpen ? "open" : ""}`}>
-//         <button
-//           className="close-btn"
-//           onClick={() => setMenuOpen(false)}
-//           aria-label="Close menu"
-//         >
-//           ✕
-//         </button> 
-
-//         <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
-//          <Link to="/NewAbout" onClick={() => setMenuOpen(false)}>ABOUT</Link>
-//         <Link to="/about-bihar" onClick={() => setMenuOpen(false)}>EXPLORE-BIHAR</Link>
-//          <Link to="/about-jharkhand" onClick={() => setMenuOpen(false)}>EXPLORE-JHARKHAND</Link>
-//         {/* <Link to="/what-we-offer-jharkhand" onClick={() => setMenuOpen(false)}>PRODUCT-JHARKHAND</Link> */}
-//         <Link to="/what-we-offer-bihar" onClick={() => setMenuOpen(false)}>PRODUCT</Link>
-//         <Link to="/Art" onClick={() => setMenuOpen(false)}>Our Craft Makers</Link>
-//          <Link to="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link>
-//         <Link to="/contact" onClick={() => setMenuOpen(false)}>CONTACT US</Link>
-
-//         {/* {isLoggedIn ? (
-//           <>
-//             <Link to="/profile" onClick={() => setMenuOpen(false)}>PROFILE</Link>
-//             <button
-//               className="mobile-logout-btn"
-//               onClick={() => {
-//                 setMenuOpen(false);
-//                 handleLogout();
-//               }}
-//             >
-//               LOGOUT
-//             </button>
-//           </>
-//         ) : (
-//           <button
-//             className="mobile-login-btn"
-//             onClick={() => {
-//               setMenuOpen(false);
-//               setAuthOpen(true);
-//             }}
-//           >
-//             LOGIN
-//           </button>
-//         )} */}
-//       </div>
-
-//       {/* AUTHENTICATION PANEL */}
-//       <div className={`auth-panel ${authOpen ? "open" : ""}`}>
-//         <button
-//           className="close-btn"
-//           onClick={() => setAuthOpen(false)}
-//           aria-label="Close authentication panel"
-//         >
-//           ✕
-//         </button>
-
-//         <h2>
-//           Welcome to <span>BiZharrHeritage</span>
-//         </h2>
-
-//         <div className="auth-tabs">
-//           <button
-//             onClick={() => setAuthTab("login")}
-//             className={authTab === "login" ? "active" : ""}
-//           >
-//             Login
-//           </button>
-//           <button
-//             onClick={() => setAuthTab("signup")}
-//             className={authTab === "signup" ? "active" : ""}
-//           >
-//             Signup
-//           </button>
-//           <button
-//             onClick={() => setAuthTab("forgot")}
-//             className={authTab === "forgot" ? "active" : ""}
-//           >
-//             Forgot
-//           </button>
-//         </div>
-
-//         {/* LOGIN FORM */}
-//         {authTab === "login" && (
-//           <form onSubmit={handleLogin}>
-//             <input
-//               type="email"
-//               placeholder="Email Address"
-//               value={loginData.email}
-//               onChange={(e) =>
-//                 setLoginData({ ...loginData, email: e.target.value })
-//               }
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-
-//             <input
-//               type="password"
-//               placeholder="Password"
-//               value={loginData.password}
-//               onChange={(e) =>
-//                 setLoginData({ ...loginData, password: e.target.value })
-//               }
-//             />
-//             {errors.password && <small>{errors.password}</small>}
-
-//             <button type="submit">LOGIN</button>
-//           </form>
-//         )}
-
-//         {/* SIGNUP FORM */}
-//         {authTab === "signup" && (
-//           <form onSubmit={handleSignup}>
-//             <input
-//               placeholder="Full Name"
-//               value={signupData.name}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, name: e.target.value })
-//               }
-//             />
-//             {errors.name && <small>{errors.name}</small>}
-
-//             <input
-//               type="email"
-//               placeholder="Email Address"
-//               value={signupData.email}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, email: e.target.value })
-//               }
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-
-//             <input
-//               placeholder="Mobile Number"
-//               value={signupData.mobile}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, mobile: e.target.value })
-//               }
-//             />
-//             {errors.mobile && <small>{errors.mobile}</small>}
-
-//             <input
-//               type="password"
-//               placeholder="Password"
-//               value={signupData.password}
-//               onChange={(e) =>
-//                 setSignupData({ ...signupData, password: e.target.value })
-//               }
-//             />
-//             <input
-//               type="password"
-//               placeholder="Confirm Password"
-//               value={signupData.confirmPassword}
-//               onChange={(e) =>
-//                 setSignupData({
-//                   ...signupData,
-//                   confirmPassword: e.target.value,
-//                 })
-//               }
-//             />
-//             {errors.confirmPassword && <small>{errors.confirmPassword}</small>}
-
-//             <button type="submit">CREATE ACCOUNT</button>
-//           </form>
-//         )}
-
-//         {/* FORGOT PASSWORD FORM */}
-//         {authTab === "forgot" && (
-//           <form onSubmit={handleForgot}>
-//             <input
-//               type="email"
-//               placeholder="Registered Email Address"
-//               value={forgotEmail}
-//               onChange={(e) => setForgotEmail(e.target.value)}
-//             />
-//             {errors.email && <small>{errors.email}</small>}
-//             <button type="submit">SEND RESET LINK</button>
-//           </form>
-//         )}
-//       </div>
-//     </>
-//   );
-// };
-
-// export default Navbar;
-
-import React, { useState } from "react";
-import "./Navbar.css";
-import biharlogo from "../pages/jharkhandimage/BiZhar Heritage logo .png";
-import { Link } from "react-router-dom";
-
-import { 
-  FaFacebookF, 
-  FaInstagram, 
-  FaLinkedinIn, 
-  FaYoutube 
-} from "react-icons/fa";
+import React, { useState, useEffect, useRef } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import {
+  FiSearch,
+  FiHeart,
+  FiShoppingBag,
+  FiUser,
+  FiMenu,
+  FiX,
+  FiChevronDown,
+  FiMapPin,
+  FiTag,
+  FiDownload
+} from "react-icons/fi";
+import { FaFacebookF, FaInstagram, FaYoutube, FaLinkedinIn } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import { IoClose } from "react-icons/io5"; // ✅ Better close icon
+import biharlogo from "../pages/jharkhandimage/BiZhar Heritage logo .png";
+import SearchBar from "./SearchBar";
+import MegaMenu from "./MegaMenu";
+import "./Navbar.css";
 
 const Navbar = () => {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [exploreOpen, setExploreOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [isMegaMenuOpen, setIsMegaMenuOpen] = useState(false);
+  const [cartCount, setCartCount] = useState(0);
+  const [wishlistCount, setWishlistCount] = useState(0);
+  const megaMenuTimeoutRef = useRef(null);
+
+  // Track scroll position for compact sticky effect
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Update Cart & Wishlist counts live from localStorage
+  const updateCounts = () => {
+    try {
+      // 1. Cart Count
+      const savedCart = localStorage.getItem("cart");
+      const savedHandicraftCart = localStorage.getItem("handicraft_cart");
+
+      let count = 0;
+      if (savedCart) {
+        const parsed = JSON.parse(savedCart);
+        if (Array.isArray(parsed)) {
+          count = parsed.reduce((sum, item) => sum + (item.quantity || 1), 0);
+        }
+      } else if (savedHandicraftCart) {
+        const parsed = JSON.parse(savedHandicraftCart);
+        if (Array.isArray(parsed)) {
+          count = parsed.reduce((sum, item) => sum + (item.quantity || 1), 0);
+        }
+      }
+      setCartCount(count);
+
+      // 2. Wishlist Count
+      const savedWishlist = localStorage.getItem("handicraft_wishlist");
+      if (savedWishlist) {
+        const parsed = JSON.parse(savedWishlist);
+        if (Array.isArray(parsed)) {
+          setWishlistCount(parsed.length);
+        }
+      } else {
+        setWishlistCount(0);
+      }
+    } catch (err) {
+      console.error("Failed to parse cart/wishlist counts:", err);
+    }
+  };
+
+  useEffect(() => {
+    updateCounts();
+    window.addEventListener("cartUpdated", updateCounts);
+    window.addEventListener("wishlistUpdated", updateCounts);
+    window.addEventListener("storage", updateCounts);
+    return () => {
+      window.removeEventListener("cartUpdated", updateCounts);
+      window.removeEventListener("wishlistUpdated", updateCounts);
+      window.removeEventListener("storage", updateCounts);
+    };
+  }, []);
+
+  // Close drawers and mega menu on route change
+  useEffect(() => {
+    setIsMobileMenuOpen(false);
+    setIsMegaMenuOpen(false);
+  }, [location.pathname]);
+
+  const handleMegaMenuEnter = () => {
+    if (megaMenuTimeoutRef.current) clearTimeout(megaMenuTimeoutRef.current);
+    setIsMegaMenuOpen(true);
+  };
+
+  const handleMegaMenuLeave = () => {
+    megaMenuTimeoutRef.current = setTimeout(() => {
+      setIsMegaMenuOpen(false);
+    }, 150);
+  };
 
   return (
     <>
-      <header className="navbar">
+      {/* 1. TOP ANNOUNCEMENT BAR */}
+      <div className="heritage-topbar">
+        <div className="heritage-topbar-inner">
+          <div className="heritage-topbar-badge">
+            <span className="heritage-topbar-text">
+              Authentic Handmade • Indian Heritage • Artisan Crafted
+            </span>
+          </div>
+          <div className="heritage-topbar-right">
+            <span className="heritage-topbar-item">
+              <FiMapPin size={12} /> Pan-India Express Delivery
+            </span>
+            <span className="heritage-topbar-separator">|</span>
+            <Link to="/Art" className="heritage-topbar-link">
+              Meet 200+ Rural Artisans
+            </Link>
+            <span className="heritage-topbar-separator">|</span>
+            <a
+              href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="heritage-topbar-download"
+              title="Download BiZhar Heritage Android App"
+            >
+              <FiDownload size={12} /> Download App
+            </a>
+          </div>
+        </div>
+      </div>
 
-        {/* LEFT LOGO + SLOGAN */}
-        <div className="nav-left">
-          <Link to="/" className="logo-area">
-            <img src={biharlogo} alt="logo" className="logo"/>
-            <div className="logo-text">
-              <span className="slogan">Connecting Handicraft Artists Across India</span>
+      {/* 2. MAIN HEADER (Sticky Container) */}
+      <header className={`heritage-header-main ${isScrolled ? "scrolled" : ""}`}>
+        {/* TIER ONE: Main Marketplace Header */}
+        <div className="heritage-header-tier-one">
+          <div className="heritage-header-container">
+            {/* LEFT: Mobile Menu Button + Logo & Brand Identity */}
+            <div className="heritage-nav-left-group">
+              <button
+                className="heritage-mobile-menu-btn"
+                onClick={() => setIsMobileMenuOpen(true)}
+                aria-label="Open Navigation Menu"
+                type="button"
+              >
+                <FiMenu size={22} />
+              </button>
+
+              <div className="heritage-nav-brand">
+                <Link to="/" className="heritage-brand-link">
+                  <img
+                    src={biharlogo}
+                    alt="BiZhar Heritage Logo"
+                    className="heritage-brand-logo"
+                  />
+                  <div className="heritage-brand-meta">
+                    <span className="heritage-brand-name">BiZhar Heritage</span>
+                    <span className="heritage-brand-tagline">Craft & Culture of India</span>
+                  </div>
+                </Link>
+              </div>
             </div>
-          </Link>
+
+            {/* CENTER: Large Marketplace Search Bar (Desktop) */}
+            <div className="heritage-nav-search-bar heritage-desktop-search" onClick={() => setIsSearchOpen(true)}>
+              <FiSearch className="heritage-search-icon" size={17} />
+              <input
+                type="text"
+                readOnly
+                placeholder="Search products, handicrafts, home décor, paintings..."
+                className="heritage-search-trigger-input"
+              />
+              <span className="heritage-search-btn-label">Search</span>
+            </div>
+
+            {/* RIGHT: User Actions (Location, Account, Wishlist, Cart) */}
+            <div className="heritage-nav-actions">
+              {/* Location Pill */}
+              <div className="heritage-action-pill-location" title="Delivery Location: India">
+                <FiMapPin size={16} className="heritage-gold-accent" />
+                <div className="heritage-location-meta">
+                  <span className="heritage-location-label">Deliver to</span>
+                  <span className="heritage-location-value">India (All Pincodes)</span>
+                </div>
+              </div>
+
+              {/* Account / Profile */}
+              <Link
+                to="/profile"
+                className="heritage-action-btn heritage-desktop-action"
+                title="My Account"
+                aria-label="Account"
+              >
+                {/* <div className="heritage-icon-wrapper">
+                  <FiUser size={19} />
+                </div> */}
+                {/* <span className="heritage-action-text">Account</span> */}
+              </Link>
+
+              {/* Wishlist */}
+              <Link
+                to="/cart?tab=wishlist"
+                className="heritage-action-btn"
+                title="My Wishlist"
+                aria-label="Wishlist"
+              >
+                <div className="heritage-icon-wrapper">
+                  <FiHeart size={19} />
+                  {wishlistCount > 0 && (
+                    <span className="heritage-badge-bubble">{wishlistCount}</span>
+                  )}
+                </div>
+                <span className="heritage-action-text">Wishlist</span>
+              </Link>
+
+              {/* Cart */}
+              <Link
+                to="/cart"
+                className="heritage-action-btn heritage-action-cart"
+                title="Shopping Bag"
+                aria-label="Cart"
+              >
+                <div className="heritage-icon-wrapper">
+                  <FiShoppingBag size={19} />
+                  {cartCount > 0 && (
+                    <span className="heritage-badge-bubble">{cartCount}</span>
+                  )}
+                </div>
+                <span className="heritage-action-text">
+                  Bag {cartCount > 0 && `(${cartCount})`}
+                </span>
+              </Link>
+
+              {/* Download App Button */}
+              <a
+                href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-action-btn heritage-action-download"
+                title="Download BiZhar Heritage Android App"
+              >
+                <div className="heritage-icon-wrapper">
+                  <FiDownload size={18} />
+                </div>
+                <span className="heritage-action-text">App</span>
+              </a>
+            </div>
+          </div>
+
+          {/* MOBILE FULL-WIDTH SEARCH ROW */}
+          <div className="heritage-mobile-search-row">
+            <div className="heritage-nav-search-bar" onClick={() => setIsSearchOpen(true)}>
+              <FiSearch className="heritage-search-icon" size={16} />
+              <input
+                type="text"
+                readOnly
+                placeholder="Search handicrafts, folk art, décor..."
+                className="heritage-search-trigger-input"
+              />
+              <span className="heritage-search-btn-label">Search</span>
+            </div>
+          </div>
         </div>
 
-        {/* CENTER NAV LINKS */}
-        <ul className="nav-center">
-          <li><Link to="/">Home</Link></li>
-          <li><Link to="/NewAbout">About</Link></li>
-          <li><Link to="/what-we-offer-bihar">Product</Link></li>
-          <li><Link to="/Art">Craft Makers</Link></li>
-          <li><Link to="/contact">Contact</Link></li>
-        </ul>
+        {/* 3. SECOND NAVIGATION BAR (Desktop Category & Discovery Links) */}
+        <div className="heritage-header-tier-two">
+          <div className="heritage-header-container">
+            <nav className="heritage-subnav">
+              <ul className="heritage-subnav-list">
+                {/* Home */}
+                <li className="heritage-subnav-item">
+                  <Link
+                    to="/"
+                    className={`heritage-subnav-link ${location.pathname === "/" ? "active" : ""}`}
+                  >
+                    Home
+                  </Link>
+                </li>
 
-        {/* RIGHT SOCIAL */}
-        <div className="nav-right">
-          <a 
-            href="https://www.facebook.com/people/Bizhar-Heritag-E/61586597638647/" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social fb"
-          >
-            <FaFacebookF/>
-          </a>
-          <a 
-            href="https://www.instagram.com/bizharheritage/" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social ig"
-          >
-            <FaInstagram/>
-          </a>
-          <a 
-            href="https://x.com/BiZharheritage" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social tw"
-          >
-            <FaXTwitter/>
-          </a>
-          <a 
-            href="https://www.linkedin.com/company/bizhar-heritage/posts/?feedView=all" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social li"
-          >
-            <FaLinkedinIn/>
-          </a>
-          <a 
-            href="https://youtube.com/@bizharheritage?si=xzHmpWtKVZ9hpyg5" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social yt"
-          >
-            <FaYoutube/>
-          </a>
+                {/* Shop All */}
+                <li className="heritage-subnav-item">
+                  <Link
+                    to="/all-products"
+                    className={`heritage-subnav-link ${location.pathname === "/all-products" ? "active" : ""}`}
+                  >
+                    Shop
+                  </Link>
+                </li>
+
+                {/* Categories with Mega Menu Trigger */}
+                <li
+                  className={`heritage-subnav-item has-megamenu ${isMegaMenuOpen ? "megamenu-open" : ""}`}
+                  onMouseEnter={handleMegaMenuEnter}
+                  onMouseLeave={handleMegaMenuLeave}
+                >
+                  <button
+                    type="button"
+                    className="heritage-subnav-link heritage-category-trigger"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setIsMegaMenuOpen((prev) => !prev);
+                    }}
+                    aria-expanded={isMegaMenuOpen}
+                    aria-haspopup="true"
+                  >
+                    Categories <FiChevronDown size={14} className={`heritage-chevron ${isMegaMenuOpen ? "rotated" : ""}`} />
+                  </button>
+
+                  {/* Mega Menu Dropdown */}
+                  <MegaMenu
+                    isOpen={isMegaMenuOpen}
+                    onClose={() => setIsMegaMenuOpen(false)}
+                    onMouseEnter={handleMegaMenuEnter}
+                    onMouseLeave={handleMegaMenuLeave}
+                  />
+                </li>
+
+                {/* What We Offer */}
+                <li className="heritage-subnav-item">
+                  <Link
+                    to="/what-we-offer-bihar"
+                    className={`heritage-subnav-link ${location.pathname.startsWith("/what-we-offer") ? "active" : ""}`}
+                  >
+                    What We Offer
+                  </Link>
+                </li>
+
+                {/* Bihar */}
+                {/* <li className="heritage-subnav-item">
+                  <Link
+                    to="/biharmarket"
+                    className={`heritage-subnav-link ${location.pathname === "/biharmarket" || location.pathname === "/about-bihar" ? "active" : ""}`}
+                  >
+                    Bihar
+                  </Link>
+                </li> */}
+
+                {/* Jharkhand */}
+                {/* <li className="heritage-subnav-item">
+                  <Link
+                    to="/about-jharkhand"
+                    className={`heritage-subnav-link ${location.pathname === "/about-jharkhand" ? "active" : ""}`}
+                  >
+                    Jharkhand
+                  </Link>
+                </li> */}
+
+                {/* Heritage Chronicles */}
+                {/* <li className="heritage-subnav-item">
+                  <Link
+                    to="/blog"
+                    className={`heritage-subnav-link ${location.pathname === "/blog" ? "active" : ""}`}
+                  >
+                    Heritage
+                  </Link>
+                </li> */}
+
+                {/* Our Story */}
+                <li className="heritage-subnav-item">
+                  <Link
+                    to="/NewAbout"
+                    className={`heritage-subnav-link ${location.pathname === "/NewAbout" ? "active" : ""}`}
+                  >
+                    Our Story
+                  </Link>
+                </li>
+
+                {/* Artisans */}
+                {/* <li className="heritage-subnav-item">
+                  <Link
+                    to="/Art"
+                    className={`heritage-subnav-link ${location.pathname === "/Art" ? "active" : ""}`}
+                  >
+                    Artisans
+                  </Link>
+                </li> */}
+
+                {/* Offers */}
+                <li className="heritage-subnav-item">
+                  <Link
+                    to="/all-products?discount=true"
+                    className="heritage-subnav-link heritage-offers-link"
+                  >
+                    <FiTag size={13} /> Offers
+                  </Link>
+                </li>
+
+                {/* Krishnmayi Organic & Download App */}
+                <li className="heritage-subnav-item ms-auto heritage-subnav-actions-group">
+                  <Link
+                    to="/Krishmayihomepage"
+                    className="heritage-subnav-pill"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Krishnmayi
+                  </Link>
+                  <a
+                    href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="heritage-subnav-download-pill"
+                    title="Download BiZhar Heritage Android App (APK)"
+                  >
+                    <FiDownload size={13} />
+                    Download App
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
         </div>
-
-        {/* MOBILE MENU BUTTON */}
-        <div className="menu-btn" onClick={() => setMenuOpen(true)}>☰</div>
       </header>
 
-      {/* MOBILE SIDEBAR */}
-      <div className={`mobile-sidebar ${menuOpen ? "open" : ""}`}>
-        {/* Close Button - Top Right */}
-        <button className="close-btn" onClick={() => setMenuOpen(false)}>
-          <IoClose /> {/* Better cut/close icon */}
-        </button>
+      {/* 4. GLOBAL SEARCH MODAL OVERLAY */}
+      <SearchBar isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
 
-        {/* Logo in Sidebar */}
-        <div className="nav-left">
-          <Link to="/" className="logo-area" onClick={() => setMenuOpen(false)}>
-            <img src={biharlogo} alt="logo" className="logo"/>
-            <div className="logo-text">
-              <span className="slogan">Connecting Handicraft Artists Across India</span>
+      {/* 5. MOBILE NAVIGATION DRAWER */}
+      <div
+        className={`heritage-mobile-drawer-overlay ${isMobileMenuOpen ? "open" : ""}`}
+        onClick={() => setIsMobileMenuOpen(false)}
+      >
+        <div className="heritage-mobile-drawer" onClick={(e) => e.stopPropagation()}>
+          <div className="heritage-drawer-header">
+            <div className="heritage-drawer-brand">
+              <img src={biharlogo} alt="BiZhar Heritage" className="heritage-drawer-logo" />
+              <div>
+                <span className="heritage-drawer-name">BiZhar Heritage</span>
+                <span className="heritage-drawer-tagline">Living Indian Craft</span>
+              </div>
             </div>
-          </Link>
-        </div>
+            <button
+              className="heritage-drawer-close"
+              onClick={() => setIsMobileMenuOpen(false)}
+              aria-label="Close menu"
+            >
+              <FiX size={20} />
+            </button>
+          </div>
 
-        {/* Navigation Links */}
-        <Link to="/" onClick={() => setMenuOpen(false)}>Home</Link>
-        <Link to="/NewAbout" onClick={() => setMenuOpen(false)}>About</Link>
-        <Link to="/what-we-offer-bihar" onClick={() => setMenuOpen(false)}>Product</Link>
-        <Link to="/Art" onClick={() => setMenuOpen(false)}>Craft Makers</Link>
-        <Link to="/contact" onClick={() => setMenuOpen(false)}>Contact</Link>
-        
-        {/* Social Icons in Mobile Sidebar */}
-        <div className="mobile-social-icons">
-          <a 
-            href="https://www.facebook.com/people/Bizhar-Heritag-E/61586597638647/" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social fb"
-          >
-            <FaFacebookF/>
-          </a>
-          <a 
-            href="https://www.instagram.com/bizharheritage/" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social ig"
-          >
-            <FaInstagram/>
-          </a>
-          <a 
-            href="https://x.com/BiZharheritage" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social tw"
-          >
-            <FaXTwitter/>
-          </a>
-          <a 
-            href="https://www.linkedin.com/company/bizhar-heritage/posts/?feedView=all" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social li"
-          >
-            <FaLinkedinIn/>
-          </a>
-          <a 
-            href="https://youtube.com/@bizharheritage?si=xzHmpWtKVZ9hpyg5" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="social yt"
-          >
-            <FaYoutube/>
-          </a>
+          <div className="heritage-drawer-nav">
+            <Link to="/" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Home
+            </Link>
+            <Link to="/all-products" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Shop All Handcrafted
+            </Link>
+            <Link to="/what-we-offer-bihar" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              What We Offer (Categories)
+            </Link>
+            {/* <Link to="/biharmarket" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Bihar Heritage & Crafts
+            </Link> */}
+            {/* <Link to="/what-we-offer-jharkhand" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Jharkhand Tribal Arts
+            </Link> */}
+            {/* <Link to="/profile" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              My Account & Orders
+            </Link> */}
+            <Link to="/cart?tab=wishlist" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Saved Wishlist {wishlistCount > 0 ? `(${wishlistCount})` : ""}
+            </Link>
+            <Link to="/cart" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Shopping Bag {cartCount > 0 ? `(${cartCount})` : ""}
+            </Link>
+            <Link to="/NewAbout" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Our Story & Mission
+            </Link>
+            {/* <Link to="/Art" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Artisan Stories & Makers
+            </Link> */}
+            {/* <Link to="/blog" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Heritage Chronicles
+            </Link> */}
+            <Link to="/contact" className="heritage-drawer-link" onClick={() => setIsMobileMenuOpen(false)}>
+              Contact & Inquiry
+            </Link>
+            <Link
+              to="/Krishmayihomepage"
+              className="heritage-drawer-link heritage-drawer-highlight"
+              onClick={() => setIsMobileMenuOpen(false)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Krishnmayi Organic
+            </Link>
+
+            <a
+              href="https://github.com/vikash99059/Bizhar-Heritage-Mobile/releases/download/v1.0.0/BizharHeritage.apk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="heritage-drawer-link heritage-drawer-download"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              <FiDownload size={18} />
+              <span>Download App (Android APK)</span>
+            </a>
+          </div>
+
+          <div className="heritage-drawer-footer">
+            <p className="heritage-drawer-motto">
+              "Celebrating India's living heritage through craft."
+            </p>
+            <div className="heritage-drawer-socials">
+              <a
+                href="https://www.facebook.com/people/Bizhar-Heritag-E/61586597638647/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-drawer-social-icon"
+                aria-label="Facebook"
+              >
+                <FaFacebookF size={13} />
+              </a>
+              <a
+                href="https://www.instagram.com/bizharheritage/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-drawer-social-icon"
+                aria-label="Instagram"
+              >
+                <FaInstagram size={13} />
+              </a>
+              <a
+                href="https://x.com/BiZharheritage"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-drawer-social-icon"
+                aria-label="Twitter X"
+              >
+                <FaXTwitter size={13} />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/bizhar-heritage/posts/?feedView=all"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-drawer-social-icon"
+                aria-label="LinkedIn"
+              >
+                <FaLinkedinIn size={13} />
+              </a>
+              <a
+                href="https://youtube.com/@bizharheritage"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="heritage-drawer-social-icon"
+                aria-label="YouTube"
+              >
+                <FaYoutube size={13} />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </>

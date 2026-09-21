@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import React from "react";
 import bgImage from "./jharkhsndbackground.jpg";
 import sideImage from "./Biharimage/adiwasii.png";
@@ -11,6 +12,32 @@ import Jharkhandidenty from './Jharkhandidenty';
 const Aboutjharkhand = () => {
   return (
     <>
+      <Helmet>
+        <title>About Jharkhand — Land of Forests, Sacred Rhythms & Tribal Artistry | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Discover Jharkhand's rich tribal heritage — sacred Sarhul and Karma festivals, ancient Sohrai and Kohbar wall art traditions, wild Tussar silks, and sacred forest crafts."
+        />
+        <meta
+          name="keywords"
+          content="About Jharkhand culture, Jharkhand tribal heritage, Sohrai art history, Sarhul festival, indigenous tribal crafts Jharkhand"
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/about-jharkhand" />
+
+        {/* OpenGraph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="BiZhar Heritage" />
+        <meta property="og:title" content="About Jharkhand — Tribal Culture & Heritage | BiZhar Heritage" />
+        <meta property="og:description" content="Discover Jharkhand's rich tribal heritage — ancient Sohrai art traditions, wild Tussar silks, and sacred forest crafts." />
+        <meta property="og:url" content="https://www.bizharheritage.com/about-jharkhand" />
+        <meta property="og:image" content="https://www.bizharheritage.com/og-image.jpg" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="About Jharkhand — Tribal Culture & Heritage" />
+        <meta name="twitter:description" content="Discover Jharkhand's rich tribal heritage and sacred forest crafts." />
+        <meta name="twitter:image" content="https://www.bizharheritage.com/og-image.jpg" />
+      </Helmet>
       <style>{`
         .about-bihar {
           width: 100%;
@@ -159,4 +186,5 @@ const Aboutjharkhand = () => {
 };
 
 export default Aboutjharkhand;
+
 

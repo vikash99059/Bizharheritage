@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 // import React, { useState } from "react";
 // import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaWhatsapp, FaFacebook, FaInstagram, FaYoutube, FaMap, FaLinkedinIn } from "react-icons/fa";
 // import bannerImage from "../modules/image/bannernew2.avif"; // path adjust karo
@@ -1120,6 +1121,33 @@ const ContactPage = () => {
 
   return (
     <>
+
+      <Helmet>
+        <title>Contact Us & Artisan Inquiries | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Get in touch with BiZhar Heritage for bespoke handcrafted orders, artisan collaboration, corporate gifting inquiries, and order assistance."
+        />
+        <meta
+          name="keywords"
+          content="Contact BiZhar Heritage, artisan support, custom handicrafts inquiry, bulk gifting India, Indian artisan support"
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/contact" />
+
+        {/* OpenGraph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="BiZhar Heritage" />
+        <meta property="og:title" content="Contact Us & Artisan Inquiries | BiZhar Heritage" />
+        <meta property="og:description" content="Get in touch with BiZhar Heritage for bespoke handcrafted orders and customer care." />
+        <meta property="og:url" content="https://www.bizharheritage.com/contact" />
+        <meta property="og:image" content="https://www.bizharheritage.com/og-image.jpg" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Contact Us & Artisan Inquiries | BiZhar Heritage" />
+        <meta name="twitter:description" content="Get in touch with BiZhar Heritage for bespoke handcrafted orders." />
+        <meta name="twitter:image" content="https://www.bizharheritage.com/og-image.jpg" />
+      </Helmet>
       <div className="bh-contact-root">
         <div className="bh-contact-page">
           {/* Hero Banner */}

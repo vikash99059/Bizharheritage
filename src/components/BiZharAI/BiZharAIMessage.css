@@ -1,0 +1,126 @@
+/* Message Row & Bubble Styling */
+.bizhar-ai-message-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  width: 100%;
+}
+
+.bizhar-ai-message-row.user {
+  justify-content: flex-end;
+}
+
+.bizhar-ai-message-row.assistant {
+  justify-content: flex-start;
+}
+
+.bizhar-ai-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full, 9999px);
+  background: linear-gradient(135deg, var(--color-primary, #8C3B1E), var(--color-gold, #C5A059));
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(140, 59, 30, 0.25);
+  margin-top: 2px;
+}
+
+.bizhar-ai-bubble-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 86%;
+}
+
+.bizhar-ai-bubble {
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  position: relative;
+  word-break: break-word;
+}
+
+.bizhar-ai-bubble.user {
+  background-color: var(--color-primary, #8C3B1E);
+  color: #FFFFFF;
+  border-bottom-right-radius: 3px;
+  align-self: flex-end;
+}
+
+.bizhar-ai-bubble.assistant {
+  background-color: var(--color-surface, #FFFFFF);
+  color: var(--color-text, #1C1917);
+  border: 1px solid var(--color-border, #E8E0D5);
+  border-bottom-left-radius: 3px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.bizhar-ai-para {
+  margin: 0 0 6px 0;
+}
+
+.bizhar-ai-para:last-of-type {
+  margin-bottom: 0;
+}
+
+.bizhar-ai-bullet {
+  margin-left: 14px;
+  list-style-type: disc;
+  margin-bottom: 3px;
+}
+
+.bizhar-ai-gap {
+  height: 6px;
+}
+
+.bizhar-ai-timestamp {
+  display: block;
+  font-size: 0.65rem;
+  margin-top: 4px;
+  text-align: right;
+  opacity: 0.7;
+}
+
+.bizhar-ai-bubble.user .bizhar-ai-timestamp {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.bizhar-ai-bubble.assistant .bizhar-ai-timestamp {
+  color: var(--color-text-subtle, #78716C);
+}
+
+/* Products Carousel in Chat */
+.bizhar-ai-products-carousel-wrap {
+  margin-top: 8px;
+  width: 100%;
+}
+
+.bizhar-ai-carousel-header {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary, #8C3B1E);
+  margin-bottom: 6px;
+}
+
+.bizhar-ai-products-carousel {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 2px 8px 2px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong, #D5C8B8) transparent;
+}
+
+.bizhar-ai-products-carousel::-webkit-scrollbar {
+  height: 5px;
+}
+
+.bizhar-ai-products-carousel::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong, #D5C8B8);
+  border-radius: 4px;
+}

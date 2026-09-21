@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 // import React from "react";
 // import "./ImageTrainSlider.css";
 
@@ -47,13 +48,13 @@
 
 // const ImageTrainSlider = () => {
 
-  
+
 //   return (
 //     <div style={styles.wrapper}>
 //       <h2 style={styles.title}>
 //         OUR ARTISANS<span style={styles.blackText}> WORK</span>
 //       </h2>
-      
+
 //       <div style={styles.container}>
 //         <div style={styles.track}>
 //           {[...images, ...images].map((img, index) => (
@@ -73,28 +74,28 @@
 //             transform: translateX(calc(-50% - 10px));
 //           }
 //         }
-        
+
 //         @media (min-width: 769px) {
 //           .desktop-track:hover {
 //             animation-play-state: paused !important;
 //           }
 //         }
-        
+
 //         /* Custom scrollbar for mobile */
 //         .mobile-container::-webkit-scrollbar {
 //           height: 6px;
 //         }
-        
+
 //         .mobile-container::-webkit-scrollbar-track {
 //           background: #f1f1f1;
 //           border-radius: 10px;
 //         }
-        
+
 //         .mobile-container::-webkit-scrollbar-thumb {
 //           background: #d4a574;
 //           border-radius: 10px;
 //         }
-        
+
 //         .mobile-container::-webkit-scrollbar-thumb:hover {
 //           background: #b88a5e;
 //         }
@@ -161,19 +162,19 @@
 //     .train-slider-wrapper {
 //       padding: 30px 0 !important;
 //     }
-    
+
 //     .train-slider-title {
 //       font-size: 2rem !important;
 //       margin-bottom: 30px !important;
 //       letter-spacing: 1px !important;
 //     }
-    
+
 //     .train-slider-container {
 //       overflow-x: auto !important;
 //       scroll-snap-type: x mandatory !important;
 //       -webkit-overflow-scrolling: touch !important;
 //     }
-    
+
 //     .train-slider-track {
 //       display: grid !important;
 //       grid-template-columns: repeat(2, 1fr) !important;
@@ -184,60 +185,60 @@
 //       animation: none !important;
 //       scroll-snap-align: start !important;
 //     }
-    
+
 //     .train-card {
 //       width: 100% !important;
 //       height: 180px !important;
 //       scroll-snap-align: center !important;
 //     }
 //   }
-  
+
 //   @media (max-width: 480px) {
 //     .train-slider-title {
 //       font-size: 1.8rem !important;
 //       margin-bottom: 25px !important;
 //     }
-    
+
 //     .train-slider-track {
 //       grid-template-columns: repeat(2, 1fr) !important;
 //       gap: 12px !important;
 //       padding: 0 10px !important;
 //     }
-    
+
 //     .train-card {
 //       height: 160px !important;
 //     }
 //   }
-  
+
 //   @media (max-width: 360px) {
 //     .train-slider-track {
 //       grid-template-columns: repeat(2, 1fr) !important;
 //       gap: 10px !important;
 //       padding: 0 8px !important;
 //     }
-    
+
 //     .train-card {
 //       height: 150px !important;
 //     }
-    
+
 //     .train-slider-title {
 //       font-size: 1.6rem !important;
 //     }
 //   }
-  
+
 //   @media (min-width: 769px) and (max-width: 1024px) {
 //     .train-card {
 //       width: 280px !important;
 //       height: 190px !important;
 //     }
 //   }
-  
+
 //   /* Hover effects */
 //   .train-card:hover {
 //     transform: translateY(-5px) !important;
 //     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
 //   }
-  
+
 //   .train-card:hover img {
 //     transform: scale(1.05) !important;
 //   }
@@ -263,7 +264,7 @@
 //         <h2 className="train-slider-title" style={styles.title}>
 //           OUR ARTISANS<span style={styles.blackText}> WORK</span>
 //         </h2>
-        
+
 //         <div className="train-slider-container mobile-container" style={styles.container}>
 //   <div className="train-slider-track desktop-track" style={styles.track}>
 //     {(isMobile ? images : [...images, ...images]).map((img, index) => (
@@ -278,7 +279,7 @@
 //   </div>
 // </div>
 
-        
+
 //         <style>{`
 //           @keyframes slideTrain {
 //             0% {
@@ -288,7 +289,7 @@
 //               transform: translateX(calc(-50% - 10px));
 //             }
 //           }
-          
+
 //           @media (min-width: 769px) {
 //             .desktop-track:hover {
 //               animation-play-state: paused !important;
@@ -325,118 +326,139 @@ import img12 from "./Productimage/madhubani1.jpeg";
 import img13 from "./Productimage/loutsart.jpeg";
 
 const GalleryComponent = () => {
-  const container = {
-    padding: "40px 20px",
-    // background: "#f5f5f5",
-  };
-
-  const wrapper = {
-    maxWidth: "1200px",
-    margin: "auto",
-    display: "flex",
-    flexDirection: "column",
-    gap: "40px",
-  };
-
-  const row3 = {
-    display: "grid",
-    gridTemplateColumns: "repeat(3, 1fr)",
-    gap: "40px",
-  };
-
-  const row2 = {
-    display: "grid",
-    gridTemplateColumns: "repeat(2, 1fr)",
-    gap: "40px",
-    justifyContent: "center",
-    // maxWidth: "800px",
-    margin: "auto",
-  };
-
-  const box = {
-    background: "#fff",
-    padding: "10px",
-    boxShadow: "0 6px 20px rgba(0,0,0,0.15)",
-    borderRadius: "8px",
-    transition: "0.3s",
-  };
-
-  const imgStyle = {
-    width: "100%",
-    height: "100%",
-    objectFit: "cover",
-    borderRadius: "4px",
-  };
-
   return (
-    <div style={container}>
-      <h1 style={{
-        textAlign: "center",
-        marginBottom: "40px",
-        color:"black",
-        fontSize: "36px",
-        fontWeight: "700",
-        letterSpacing: "1px"
-      }}>
-        OUR ARTISANS <span style={{color:"#8b0000"}}>HANDCRAFTED</span>
+    <div className="heritage-gallery-container">
+      <h1 className="heritage-gallery-title">
+        OUR ARTISANS <span style={{ color: "#8b0000" }}>HANDCRAFTED</span>
       </h1>
-      <div className="wrapper" style={wrapper}>
-        
+      <div className="heritage-gallery-wrapper">
         {/* Row 1 → 3 images */}
-        <div className="row3" style={row3}>
-          <div style={box}><img src={img1} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img2} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img3} style={imgStyle} alt="" /></div>
+        <div className="heritage-gallery-row3">
+          <div className="heritage-gallery-box"><img src={img1} alt="Artisan craft 1" /></div>
+          <div className="heritage-gallery-box"><img src={img2} alt="Artisan craft 2" /></div>
+          <div className="heritage-gallery-box"><img src={img3} alt="Artisan craft 3" /></div>
         </div>
 
         {/* Row 2 → 2 images */}
-        <div className="row2" style={row2}>
-          <div style={box}><img src={img4} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img5} style={imgStyle} alt="" /></div>
+        <div className="heritage-gallery-row2">
+          <div className="heritage-gallery-box"><img src={img4} alt="Artisan craft 4" /></div>
+          <div className="heritage-gallery-box"><img src={img5} alt="Artisan craft 5" /></div>
         </div>
 
         {/* Row 3 → 3 images */}
-        <div className="row3" style={row3}>
-          <div style={box}><img src={img6} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img7} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img8} style={imgStyle} alt="" /></div>
+        <div className="heritage-gallery-row3">
+          <div className="heritage-gallery-box"><img src={img6} alt="Artisan craft 6" /></div>
+          <div className="heritage-gallery-box"><img src={img7} alt="Artisan craft 7" /></div>
+          <div className="heritage-gallery-box"><img src={img8} alt="Artisan craft 8" /></div>
         </div>
 
-        {/* Row 4 → 3 images */}
-        <div className="row2" style={row2}>
-          <div style={box}><img src={img9} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img10} style={imgStyle} alt="" /></div>
-        </div>
-        <div className="row3" style={row3}>
-          <div style={box}><img src={img13} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img11} style={imgStyle} alt="" /></div>
-          <div style={box}><img src={img12} style={imgStyle} alt="" /></div>
+        {/* Row 4 → 2 images */}
+        <div className="heritage-gallery-row2">
+          <div className="heritage-gallery-box"><img src={img9} alt="Artisan craft 9" /></div>
+          <div className="heritage-gallery-box"><img src={img10} alt="Artisan craft 10" /></div>
         </div>
 
+        {/* Row 5 → 3 images */}
+        <div className="heritage-gallery-row3">
+          <div className="heritage-gallery-box"><img src={img13} alt="Artisan craft 13" /></div>
+          <div className="heritage-gallery-box"><img src={img11} alt="Artisan craft 11" /></div>
+          <div className="heritage-gallery-box"><img src={img12} alt="Artisan craft 12" /></div>
+        </div>
       </div>
 
       {/* Responsive CSS */}
       <style>
         {`
+          .heritage-gallery-container {
+            padding: 40px clamp(16px, 3.5vw, 32px);
+            max-width: var(--container-max, 1380px);
+            margin: 0 auto;
+            width: 100%;
+            box-sizing: border-box;
+          }
+
+          .heritage-gallery-title {
+            text-align: center;
+            margin-bottom: 36px;
+            color: #1C1917;
+            font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+          }
+
+          .heritage-gallery-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            width: 100%;
+          }
+
+          .heritage-gallery-row3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            width: 100%;
+          }
+
+          .heritage-gallery-row2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            width: 100%;
+            max-width: 820px;
+            margin: 0 auto;
+          }
+
+          .heritage-gallery-box {
+            background: #FFFFFF;
+            padding: 8px;
+            box-shadow: 0 4px 16px rgba(35, 25, 15, 0.08);
+            border-radius: 8px;
+            border: 1px solid var(--color-border, #E8E0D5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+          }
+
+          .heritage-gallery-box:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(35, 25, 15, 0.14);
+          }
+
+          .heritage-gallery-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+            display: block;
+          }
+
           @media (max-width: 992px) {
-            .row3 {
-              grid-template-columns: repeat(2, 1fr) !important;
+            .heritage-gallery-row3 {
+              grid-template-columns: repeat(2, 1fr);
+              gap: 16px;
             }
-            .row2 {
-              grid-template-columns: repeat(2, 1fr) !important;
-              max-width: 100% !important;
-            }
-          }
-
-          @media (max-width: 600px) {
-            .row3, .row2 {
-              grid-template-columns: 1fr !important;
-              gap: 20px !important;
+            .heritage-gallery-row2 {
+              grid-template-columns: repeat(2, 1fr);
+              gap: 16px;
+              max-width: 100%;
             }
           }
 
-          .wrapper div div:hover {
-            transform: scale(1.05);
+          @media (max-width: 580px) {
+            .heritage-gallery-wrapper {
+              gap: 16px;
+            }
+            .heritage-gallery-row3,
+            .heritage-gallery-row2 {
+              grid-template-columns: 1fr;
+              gap: 16px;
+            }
+            .heritage-gallery-box {
+              aspect-ratio: 16 / 10;
+            }
           }
         `}
       </style>
@@ -445,3 +467,4 @@ const GalleryComponent = () => {
 };
 
 export default GalleryComponent;
+

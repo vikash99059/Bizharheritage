@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import React, { useState } from "react";
 import { FaEdit, FaTrash, FaBell } from "react-icons/fa";
 
@@ -100,7 +101,16 @@ const Telecast = () => {
   };
 
   return (
-    <div className="container-fluid">
+    <>
+      <Helmet>
+        <title>Heritage Documentaries & Cultural Telecast | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Watch cultural ceremonies, artisan crafting documentaries, folk art tutorials, and heritage broadcasts by BiZhar Heritage."
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/telecast" />
+      </Helmet>
+      <div className="container-fluid">
       <div className="row">
         {/* Sidebar */}
         <div className="col-lg-2"></div>
@@ -346,8 +356,10 @@ const Telecast = () => {
           </div>
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 };
 
 export default Telecast;
+

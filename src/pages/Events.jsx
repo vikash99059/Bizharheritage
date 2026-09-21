@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import React, { useState } from "react";
 import { FaEdit, FaTrash, FaBell, FaCalendar, FaList } from "react-icons/fa";
 
@@ -94,7 +95,16 @@ const AdminEventScreens = () => {
     };
 
     return (
-        <div className="container-fluid" style={{ marginTop: "50px" }}>
+        <>
+            <Helmet>
+                <title>Cultural Events & Exhibitions | BiZhar Heritage</title>
+                <meta
+                    name="description"
+                    content="Discover upcoming artisan exhibitions, cultural craft workshops, folk art festivals, and traditional celebrations by BiZhar Heritage."
+                />
+                <link rel="canonical" href="https://www.bizharheritage.com/events" />
+            </Helmet>
+            <div className="container-fluid" style={{ marginTop: "50px" }}>
             <div className="row">
                 {/* Sidebar */}
                 <div className="col-lg-2 d-none d-lg-block"></div>
@@ -412,7 +422,9 @@ const AdminEventScreens = () => {
                 </div>
             </div>
         </div>
+        </>
     );
 };
 
 export default AdminEventScreens;
+

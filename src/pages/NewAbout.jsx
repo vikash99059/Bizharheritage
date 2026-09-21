@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 
 import React from "react";
 import bannerImage from "./modules/image/bannernew2.avif"; // apni image ka path
@@ -14,12 +15,39 @@ import Colabrate from "./Colabrate.jsx";
 import Founder from "./Allproduct.jsx";  
 import TechSupportTeam from "./TechSupportTeam.jsx"; 
 import Testapi from './Testapi'
+import Ourpolicy from './Ourpolicy.jsx';
 
 const AboutBanner = () => {
   const navigate = useNavigate();
 
   return (
     <>
+      <Helmet>
+        <title>Our Story & Mission | Preserving Living Heritage Crafts | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Learn about BiZhar Heritage's mission to empower rural Indian artisans, preserve ancient Madhubani and tribal arts, and bring authentic handcrafted decor directly to your home."
+        />
+        <meta
+          name="keywords"
+          content="About BiZhar Heritage, artisan empowerment India, Indian handicrafts story, traditional art preservation, Madhubani artisan cooperative"
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/NewAbout" />
+
+        {/* OpenGraph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="BiZhar Heritage" />
+        <meta property="og:title" content="Our Story & Mission — BiZhar Heritage" />
+        <meta property="og:description" content="Discover our journey empowering traditional Indian artisans and bringing mastercrafted folk art directly to connoisseurs worldwide." />
+        <meta property="og:url" content="https://www.bizharheritage.com/NewAbout" />
+        <meta property="og:image" content="https://www.bizharheritage.com/og-image.jpg" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Our Story & Mission — BiZhar Heritage" />
+        <meta name="twitter:description" content="Empowering traditional Indian artisans and bringing mastercrafted folk art directly to connoisseurs." />
+        <meta name="twitter:image" content="https://www.bizharheritage.com/og-image.jpg" />
+      </Helmet>
       {/* Internal CSS */}
       <style>{`
         .about-banner {
@@ -139,9 +167,10 @@ const AboutBanner = () => {
        <Teamcomponanat/>
        <Testapi/>
        {/* <Founder/> */}
-       <Colabrate/>
+       {/* <Colabrate/> */}
         <Decated/>
-        <TechSupportTeam/>
+        {/* <TechSupportTeam/> */}
+         <Ourpolicy />
        <Ourgroingteam/>
         <Footer/>
        
@@ -152,4 +181,5 @@ const AboutBanner = () => {
 };
 
 export default AboutBanner;
+
 

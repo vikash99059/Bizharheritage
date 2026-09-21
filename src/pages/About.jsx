@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 // import React from "react";
 // import leafImg1 from "./Biharimage/Thekua.jpg";
 // import leafImg2 from "./Biharimage/Thekua.jpg";
@@ -189,6 +190,32 @@ import Biharidenty from './Biharidenty.jsx'
 const AboutBihar = () => {
   return (
     <>
+      <Helmet>
+        <title>About Bihar — Cradle of Ancient Civilization & Folk Art Heritage | BiZhar Heritage</title>
+        <meta
+          name="description"
+          content="Explore the historical and spiritual heritage of Bihar — from Nalanda and Bodh Gaya to the vibrant living traditions of Mithila Madhubani art and handloom crafts."
+        />
+        <meta
+          name="keywords"
+          content="About Bihar heritage, Nalanda university history, Bodh Gaya cultural roots, Madhubani art origin, Bihar culture and traditions"
+        />
+        <link rel="canonical" href="https://www.bizharheritage.com/about-bihar" />
+
+        {/* OpenGraph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="BiZhar Heritage" />
+        <meta property="og:title" content="About Bihar — Cultural & Spiritual Heritage | BiZhar Heritage" />
+        <meta property="og:description" content="Explore the historical and spiritual heritage of Bihar — ancient civilization, folk art traditions, and artisan legacy." />
+        <meta property="og:url" content="https://www.bizharheritage.com/about-bihar" />
+        <meta property="og:image" content="https://www.bizharheritage.com/og-image.jpg" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="About Bihar — Cultural & Spiritual Heritage" />
+        <meta name="twitter:description" content="Explore the historical and spiritual heritage of Bihar." />
+        <meta name="twitter:image" content="https://www.bizharheritage.com/og-image.jpg" />
+      </Helmet>
       <style>{`
         .about-bihar {
           width: 100%;
@@ -327,7 +354,7 @@ const AboutBihar = () => {
        <Explorebihar/>
        <Ourmessage/>
         {/* <Missionvision/> */}
-        <Biharidenty/>
+        {/* <Biharidenty/> */}
         {/* <Teamcomponanat/> */}
         <Ourteam/>
         {/* <Ourmodel/> */}
@@ -336,4 +363,5 @@ const AboutBihar = () => {
 };
 
 export default AboutBihar;
+
 

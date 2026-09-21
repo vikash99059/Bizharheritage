@@ -1,15 +1,5 @@
 /* Team.css - Complete Fixed Version */
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background-color: #f8f9fa;
-}
-
 .team-container {
   min-height: 100vh;
   max-width: 1200px;

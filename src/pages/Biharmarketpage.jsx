@@ -1,410 +1,216 @@
-// import React, { useState } from "react";
-// import "./Biharmarketpage.css";
-// import { FaHeart, FaRegHeart, FaBars, FaTimes } from "react-icons/fa";
+import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import { FiHeart, FiPlay, FiX, FiArrowRight, FiCheckCircle } from "react-icons/fi";
+import { FaHeart } from "react-icons/fa";
+import ProductCard from "../components/ProductCard";
+import QuickViewModal from "../components/QuickViewModal";
+import Breadcrumbs from "../components/Breadcrumbs";
+import "./Biharmarketpage.css";
 
-// const categories = {
-//   "Madhubani Art": [
-//     "Hand-Painted Canvas",
-//     "Wall Frame",
-//     "Art Saree",
-//     "Printed Dupatta",
-//     "Cushion Cover",
-//     "Handcrafted Handbag",
-//     "Mobile Cover"
-//   ],
-//   "Tikuli Art": [
-//     "Coaster Set",
-//     "Jewellery Box",
-//     "Decorative Tray"
-//   ],
-//   "Manjusha Art": [
-//     "Silk Dupatta",
-//     "Wall Hanging"
-//   ]
-// };
+const API_URL = "https://yqtycmoqnkgdppjjukad.supabase.co/functions/v1/list-products";
 
-// const items = [
+// const biharCraftStories = [
 //   {
-//     id: 1,
-//     category: "Madhubani Art",
-//     subCategory: "Hand-Painted Canvas",
-//     name: "मधुबनी हैंड पेंटेड कैनवास",
-//     price: 3500,
-//     offerPrice: 2800,
-//     image: "https://images.unsplash.com/photo-1582582621959-48d27397dc69",
-//     video: "https://www.w3schools.com/html/mov_bbb.mp4",
-//     story: `
-// यह Madhubani Painting बिहार के Mithila region में पीढ़ियों से चली आ रही पारंपरिक कला है।
-// Natural colors जैसे neem, haldi, aur flowers से यह painting बनाई जाती है।
-
-// This artwork is hand-painted by rural women artisans.
-// Every line reflects culture, mythology, and Bihar’s living heritage.
-// `
+//     id: "madhubani",
+//     title: "Madhubani (Mithila) Painting",
+//     region: "Mithila / Madhubani, Bihar",
+//     medium: "Neem twig, bamboo brush, natural dyes",
+//     desc: "Originating when King Janaka commissioned artists for Sita's wedding, Madhubani art celebrates nature, deities, and cosmic harmony with intricate dual-line geometry.",
+//     image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600&auto=format&fit=crop&q=80",
+//     tags: ["Mithila Heritage", "Women Cooperative", "GI Tagged"]
 //   },
-
 //   {
-//     id: 2,
-//     category: "Madhubani Art",
-//     subCategory: "Art Saree",
-//     name: "मधुबनी आर्ट साड़ी",
-//     price: 6200,
-//     offerPrice: 5200,
-//     image: "https://images.unsplash.com/photo-1623091410901-00e2d268c644",
-//     video: "https://www.w3schools.com/html/movie.mp4",
-//     story: `
-// यह Madhubani Art Saree pure cotton / silk fabric पर hand-paint की जाती है।
-// Saree motifs देवी-देवताओं, प्रकृति और लोक कथाओं से inspired होते हैं।
-
-// Each saree is a wearable artwork, crafted slowly with patience and devotion.
-// `
+//     id: "tikuli",
+//     title: "Tikuli Glass Craft",
+//     region: "Patna, Bihar",
+//     medium: "Enamel paint on wood & glass sheets",
+//     desc: "An 800-year-old craft traditionally made as royal bindi adornments, now reimagined on coasters, jewellery cases, and decorative trays featuring exquisite Mughal and Maithili motifs.",
+//     image: "https://images.unsplash.com/photo-1616628182501-87c21e5c8d3b?w=600&auto=format&fit=crop&q=80",
+//     tags: ["Patna Craft", "Gold Foil Inlay", "Living Heritage"]
 //   },
-
 //   {
-//     id: 3,
-//     category: "Tikuli Art",
-//     subCategory: "Jewellery Box",
-//     name: "टिकुली ज्वेलरी बॉक्स",
-//     price: 2400,
-//     offerPrice: 1900,
-//     image: "https://images.unsplash.com/photo-1616628182501-87c21e5c8d3b",
-//     video: "https://www.w3schools.com/html/mov_bbb.mp4",
-//     story: `
-// Tikuli Art Bihar की ancient glass painting technique है।
-// Isme glass, golden foil aur fine handwork ka use hota hai।
-
-// This jewellery box is both decorative and functional,
-// perfect for heritage-loving homes.
-// `
+//     id: "manjusha",
+//     title: "Manjusha Temple Art",
+//     region: "Bhagalpur, Bihar",
+//     medium: "Jute paper & natural pigment trio (Pink, Green, Yellow)",
+//     desc: "Angika folk art recounting the legendary tale of Bihula-Bishahari with rhythmic line work, border patterns, and symbolic serpent motifs.",
+//     image: "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?w=600&auto=format&fit=crop&q=80",
+//     tags: ["Anga Region", "Storytelling Scroll", "Sacred Art"]
 //   },
-
 //   {
-//     id: 4,
-//     category: "Manjusha Art",
-//     subCategory: "Silk Dupatta",
-//     name: "मंजूषा आर्ट सिल्क दुपट्टा",
-//     price: 4200,
-//     offerPrice: 3600,
-//     image: "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6",
-//     video: "https://www.w3schools.com/html/movie.mp4",
-//     story: `
-// Manjusha Art Bihar ke Bhagalpur region ki storytelling folk art hai।
-// Is art me mythological tales ko box-style panels me dikhaya jata hai।
-
-// This silk dupatta carries stories of wisdom, bravery, and tradition.
-// `
-//   },
-
-//   {
-//     id: 5,
-//     category: "Madhubani Art",
-//     subCategory: "Handcrafted Handbag",
-//     name: "मधुबनी हैंडक्राफ्टेड हैंडबैग",
-//     price: 2800,
-//     offerPrice: 2300,
-//     image: "https://images.unsplash.com/photo-1593032465171-8e3bff0d7eaa",
-//     video: "https://www.w3schools.com/html/mov_bbb.mp4",
-//     story: `
-// यह Handcrafted Bag eco-friendly fabric और Madhubani motifs से बनाया जाता है।
-// Local women artisans इसे hand-paint और stitch करती हैं।
-
-// A perfect blend of utility, fashion, and Bihar’s cultural soul.
-// `
+//     id: "sikki",
+//     title: "Sikki Golden Grass Craft",
+//     region: "Madhubani & Sitamarhi, Bihar",
+//     medium: "Indigenous golden sikki grass (Zizanioides)",
+//     desc: "A golden wild grass harvested post-monsoon and coiled into decorative vessels, idols, and bridal baskets embodying auspicious blessings.",
+//     image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600&auto=format&fit=crop&q=80",
+//     tags: ["Golden Fiber", "Eco-Friendly", "Folk Tradition"]
 //   }
 // ];
 
-
-// const BiharMarketPage = () => {
-//   const [category, setCategory] = useState("Madhubani Art");
-//   const [subCat, setSubCat] = useState(null);
-//   const [expanded, setExpanded] = useState(null);
-//   const [fav, setFav] = useState([]);
-//   const [sidebarOpen, setSidebarOpen] = useState(false);
-
-//   const toggleFav = (id) => {
-//     setFav((p) => (p.includes(id) ? p.filter((i) => i !== id) : [...p, id]));
-//   };
-
-//   const filtered = items.filter(
-//     (i) => i.category === category && (!subCat || i.subCategory === subCat)
-//   );
-
-//   return (
-//     <div className="bm-container">
-//       {/* MOBILE HEADER */}
-//       <div className="mobile-header">
-//         <button onClick={() => setSidebarOpen(true)}>
-//           <FaBars />
-//         </button>
-//         <h3>Bihar Heritage Market</h3>
-//       </div>
-
-//       {/* SIDEBAR */}
-//       <aside className={`bm-sidebar ${sidebarOpen ? "open" : ""}`}>
-//         <div className="sidebar-head">
-//           <h2>Craft Categories</h2>
-//           <FaTimes onClick={() => setSidebarOpen(false)} />
-//         </div>
-
-//         {Object.keys(categories).map((cat) => (
-//           <div key={cat} className="cat-block">
-//             <button
-//               className={`cat-btn ${category === cat ? "active" : ""}`}
-//               onClick={() => {
-//                 setCategory(cat);
-//                 setSubCat(null);
-//                 setSidebarOpen(false);
-//               }}
-//             >
-//               {cat}
-//             </button>
-
-//             {category === cat && (
-//               <div className="sub-list">
-//                 {categories[cat].map((s) => (
-//                   <div
-//                     key={s}
-//                     className={`sub-item ${subCat === s ? "active" : ""}`}
-//                     onClick={() => {
-//                       setSubCat(s);
-//                       setSidebarOpen(false);
-//                     }}
-//                   >
-//                     {s}
-//                   </div>
-//                 ))}
-//               </div>
-//             )}
-//           </div>
-//         ))}
-//       </aside>
-
-//       {/* CONTENT */}
-//       <main className="bm-content">
-//         {filtered.map((item) => (
-//           <div key={item.id} className="heritage-card">
-//             {/* LEFT IMAGE */}
-//             <div className="heritage-img">
-//               <img src={item.image} alt={item.name} />
-//               <span className="fav" onClick={() => toggleFav(item.id)}>
-//                 {fav.includes(item.id) ? <FaHeart /> : <FaRegHeart />}
-//               </span>
-//             </div>
-
-//             {/* RIGHT CONTENT */}
-//             <div className="heritage-info">
-//               <h2>{item.name}</h2>
-
-//               <div className="price">
-//                 <span className="old">₹{item.price}</span>
-//                 <span className="new">₹{item.offerPrice}</span>
-//               </div>
-
-//               <button
-//                 className="story-toggle"
-//                 onClick={() =>
-//                   setExpanded(expanded === item.id ? null : item.id)
-//                 }
-//               >
-//                 {expanded === item.id ? "Hide Craft Story" : "View Craft Story"}
-//               </button>
-
-//               {expanded === item.id && (
-//                 <div className="story-box">
-//                   <video src={item.video} controls muted />
-
-//                   <div className="story-text">
-//                     <h4>Craft Story</h4>
-//                     <p>{item.story}</p>
-
-//                     <ul>
-//                       <li>Material: Natural pigments & handmade brush</li>
-//                       <li>Origin: Mithila, Bihar</li>
-//                       <li>Artist: Rural women artisans</li>
-//                     </ul>
-//                   </div>
-//                 </div>
-//               )}
-//             </div>
-//           </div>
-//         ))}
-//       </main>
-//     </div>
-//   );
-// };
-
-// export default BiharMarketPage;
-
-
-
-
-import React, { useState } from "react";
-import "./Biharmarketpage.css";
-import { FaHeart, FaRegHeart, FaBars, FaTimes } from "react-icons/fa";
-
-const categories = {
-  "Madhubani Art": [
-    "Hand-Painted Canvas",
-    "Wall Frame",
-    "Art Saree",
-    "Printed Dupatta",
-    "Cushion Cover",
-    "Handcrafted Handbag",
-    "Mobile Cover"
-  ],
-  "Tikuli Art": ["Coaster Set", "Jewellery Box", "Decorative Tray"],
-  "Manjusha Art": ["Silk Dupatta", "Wall Hanging"]
-};
-
-const items = [
-  {
-    id: 1,
-    category: "Madhubani Art",
-    subCategory: "Hand-Painted Canvas",
-    name: "मधुबनी हैंड पेंटेड कैनवास",
-    price: 3500,
-    offerPrice: 2800,
-    image: "https://images.unsplash.com/photo-1582582621959-48d27397dc69",
-    video: "https://www.w3schools.com/html/mov_bbb.mp4",
-    story: "Madhubani painting is a traditional art from Bihar."
-  },
-  {
-    id: 2,
-    category: "Tikuli Art",
-    subCategory: "Jewellery Box",
-    name: "टिकुली ज्वेलरी बॉक्स",
-    price: 2400,
-    offerPrice: 1900,
-    image: "https://images.unsplash.com/photo-1616628182501-87c21e5c8d3b",
-    video: "https://www.w3schools.com/html/mov_bbb.mp4",
-    story: "Tikuli art is an ancient glass painting technique."
-  }
-];
-
 const BiharMarketPage = () => {
-  const [category, setCategory] = useState("Madhubani Art");
-  const [subCat, setSubCat] = useState(null);
-  const [expanded, setExpanded] = useState(null);
-  const [fav, setFav] = useState([]);
-  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [selectedSection, setSelectedSection] = useState("all");
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [quickViewProduct, setQuickViewProduct] = useState(null);
 
-  // ✅ SAFE FUNCTION (main fix)
-  const safe = (val) => {
-    if (val === null || val === undefined) return "";
-    if (typeof val === "object") return val.name || JSON.stringify(val);
-    return val;
-  };
-
-  const toggleFav = (id) => {
-    setFav((p) => (p.includes(id) ? p.filter((i) => i !== id) : [...p, id]));
-  };
-
-  const filtered = items.filter(
-    (i) => i.category === category && (!subCat || i.subCategory === subCat)
-  );
+  useEffect(() => {
+    fetch(API_URL)
+      .then((res) => res.json())
+      .then((data) => {
+        const rawList = Array.isArray(data) ? data : (data.products || []);
+        const filtered = rawList.filter((p) => p.category?.name !== "कृष्णमयी");
+        setProducts(filtered);
+        setLoading(false);
+      })
+      .catch((err) => {
+        console.error("Failed to load Bihar market products:", err);
+        setLoading(false);
+      });
+  }, []);
 
   return (
-    <div className="bm-container">
-      {/* MOBILE HEADER */}
-      <div className="mobile-header">
-        <button onClick={() => setSidebarOpen(true)}>
-          <FaBars />
-        </button>
-        <h3>Bihar Heritage Market</h3>
-      </div>
+    <>
+      <Helmet>
+        <title>Discover Bihar | Living Cultural Heritage & Artisan Traditions</title>
+        <meta
+          name="description"
+          content="Explore the authentic living heritage of Bihar: Madhubani art, Tikuli craft, Manjusha paintings, and Sikki golden grass creations."
+        />
+      </Helmet>
 
-      {/* SIDEBAR */}
-      <aside className={`bm-sidebar ${sidebarOpen ? "open" : ""}`}>
-        <div className="sidebar-head">
-          <h2>Craft Categories</h2>
-          <FaTimes onClick={() => setSidebarOpen(false)} />
+      <div className="bihar-heritage-page">
+        {/* 1. CULTURAL EDITORIAL HERO */}
+        <div className="bihar-editorial-hero">
+          <div className="heritage-container">
+            <Breadcrumbs items={[{ label: "Discover Bihar", link: "/biharmarket" }]} />
+            <div className="bihar-hero-content">
+              <span className="heritage-eyebrow">LIVING CRADLE OF CIVILIZATION</span>
+              <h1 className="bihar-hero-title">
+                The Living Craft Heritage of Bihar
+              </h1>
+              <p className="bihar-hero-subtitle">
+                From the sacred strokes of Mithila to the golden reeds of Sikki and the royal enamels of Patna, discover authentic pieces imbued with thousands of years of devotion.
+              </p>
+            </div>
+          </div>
         </div>
 
-        {Object.keys(categories).map((cat) => (
-          <div key={cat} className="cat-block">
-            <button
-              className={`cat-btn ${category === cat ? "active" : ""}`}
-              onClick={() => {
-                setCategory(cat);
-                setSubCat(null);
-                setSidebarOpen(false);
-              }}
-            >
-              {safe(cat)}
-            </button>
-
-            {category === cat && (
-              <div className="sub-list">
-                {categories[cat].map((s) => (
-                  <div
-                    key={s}
-                    className={`sub-item ${subCat === s ? "active" : ""}`}
-                    onClick={() => {
-                      setSubCat(s);
-                      setSidebarOpen(false);
-                    }}
+        {/* 2. BODY LAYOUT: SIDEBAR + CONTENT */}
+        <div className="heritage-container">
+          <div className="bihar-layout-grid">
+            {/* Sidebar Navigation */}
+            <aside className="bihar-nav-sidebar">
+              <div className="bihar-sidebar-card">
+                <span className="bihar-sidebar-heading">EXPLORE BIHAR</span>
+                <ul className="bihar-sidebar-menu">
+                  <li
+                    className={`bihar-sidebar-item ${selectedSection === "all" ? "active" : ""}`}
+                    onClick={() => setSelectedSection("all")}
                   >
-                    {safe(s)}
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        ))}
-      </aside>
-
-      {/* CONTENT */}
-      <main className="bm-content">
-        {filtered.map((item) => (
-          <div key={item.id} className="heritage-card">
-            {/* IMAGE */}
-            <div className="heritage-img">
-              <img src={item.image} alt={safe(item.name)} />
-              <span className="fav" onClick={() => toggleFav(item.id)}>
-                {fav.includes(item.id) ? <FaHeart /> : <FaRegHeart />}
-              </span>
-            </div>
-
-            {/* INFO */}
-            <div className="heritage-info">
-              <h2>{safe(item.name)}</h2>
-
-              <div className="price">
-                <span className="old">₹{safe(item.price)}</span>
-                <span className="new">₹{safe(item.offerPrice)}</span>
+                    <span>Overview & All Crafts</span>
+                    <FiArrowRight size={13} />
+                  </li>
+                  {/* {biharCraftStories.map((craft) => (
+                    <li
+                      key={craft.id}
+                      className={`bihar-sidebar-item ${selectedSection === craft.id ? "active" : ""}`}
+                      onClick={() => setSelectedSection(craft.id)}
+                    >
+                      <span>{craft.title}</span>
+                      <FiArrowRight size={13} />
+                    </li>
+                  ))} */}
+                  <li
+                    className="bihar-sidebar-item"
+                    onClick={() => setSelectedSection("all")}
+                  >
+                    <Link to="/about-bihar" style={{ width: "100%", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                      <span>History & Monuments</span>
+                      <FiArrowRight size={13} />
+                    </Link>
+                  </li>
+                </ul>
               </div>
 
-              <button
-                className="story-toggle"
-                onClick={() =>
-                  setExpanded(expanded === item.id ? null : item.id)
-                }
-              >
-                {expanded === item.id
-                  ? "Hide Craft Story"
-                  : "View Craft Story"}
-              </button>
+              {/* Artisan Impact Box */}
+              <div className="bihar-impact-box">
+                <span className="bihar-impact-tag">Ethical Sourcing</span>
+                <h4>Empowering Rural Women</h4>
+                <p>Over 80% of our Bihar collections are created by rural women artisans, ensuring direct financial independence.</p>
+                <Link to="/Art" className="bihar-impact-link">
+                  Meet the Artisans &rarr;
+                </Link>
+              </div>
+            </aside>
 
-              {expanded === item.id && (
-                <div className="story-box">
-                  <video src={item.video} controls muted />
-
-                  <div className="story-text">
-                    <h4>Craft Story</h4>
-                    <p>{safe(item.story)}</p>
-
-                    <ul>
-                      <li>Material: Natural pigments</li>
-                      <li>Origin: Bihar</li>
-                      <li>Artist: Local artisans</li>
-                    </ul>
-                  </div>
+            {/* Right Content Area */}
+            <main className="bihar-main-content">
+              {/* Craft Heritage Stories Showcase */}
+              <div className="bihar-stories-section">
+                <h3 className="bihar-section-heading">Renowned Craft Traditions</h3>
+                <div className="bihar-craft-story-grid">
+                  {/* {biharCraftStories
+                    .filter((c) => selectedSection === "all" || selectedSection === c.id)
+                    .map((craft) => (
+                      <div key={craft.id} className="bihar-craft-card">
+                        <div className="bihar-craft-img-wrap">
+                          <img src={craft.image} alt={craft.title} className="bihar-craft-img" />
+                          <div className="bihar-craft-pill">{craft.region}</div>
+                        </div>
+                        <div className="bihar-craft-body">
+                          <h4 className="bihar-craft-title">{craft.title}</h4>
+                          <span className="bihar-craft-medium">Medium: {craft.medium}</span>
+                          <p className="bihar-craft-desc">{craft.desc}</p>
+                          <div className="bihar-craft-tags">
+                            {craft.tags.map((t, idx) => (
+                              <span key={idx} className="bihar-craft-badge">
+                                <FiCheckCircle size={10} /> {t}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    ))} */}
                 </div>
-              )}
-            </div>
+              </div>
+
+              {/* Handcrafted Products Grid */}
+              <div className="bihar-products-section">
+                <div className="heritage-section-header" style={{ marginTop: "36px" }}>
+                  <div className="heritage-section-header-content">
+                    <span className="heritage-eyebrow">SHOP BIHAR CREATIONS</span>
+                    <h2 className="heritage-section-title">Available Handcrafted Artifacts</h2>
+                  </div>
+                  <Link to="/all-products" className="heritage-view-all-link">
+                    View All {products.length} Pieces <FiArrowRight size={14} />
+                  </Link>
+                </div>
+
+                <div className="heritage-compact-grid">
+                  {products.slice(0, 8).map((product) => (
+                    <ProductCard
+                      key={product.id}
+                      product={product}
+                      onQuickView={(p) => setQuickViewProduct(p)}
+                    />
+                  ))}
+                </div>
+              </div>
+            </main>
           </div>
-        ))}
-      </main>
-    </div>
+        </div>
+
+        {/* Quick View Modal */}
+        {quickViewProduct && (
+          <QuickViewModal
+            product={quickViewProduct}
+            onClose={() => setQuickViewProduct(null)}
+          />
+        )}
+      </div>
+    </>
   );
 };
 

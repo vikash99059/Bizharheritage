@@ -1,0 +1,424 @@
+/* ==========================================================================
+   Krishnmayi Organic Luxury Navigation Bar
+   Deep Forest Green (#16271E) + Warm Gold (#C5A059) + Ivory (#FAF7F2)
+   ========================================================================== */
+
+/* 1. Top Announcement Bar */
+.krish-topbar {
+  background-color: #0E1A14;
+  color: #EDE4D4;
+  font-size: 0.74rem;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+.krish-topbar-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3.5vw, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.krish-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.krish-topbar-pill {
+  background-color: var(--color-gold, #C5A059);
+  color: #0E1A14;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: var(--radius-full, 9999px);
+  text-transform: uppercase;
+}
+
+.krish-topbar-text {
+  letter-spacing: 0.03em;
+  color: #E2D7C8;
+}
+
+.krish-topbar-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-gold, #C5A059);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transition-fast, 160ms ease);
+}
+
+.krish-topbar-back-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .krish-topbar-right {
+    display: none;
+  }
+  .krish-topbar-container {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* 2. Main Sticky Navbar */
+.krish-navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: #14241B;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+  box-shadow: 0 4px 20px rgba(10, 18, 14, 0.25);
+  z-index: 1000;
+  transition: all var(--transition-normal, 260ms ease);
+}
+
+.krish-navbar.scrolled {
+  background-color: rgba(20, 36, 27, 0.98);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.krish-navbar-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 10px clamp(16px, 3.5vw, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Left: Brand */
+.krish-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.krish-mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #FAF7F2;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.krish-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.krish-brand-logo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  transition: transform var(--transition-fast);
+}
+
+.krish-brand-link:hover .krish-brand-logo {
+  transform: scale(1.04);
+}
+
+.krish-brand-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.krish-brand-hindi {
+  font-family: 'Noto Serif Devanagari', var(--font-serif, serif);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #FAF7F2;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+}
+
+.krish-brand-tagline {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold, #C5A059);
+}
+
+/* Center: Links */
+.krish-nav-center {
+  display: flex;
+  align-items: center;
+}
+
+.krish-nav-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.krish-nav-item {
+  color: #D6CABA;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 0;
+  letter-spacing: 0.02em;
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.krish-nav-item:hover,
+.krish-nav-item.active {
+  color: var(--color-gold, #C5A059);
+}
+
+.krish-nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-gold, #C5A059);
+  border-radius: 2px;
+}
+
+.krish-all-link {
+  color: #FFFFFF !important;
+  background-color: rgba(197, 160, 89, 0.15);
+  padding: 4px 12px;
+  border-radius: var(--radius-full, 9999px);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+.krish-all-link:hover {
+  background-color: var(--color-gold, #C5A059);
+  color: #14241B !important;
+}
+
+/* Right: User Actions */
+.krish-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.krish-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  padding: 7px 14px;
+  border-radius: var(--radius-full, 9999px);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgba(37, 211, 102, 0.25);
+  transition: all var(--transition-fast);
+}
+
+.krish-whatsapp-btn:hover {
+  background-color: #1EBE5B;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.4);
+}
+
+.krish-action-icon-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full, 9999px);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FAF7F2;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.krish-action-icon-btn:hover {
+  background-color: var(--color-gold, #C5A059);
+  color: #14241B;
+  border-color: var(--color-gold);
+}
+
+.krish-cart-btn {
+  color: var(--color-gold, #C5A059);
+}
+
+.krish-badge-count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background-color: var(--color-primary, #8C3B1E);
+  color: #FFFFFF;
+  font-size: 0.65rem;
+  font-weight: 700;
+  min-width: 17px;
+  height: 17px;
+  line-height: 17px;
+  text-align: center;
+  border-radius: var(--radius-full, 9999px);
+  border: 1.5px solid #14241B;
+}
+
+/* 3. Mobile Navigation Drawer */
+.krish-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(14, 26, 20, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 2000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+}
+
+.krish-drawer-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.krish-drawer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(320px, 85vw);
+  background-color: #14241B;
+  color: #FAF7F2;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform var(--transition-normal);
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.35);
+}
+
+.krish-drawer-overlay.open .krish-drawer {
+  transform: translateX(0);
+}
+
+.krish-drawer-header {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+.krish-drawer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.krish-drawer-logo {
+  height: 38px;
+  width: auto;
+}
+
+.krish-drawer-name {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #FAF7F2;
+  display: block;
+}
+
+.krish-drawer-sub {
+  font-size: 0.65rem;
+  color: var(--color-gold, #C5A059);
+  display: block;
+}
+
+.krish-drawer-close {
+  background: none;
+  border: none;
+  color: #FAF7F2;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.krish-drawer-nav {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.krish-drawer-link {
+  color: #D6CABA;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm, 6px);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.krish-drawer-link:hover,
+.krish-drawer-link.active {
+  background-color: rgba(197, 160, 89, 0.15);
+  color: var(--color-gold, #C5A059);
+}
+
+.krish-drawer-footer {
+  padding: 16px;
+  border-top: 1px solid rgba(197, 160, 89, 0.2);
+  text-align: center;
+}
+
+.krish-drawer-motto {
+  font-size: 0.76rem;
+  color: #A39684;
+  font-style: italic;
+  margin: 0 0 12px 0;
+}
+
+.krish-drawer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.krish-drawer-socials a {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--color-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+@media (max-width: 992px) {
+  .krish-nav-center {
+    display: none;
+  }
+  .krish-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .krish-whatsapp-text {
+    display: none;
+  }
+}

@@ -19,11 +19,11 @@
 .product-mobile-menu-btn {
   display: none;
   position: fixed;
-  top: 86px;
-  left: 16px;
+  top: 56px;
+  left: 0px;
   z-index: 1000;
-  /* background: #ffffff; */
-  border: 1px solid #e8e8e8;
+ 
+  
   border-radius: 8px;
   /* width: 44px; */
   /* height: 44px; */
@@ -576,4 +576,186 @@
 .product-sidebar-menu {
   padding: 20px 0;
   overflow-y: auto;
+}
+
+
+/* Price Filter Styles */
+.product-price-filter {
+  padding: 20px 16px;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 10px;
+}
+
+.product-price-filter h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.product-price-display {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #4b5563;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Progress Bar Style Slider */
+.product-price-slider-container {
+  padding: 10px 0 20px 0;
+  position: relative;
+}
+
+.product-price-slider-track {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+
+.product-price-slider-fill {
+  position: absolute;
+  height: 100%;
+  background: linear-gradient(to right, #161213, #161213);
+  border-radius: 4px;
+  transition: left 0.1s ease, right 0.1s ease;
+}
+
+.product-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  outline: none;
+  pointer-events: none;
+  top: -2px;
+}
+
+.product-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  pointer-events: auto;
+  border: 3px solid #161213;
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+  transition: all 0.2s;
+  position: relative;
+  z-index: 2;
+}
+
+.product-range-input::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 12px rgba(139, 92, 246, 0.4);
+}
+
+.product-range-input::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  pointer-events: auto;
+  border: 3px solid #161213;
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+.product-range-min::-webkit-slider-thumb {
+  z-index: 3;
+}
+
+.product-range-max::-webkit-slider-thumb {
+  z-index: 3;
+}
+
+/* Input fields */
+.product-price-inputs {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0 15px 0;
+}
+
+.product-price-input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-price-input-group label {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.product-price-input {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+  background: white;
+}
+
+.product-price-input:focus {
+  border-color: #161213;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+/* Apply Button */
+.product-apply-price-btn {
+  width: 100%;
+  padding: 10px;
+  background: #161213;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 5px;
+}
+
+.product-apply-price-btn:hover {
+  background: #161213;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.product-apply-price-btn:active {
+  transform: scale(0.98);
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .product-price-filter {
+    padding: 16px;
+  }
+  
+  .product-price-inputs {
+    gap: 8px;
+  }
+  
+  .product-price-input {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .product-range-input::-webkit-slider-thumb {
+    width: 16px;
+    height: 16px;
+    border-width: 2px;
+  }
 }
